@@ -58,3 +58,29 @@ Une ligne par publication : date · marque · format · sujet. Ne pas répéter 
 - 2026-11-29 · radar · reel · Fonction de l’app · Les trains et les avions qui arrivent
 - 2026-11-29 · jbkt · reel · Astuce · Site vitrine : 3 choses en haut de l’accueil
 - Semaine du 23/11 : posts du jour = visuels déjà validés par Karim (18 et 19/11), stories de ces posts programmées (radar 21:00, jbkt 17:30).
+
+- 2026-11-30 · radar · reel · Tu la prends ? · Offre d’exemple 13,90 € (approche 3,2 km)
+- 2026-11-30 · jbkt · reel · Astuce · 3 formules Google Sheets / Excel (SOMME.SI, NB.SI, SI)
+- 2026-12-01 · radar · reel · Le verdict · Le verdict de l’offre de lundi (1,20 €/km, 32,08 €/h)
+- 2026-12-01 · radar · facebook · image · 4 infos à noter après chaque course
+- 2026-12-01 · jbkt · facebook · image · Avant les congés : 5 choses à sauvegarder
+- 2026-12-02 · radar · reel · Fonction de l’app · Ton objectif du jour (accueil)
+- 2026-12-02 · jbkt · reel · 3 tâches · Restaurant : 3 tâches à ne plus faire à la main
+- 2026-12-03 · jbkt · reel · Astuce · 3 règles pour nommer vos fichiers
+- 2026-12-03 · jbkt · facebook · image · Vos commandes de Noël arrivent comment ? (A, B, C, D)
+- 2026-12-03 · radar · facebook · image · Quand il neige, tu sors quand même ? (A, B, C)
+- 2026-12-04 · radar · reel · Astuce chauffeur · La petite course à 7,80 € contre la grande à 24 €
+- 2026-12-04 · rideradar · post · Photo · Airport run? Count the drive back (+ Facebook)
+- 2026-12-05 · jbkt · post · Mockup · Horaires de fêtes : 3 endroits à mettre à jour
+- 2026-12-05 · jbkt · reel · Un métier, un outil · Cabinet de conseil : le site qui rassure
+- 2026-12-05 · radar · post · Mockup (vraie capture) · 18,40 € pour 25 minutes, tu la prends ? (recyclage du reel du 26/11)
+- 2026-12-05 · radar · reel · Astuce chauffeur · Neige : même €/km, pas même €/h
+- 2026-12-05 · rideradar · post · Photo · A short job can be worth it (+ Facebook)
+- 2026-12-06 · jbkt · post · Photo · Inventaire de fin d’année : 4 réflexes
+- 2026-12-06 · jbkt · reel · Astuce · Mots de passe de l’équipe : 3 règles
+- 2026-12-06 · jbkt · facebook · image · Votre site, la première impression (lien création de site)
+- 2026-12-06 · radar · post · Question ouverte · Une offre arrive, tu regardes quoi en premier ?
+- 2026-12-06 · radar · reel · Récap · Rentable ou pas, en un toucher (essai 7 jours)
+- 2026-12-06 · radar · facebook · image · Où ça paie, zone par zone (lien App Store)
+- 2026-12-06 · rideradar · post · Photo · What do you check first? A, B or C (+ Facebook)
+- Semaine du 30/11 : posts du 30/11 au 4/12 déjà programmés (visuels validés 19/11) ; stories de tous les posts radar (21:00) et jbkt (17:30) ; Gloova déjà complète (posts, concours, Facebook). Higgsfield sans crédits : photos de la banque réutilisées.
