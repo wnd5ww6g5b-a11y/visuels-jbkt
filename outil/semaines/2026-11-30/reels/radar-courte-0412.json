@@ -1,0 +1,33 @@
+{
+ "brand": "radar",
+ "hook": {
+  "kicker": "Exemple",
+  "lines": "La petite course<br>à 7,80 €…",
+  "card": [
+   "Course + approche",
+   "3,9 km · 12 min"
+  ],
+  "acc": "2,00 €/km<br>et 39,00 €/h."
+ },
+ "phones": [
+  {
+   "kicker": "Dans Radar VTC",
+   "title": "Le vrai chiffre,<br>pas l’impression.",
+   "screen": "<img src=\"B/radar/radar-offre.jpg\">"
+  }
+ ],
+ "list": {
+  "title": "La grande à 24 € ?",
+  "items": [
+   "28 km en tout",
+   "42 minutes en tout",
+   "0,86 €/km · 34,29 €/h"
+  ]
+ },
+ "end": {
+  "tagline": "La plus longue n’est<br>pas toujours la meilleure.",
+  "button": "Essai gratuit sur l’App Store  →",
+  "small": "7 jours offerts · sans engagement"
+ },
+ "id": "radar-courte-0412"
+}

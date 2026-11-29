@@ -1,0 +1,33 @@
+{
+ "brand": "radar",
+ "hook": {
+  "lines": "Ta journée,<br>en un coup d’œil.",
+  "acc": "Ce que tu as fait.<br>Ce qu’il reste."
+ },
+ "phones": [
+  {
+   "kicker": "L’accueil de Radar VTC",
+   "title": "Ton objectif<br>du jour.",
+   "screen": "<img src=\"B/radar/radar-accueil.jpg\">"
+  },
+  {
+   "kicker": "Ton historique",
+   "title": "Prise ou<br>pas prise.",
+   "screen": "<img src=\"B/radar/radar-historique.jpg\">"
+  }
+ ],
+ "list": {
+  "title": "Sur un seul<br>écran :",
+  "items": [
+   "Ton objectif",
+   "Ton net estimé",
+   "Ton €/h réel"
+  ]
+ },
+ "end": {
+  "tagline": "Tu te fixes<br>un objectif ?",
+  "button": "Essai gratuit sur l’App Store  →",
+  "small": "Réponds en commentaire"
+ },
+ "id": "radar-objectif-0212"
+}

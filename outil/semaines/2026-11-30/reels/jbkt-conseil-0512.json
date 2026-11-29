@@ -1,0 +1,34 @@
+{
+ "brand": "jbkt",
+ "hook": {
+  "kicker": "Un métier, un outil",
+  "lines": "Le site d’un<br>cabinet de conseil.",
+  "acc": "Avant le premier<br>rendez-vous."
+ },
+ "phones": [
+  {
+   "kicker": "Démo · données fictives",
+   "title": "Qui vous êtes,<br>en 5 secondes.",
+   "screen": "<img src=\"B/jbkt/sites/sites-conseil-2-telephone.jpg\">"
+  },
+  {
+   "kicker": "Démo · données fictives",
+   "title": "Un rendez-vous,<br>en un clic.",
+   "screen": "<img src=\"B/jbkt/sites/sites-conseil-4-telephone.jpg\">"
+  }
+ ],
+ "list": {
+  "title": "Le site montre :",
+  "items": [
+   "Vos expertises",
+   "Votre méthode",
+   "Un bouton d’appel"
+  ]
+ },
+ "end": {
+  "tagline": "Des outils pour<br>votre performance.",
+  "button": "Démo gratuite de 30 min",
+  "small": "jbktsolutionsdigitales.fr"
+ },
+ "id": "jbkt-conseil-0512"
+}

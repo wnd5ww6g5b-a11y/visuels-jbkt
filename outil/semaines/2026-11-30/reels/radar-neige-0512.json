@@ -1,0 +1,33 @@
+{
+ "brand": "radar",
+ "hook": {
+  "kicker": "Exemple",
+  "lines": "Il neige.<br>Même prix ?",
+  "card": [
+   "16,00 € · 12 km en tout",
+   "24 min d’habitude"
+  ],
+  "acc": "40 min sous<br>la neige."
+ },
+ "phones": [
+  {
+   "kicker": "Dans Radar VTC",
+   "title": "Ton €/h,<br>approche comprise.",
+   "screen": "<img src=\"B/radar/radar-offre.jpg\">"
+  }
+ ],
+ "list": {
+  "title": "Même €/km,<br>pas même €/h :",
+  "items": [
+   "1,33 €/km",
+   "40,00 €/h d’habitude",
+   "24,00 €/h sous la neige"
+  ]
+ },
+ "end": {
+  "tagline": "Le temps compte<br>autant que les km.",
+  "button": "Essai gratuit sur l’App Store  →",
+  "small": "7 jours offerts · sans engagement"
+ },
+ "id": "radar-neige-0512"
+}

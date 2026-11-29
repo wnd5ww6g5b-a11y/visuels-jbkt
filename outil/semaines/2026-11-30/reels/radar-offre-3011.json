@@ -1,0 +1,38 @@
+{
+ "brand": "radar",
+ "hook": {
+  "kicker": "Exemple",
+  "lines": "Tu la<br>prends ?",
+  "card": [
+   "L’offre",
+   "13,90 € · 8,4 km · 17 min"
+  ],
+  "acc": "Approche : 3,2 km<br>et 9 min."
+ },
+ "phones": [
+  {
+   "kicker": "Dans Radar VTC",
+   "title": "Une capture,<br>le verdict.",
+   "screen": "<img src=\"B/radar/radar-offre.jpg\">"
+  },
+  {
+   "kicker": "Ton historique",
+   "title": "Chaque course<br>notée.",
+   "screen": "<img src=\"B/radar/radar-historique.jpg\">"
+  }
+ ],
+ "list": {
+  "title": "Avant de répondre,<br>compte :",
+  "items": [
+   "Les km d’approche",
+   "Les minutes d’approche",
+   "Ton seuil à toi"
+  ]
+ },
+ "end": {
+  "tagline": "Et toi, tu<br>la prends ?",
+  "button": "Essai gratuit sur l’App Store  →",
+  "small": "Réponds en commentaire"
+ },
+ "id": "radar-offre-3011"
+}

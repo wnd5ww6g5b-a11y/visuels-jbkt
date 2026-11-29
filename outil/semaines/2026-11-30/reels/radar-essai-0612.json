@@ -1,0 +1,33 @@
+{
+ "brand": "radar",
+ "hook": {
+  "lines": "Rentable ou pas,<br>en un toucher.",
+  "acc": "7 jours pour<br>tester."
+ },
+ "phones": [
+  {
+   "kicker": "Une capture",
+   "title": "Le verdict,<br>tout de suite.",
+   "screen": "<img src=\"B/radar/radar-offre.jpg\">"
+  },
+  {
+   "kicker": "Les zones",
+   "title": "Où ça paie,<br>zone par zone.",
+   "screen": "<img src=\"B/radar/radar-zones.jpg\">"
+  }
+ ],
+ "list": {
+  "title": "Dans l’app :",
+  "items": [
+   "€/km et €/h réels",
+   "Trains et avions",
+   "Ton historique"
+  ]
+ },
+ "end": {
+  "tagline": "Créée par un chauffeur,<br>pour les chauffeurs.",
+  "button": "Essai gratuit sur l’App Store  →",
+  "small": "7 jours offerts · sans engagement"
+ },
+ "id": "radar-essai-0612"
+}

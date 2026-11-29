@@ -1,0 +1,32 @@
+{
+ "brand": "jbkt",
+ "hook": {
+  "lines": "Vos fichiers<br>s’appellent ça ?",
+  "card": [
+   "Nom du fichier",
+   "« devis-final-v3-OK.xlsx »"
+  ],
+  "acc": "3 règles<br>simples."
+ },
+ "phones": [
+  {
+   "kicker": "Et pour aller plus loin",
+   "title": "Un seul outil,<br>une seule version.",
+   "screen": "<img src=\"A/site-jbkt-mobile.jpg\">"
+  }
+ ],
+ "list": {
+  "title": "Nommez ainsi :",
+  "items": [
+   "La date d’abord",
+   "Le client ensuite",
+   "Jamais « final »"
+  ]
+ },
+ "end": {
+  "tagline": "Enregistrez la vidéo<br>pour votre équipe.",
+  "button": "Démo gratuite de 30 min",
+  "small": "jbktsolutionsdigitales.fr"
+ },
+ "id": "jbkt-fichiers-0312"
+}

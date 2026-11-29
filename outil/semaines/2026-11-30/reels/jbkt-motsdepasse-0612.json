@@ -1,0 +1,32 @@
+{
+ "brand": "jbkt",
+ "hook": {
+  "lines": "Les mots de passe<br>de l’équipe…",
+  "card": [
+   "Où ça ?",
+   "sur un post-it ?"
+  ],
+  "acc": "3 règles<br>simples."
+ },
+ "phones": [
+  {
+   "kicker": "JBKT",
+   "title": "Des outils<br>bien pensés.",
+   "screen": "<img src=\"A/site-jbkt-mobile.jpg\">"
+  }
+ ],
+ "list": {
+  "title": "À mettre en place :",
+  "items": [
+   "Un gestionnaire partagé",
+   "Un compte par personne",
+   "La double vérification"
+  ]
+ },
+ "end": {
+  "tagline": "Enregistrez la vidéo<br>pour la rentrée de janvier.",
+  "button": "Démo gratuite de 30 min",
+  "small": "jbktsolutionsdigitales.fr"
+ },
+ "id": "jbkt-motsdepasse-0612"
+}

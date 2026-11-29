@@ -1,0 +1,32 @@
+{
+ "brand": "jbkt",
+ "hook": {
+  "lines": "3 formules<br>à connaître.",
+  "card": [
+   "Google Sheets ou Excel",
+   "gratuites, déjà là"
+  ],
+  "acc": "Fini les<br>calculs à la main."
+ },
+ "phones": [
+  {
+   "kicker": "Et quand le tableau ne suffit plus",
+   "title": "Un outil fait<br>pour vous.",
+   "screen": "<img src=\"A/site-jbkt-mobile.jpg\">"
+  }
+ ],
+ "list": {
+  "title": "À enregistrer :",
+  "items": [
+   "SOMME.SI : un total",
+   "NB.SI : un compte",
+   "SI : un oui / non"
+  ]
+ },
+ "end": {
+  "tagline": "Des outils pour<br>votre performance.",
+  "button": "Démo gratuite de 30 min",
+  "small": "jbktsolutionsdigitales.fr"
+ },
+ "id": "jbkt-formules-3011"
+}

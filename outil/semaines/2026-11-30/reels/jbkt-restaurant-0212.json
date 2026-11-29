@@ -1,0 +1,34 @@
+{
+ "brand": "jbkt",
+ "hook": {
+  "kicker": "Restaurant",
+  "lines": "3 tâches à ne plus<br>faire à la main.",
+  "acc": "Surtout en<br>décembre."
+ },
+ "phones": [
+  {
+   "kicker": "Démo · données fictives",
+   "title": "Les réservations,<br>en ligne.",
+   "screen": "<img src=\"B/jbkt/sites/sites-restaurant-2-telephone.jpg\">"
+  },
+  {
+   "kicker": "Démo · données fictives",
+   "title": "La carte,<br>toujours à jour.",
+   "screen": "<img src=\"B/jbkt/sites/sites-restaurant-4-telephone.jpg\">"
+  }
+ ],
+ "list": {
+  "title": "À arrêter :",
+  "items": [
+   "Noter au téléphone",
+   "Recopier les réservations",
+   "Réimprimer la carte"
+  ]
+ },
+ "end": {
+  "tagline": "Des outils pour<br>votre performance.",
+  "button": "Démo gratuite de 30 min",
+  "small": "jbktsolutionsdigitales.fr"
+ },
+ "id": "jbkt-restaurant-0212"
+}
