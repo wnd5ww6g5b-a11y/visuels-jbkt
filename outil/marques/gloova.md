@@ -92,3 +92,25 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - Il existe maintenant une **formule Gratuit** : « Gratuit pour commencer » est autorisé. Le rappel par e-mail est inclus dans la formule Gratuit (texte de Karim).
 - Seul autre prix à écrire : « dès 9,99 € TTC par mois ». Jamais de nombre de clientes ou de salons inventé, jamais le nom d'un concurrent.
 - Reels « tutoiement » (brief du 01/12) : ton proche, la pro est tutoyée ; l'écran final garde « Votre page de réservation en 5 minutes. gloova.fr ».
+
+## RÈGLES DE PUBLICATION GLOOVA (Karim, 01/12/2026, 23 h 31) : elles remplacent tout ce qui précède en cas de conflit
+
+**Cible** : pros de la beauté en France, Belgique, Luxembourg et Suisse (prothésistes ongulaires, techniciennes cils, esthéticiennes en institut ou à domicile, coiffeuses). **« tu » sur Instagram, « vous » sur Facebook.**
+
+**L'offre, toujours dite pareil**
+- « Gratuit pour commencer. »
+- Formule Gratuit : page de réservation à son nom, agenda sur iPhone, iPad et ordinateur, rappel par e-mail la veille, jusqu'à 5 rendez-vous par mois et 10 fiches clientes.
+- Les 14 premiers jours : Gloova Pro complet offert, sans carte bancaire.
+- Pro dès 9,99 € TTC par mois, sans engagement, sans commission sur les rendez-vous (Pro = sans limite, avec rappels SMS : texte du carrousel validé par Karim le 01/12).
+- « On vous installe tout » : Julien crée la page avec la pro en 10 minutes.
+- INTERDIT : « 30 jours d'essai », « premier mois offert » (INSTITUT1 seulement si quelqu'un le demande), inventer un prix, un chiffre de clientes ou de salons, citer un concurrent, inventer un avis ou une cliente.
+
+**Rythme** : 3 publications par semaine maximum, **lundi, mercredi, vendredi** (19:00), + 1 story par jour. Sur 5 publications : 4 utiles ou drôles (astuces, modèles de messages, mèmes du métier, sondages, coulisses), 1 seule sur l'appli. **Jamais deux posts le même jour.**
+
+**Format** : priorité aux Reels (9:16, 8 à 15 s, phrase forte dès la 1re seconde, texte très gros, coupes rapides, sous-titres, musique). Mains au travail, vraies scènes de salon, visages (Karim, Julien, ou clientes avec la mention « partenariat »). Captures de l'appli seulement en soutien, jamais seules. Carrousels : 3 à 7 images, la 1re donne envie de glisser.
+
+**Texte sous le post** : 1re ligne = accroche courte ; 3 à 6 lignes max, phrases simples ; **1 seul appel à l'action** (« Écris GRATUIT en commentaire », ou « Lien en bio », ou une question) ; 4 à 7 hashtags parmi #prothesisteongulaire #extensiondecils #estheticienne #institutdebeaute #onglerie #coiffeuse #gloova.
+
+**Liens** : Instagram « lien en bio » (la bio mène à gloova.fr) ; Facebook : « gloova.fr » à la fin du texte.
+
+**Validation** : chaque post est envoyé à Karim avant publication → les posts Gloova sont créés en `status: "to_validate"` (jamais `scheduled`), et on lui envoie la liste à valider.
