@@ -86,3 +86,9 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - **Reels avec un visage** : Karim, Julien, ou L'Instant Cocon **seulement si elle a donné son accord** (à confirmer par Karim avant de l'écrire dans un script comme acquis). Une **phrase forte dès la première seconde**, dite et écrite à l'écran, sans intro ni logo. Les reels « app » sans visage déjà montés sont en réserve (`status: "reserve"`) et peuvent servir de post « app » de temps en temps.
 - **15 minutes par jour** pour suivre et commenter des pros de la beauté (liste du jour du relevé du matin).
 - Exemples dans la DA : `outil/exemples-da/gu-*.json` (layout `liste` de `gloova_post.py`, bouton « Enregistrez ce post » ou « Taguez une collègue »).
+
+## Formule Gratuit (confirmée par Karim le 01/12/2026)
+
+- Il existe maintenant une **formule Gratuit** : « Gratuit pour commencer » est autorisé. Le rappel par e-mail est inclus dans la formule Gratuit (texte de Karim).
+- Seul autre prix à écrire : « dès 9,99 € TTC par mois ». Jamais de nombre de clientes ou de salons inventé, jamais le nom d'un concurrent.
+- Reels « tutoiement » (brief du 01/12) : ton proche, la pro est tutoyée ; l'écran final garde « Votre page de réservation en 5 minutes. gloova.fr ».
