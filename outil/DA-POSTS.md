@@ -21,7 +21,7 @@ Planches de référence : `images/nouveaux-1911-planche.jpg`, `images/gloova-epo
   - `ecran` : vrai écran de l'app dans un iPhone (iphone-agenda, accueil, reservation, finances ; **pas** iphone-cliente : la fiche beauté n'est pas encore à mettre en avant) + 3 coches.
   - `prix` : les 3 formules réelles. `import` : illustration de l'import du fichier clientes.
 - `photo_post.py` avec `brand: gloova`, `ton: clair`, `ia: true`, une photo de `banque/photos-ia/` (cils, comptoir, gloova-soir, gloova-cadeau, gloova-acompte) ou une nouvelle photo Higgsfield.
-- Alterner : 1 liste ou sondage, 1 photo, 1 chiffre ou écran. Bouton : « Essai gratuit sur gloova.fr ».
+- **Depuis le 01/12 : 3 posts par semaine maximum, 4 sur 5 utiles ou drôles pour une pro (layout `liste`, bouton « Enregistrez ce post » ou « Taguez une collègue », sans parler de l'app), 1 sur 5 sur l'app** (bouton « Essai gratuit sur gloova.fr »). Voir outil/marques/gloova.md.
 - Fonctions citées : uniquement celles du brief (page et QR code de réservation, réservation 24 h/24, agenda, fichier clientes, rappels **par e-mail**, acompte en ligne, bons cadeaux (dès Pro+), liste d'attente, parrainage (dès Pro+), statistiques, équipe (Ultra), import des clientes). Jamais SMS, jamais caisse.
 - « sans commission sur vos rendez-vous », prix TTC 9,99 / 13,99 / 15,99 €, premier mois offert avec le code INSTITUT1 (= l'essai d'un mois). Indépendantes : on pousse l'abonnement ; l'annuaire gratuit est pour les pros qui ont déjà un logiciel.
 

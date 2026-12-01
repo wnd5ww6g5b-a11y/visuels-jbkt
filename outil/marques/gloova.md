@@ -78,3 +78,11 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - Toujours un vrai écran de l'app (dossier gloomy-site/public/images/app), une offre claire (essai 30 jours, prix TTC réels), un bouton.
 - Photos : Higgsfield gpt_image_2_6 (0,25 crédit), sans texte ni logo ; « Image générée par IA » dès qu'une personne (même des mains) est générée.
 - Règles qui restent : « sans commission sur vos rendez-vous » (jamais « 0 % commission »), aucune fonction qui n'existe pas, aucun avis inventé.
+
+## Rythme et ligne éditoriale (décision de Karim, 01/12/2026)
+
+- **3 posts par semaine maximum** dans le fil Instagram (reels compris ; les stories ne comptent pas).
+- **4 sur 5 utiles ou drôles pour une pro de la beauté**, **1 sur 5 sur l'app**. Un post utile ou drôle ne parle pas de l'app (pas de prix, pas de fonction) : conseil à garder, phrase à copier, situation que toutes les pros reconnaissent. Les posts concours ne comptent pas dans le « 1 sur 5 app » mais ne s'ajoutent pas au-delà de 3 par semaine.
+- **Reels avec un visage** : Karim, Julien, ou L'Instant Cocon **seulement si elle a donné son accord** (à confirmer par Karim avant de l'écrire dans un script comme acquis). Une **phrase forte dès la première seconde**, dite et écrite à l'écran, sans intro ni logo. Les reels « app » sans visage déjà montés sont en réserve (`status: "reserve"`) et peuvent servir de post « app » de temps en temps.
+- **15 minutes par jour** pour suivre et commenter des pros de la beauté (liste du jour du relevé du matin).
+- Exemples dans la DA : `outil/exemples-da/gu-*.json` (layout `liste` de `gloova_post.py`, bouton « Enregistrez ce post » ou « Taguez une collègue »).

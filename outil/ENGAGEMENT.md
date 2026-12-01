@@ -161,6 +161,10 @@ Instagram montre un compte à de nouvelles personnes quand ses publications sont
   Radar « Commente RADAR et je t'envoie le lien de l'essai gratuit en privé », Gloova « Écrivez GLOOVA en commentaire et on vous envoie le lien en privé »,
   JBKT « Écrivez DEMO en commentaire pour recevoir nos démos en privé ». Le carrousel utile de la semaine en fait partie.
 
+**Gloova : 15 minutes par jour** (décision de Karim, 01/12/2026) : suivre et commenter des pros de la beauté avec la liste du jour ci-dessous
+(suivre le compte, aimer sa dernière publication, laisser le commentaire préparé). Dans le message du matin, la partie Gloova commence par « 15 min : suivre + commenter ».
+Scripts Gloova : toujours `mode` face (Karim, Julien, ou L'Instant Cocon seulement si elle a donné son accord), phrase forte dite et écrite à l'écran dès la première seconde, 4 sur 5 utiles ou drôles (sans pub pour l'app).
+
 **Liste du jour « 10 comptes à commenter »** (champ `a_commenter` de `insta/<marque>`, rempli chaque matin par la tâche « Relevé Instagram ») :
 - 10 **vrais comptes Instagram publics** de la cible, trouvés par recherche web et vérifiés (le profil existe, compte actif, pas un concurrent) :
   Gloova = esthéticiennes, instituts, ongleries, prothésistes, extensions de cils en France ;
