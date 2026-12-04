@@ -7,7 +7,7 @@ def b64(p, m): return f'data:{m};base64,' + base64.b64encode(open(p, 'rb').read(
 FONT = ''.join(f"@font-face{{font-family:J;font-weight:{w};src:url({b64(f'{A}/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-{w}-normal.woff2','font/woff2')})}}" for w in (500, 600, 700))
 NOIR, CREME, ROSE, GRIS = '#1D1F20', '#F6F2EE', '#F3E2E0', '#6D7478'
 FN, FB = b64(f'{A}/logos/gloova-fleur-noire.png', 'image/png'), b64(f'{A}/logos/gloova-fleur-blanche.png', 'image/png')
-PHOTO = b64('/home/claude/visuels-jbkt/banque/photos-unsplash/vernis.jpg', 'image/jpeg')
+PHOTO = b64('/home/claude/visuels-jbkt/banque/photos-unsplash/mains-bague.jpg', 'image/jpeg')
 CHECK = ('<span style="flex:none;width:52px;height:52px;border-radius:50%;background:#F3E2E0;display:flex;align-items:center;justify-content:center">'
          '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1D1F20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>')
 def head(logo, coul): return (f'<div style="position:absolute;left:80px;top:72px;display:flex;align-items:center;gap:14px"><img src="{logo}" style="height:54px">'
@@ -15,7 +15,7 @@ def head(logo, coul): return (f'<div style="position:absolute;left:80px;top:72px
 def page(body, bg): return f'<html><head><style>{FONT}*{{margin:0;box-sizing:border-box}}body{{width:1080px;height:1350px;position:relative;overflow:hidden;background:{bg};font-family:J}}</style></head><body>{body}</body></html>'
 
 def couv(etiq, titre, sous, bas):
-    return page(f"""<img src="{PHOTO}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%">
+    return page(f"""<img src="{PHOTO}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%">
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 36%,rgba(20,16,15,.74) 60%,rgba(20,16,15,.93) 100%)"></div>
 {head(FB, '#fff')}
 <div style="position:absolute;left:80px;right:80px;bottom:150px">
