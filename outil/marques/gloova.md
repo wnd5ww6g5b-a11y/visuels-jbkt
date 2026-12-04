@@ -95,7 +95,7 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 
 ## RÈGLES DE PUBLICATION GLOOVA (Karim, 01/12/2026, 23 h 31) : elles remplacent tout ce qui précède en cas de conflit
 
-**Cible** : pros de la beauté en France, Belgique, Luxembourg et Suisse (prothésistes ongulaires, techniciennes cils, esthéticiennes en institut ou à domicile, coiffeuses). **« tu » sur Instagram, « vous » sur Facebook.**
+**Cible** : pros de la beauté en France, Belgique, Luxembourg et Suisse (prothésistes ongulaires, techniciennes cils, esthéticiennes en institut ou à domicile, coiffeuses). **« tu » partout, Instagram ET Facebook (Karim, 04/12 : « reste sur tu et pas vous »).**
 
 **L'offre, toujours dite pareil**
 - « Gratuit pour commencer. »
