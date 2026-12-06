@@ -84,3 +84,33 @@ Une ligne par publication : date · marque · format · sujet. Ne pas répéter 
 - 2026-12-06 · radar · facebook · image · Où ça paie, zone par zone (lien App Store)
 - 2026-12-06 · rideradar · post · Photo · What do you check first? A, B or C (+ Facebook)
 - Semaine du 30/11 : posts du 30/11 au 4/12 déjà programmés (visuels validés 19/11) ; stories de tous les posts radar (21:00) et jbkt (17:30) ; Gloova déjà complète (posts, concours, Facebook). Higgsfield sans crédits : photos de la banque réutilisées.
+
+- 2026-12-07 · jbkt · post · Photo (Unsplash) · Message d'absence : 4 infos à mettre
+- 2026-12-07 · jbkt · facebook · image · Suivi des devis : un tableau en 5 colonnes
+- 2026-12-07 · radar · post · Tu la prends ? · Offre d'exemple 26,50 € (approche 4 km, 1,15 €/km, 42,97 €/h)
+- 2026-12-07 · rideradar · post · Photo · Good £/mile, slow £/hr (£18.60) (+ Facebook)
+- 2026-12-07 · gloova · facebook · image · Avant les fêtes : 3 messages à envoyer (à valider)
+- 2026-12-08 · jbkt · post · Mockup (démo stock) · Le stock à jour, sans tout recompter
+- 2026-12-08 · radar · post · Le verdict · Verdict de lundi : 1,15 €/km, tout dépend du seuil
+- 2026-12-08 · radar · facebook · question · En décembre, tu roules plus le soir ? (A, B, C)
+- 2026-12-08 · rideradar · post · A ou B · Your break: fixed time or when it's quiet? (+ Facebook)
+- 2026-12-09 · jbkt · post · Astuce · Fin de journée à l'atelier : 4 points à cocher
+- 2026-12-09 · jbkt · facebook · question · Commandes fournisseurs : A, B, C ou D
+- 2026-12-09 · radar · post · A ou B · Après une longue course : attendre sur place ou revenir
+- 2026-12-09 · rideradar · post · Photo · December: 4 receipts to keep (+ Facebook)
+- 2026-12-10 · jbkt · post · Astuce · Un client appelle : 3 infos à noter
+- 2026-12-10 · radar · post · Tu la prends ? · Offre d'exemple 9,40 € (approche 3,5 km, 1,29 €/km, 29,68 €/h)
+- 2026-12-10 · radar · facebook · image · Tes frais de décembre : 4 reçus à garder
+- 2026-12-10 · rideradar · post · Photo · £11.40 with a 2.8-mile pickup (+ Facebook)
+- 2026-12-11 · jbkt · post · Question ouverte · Quel papier aimeriez-vous ne plus jamais remplir ?
+- 2026-12-11 · jbkt · facebook · lien · Suivi de production (lien du site)
+- 2026-12-11 · radar · post · Astuce · Soirées de fêtes : 4 réflexes avant de partir
+- 2026-12-11 · rideradar · post · Photo · Party season: 4 habits before a late shift (+ Facebook)
+- 2026-12-12 · jbkt · post · Mockup (démo devis-factures) · Le devis signé devient facture
+- 2026-12-12 · radar · post · A ou B · Le plein : avant de commencer ou au voyant
+- 2026-12-12 · radar · facebook · lien · Les trains et les avions qui arrivent (App Store, vraie capture)
+- 2026-12-12 · rideradar · post · Question · Longest pickup you'd accept? (+ Facebook)
+- 2026-12-13 · jbkt · post · Astuce · Janvier se prépare maintenant : 4 choses à planifier
+- 2026-12-13 · radar · post · Mockup (vraie capture accueil) · Rentable ou pas, en un toucher
+- 2026-12-13 · rideradar · post · Photo · One screenshot: £/mile, £/hr and a verdict (+ Facebook)
+- Semaine du 7/12 : posts image seulement (pas de nouveaux reels), reels déjà programmés gardés (jbkt 8 et 11/12, radar 10/12). Higgsfield à 0,2 crédit : photos de la banque + 3 vraies photos Unsplash (bureau-cuir, entrepot, outils-mur). Démos JBKT stock et devis-factures reprises après 3 semaines (toutes les démos ont servi depuis moins de 6 semaines). Gloova : semaine déjà remplie, seul le Facebook du lundi ajouté (à valider).
