@@ -98,19 +98,19 @@ Dès qu'une fiche est publique, ajouter son adresse dans le `sameAs` du JSON-LD 
 bloc `ProfessionalService` ; gloomy-site : `api/seo.js`), vérifier le build, commit et push, puis cocher ici. Ne jamais ajouter une fiche non publique.
 
 JBKT :
-- [x] La Fabrique du Net : https://www.lafabriquedunet.fr/agences/agence/jbkt-solutions-digitales (en ligne au contrôle du 23/11), ajoutée dans `sameAs` et liée depuis /logiciel-metier-sur-mesure et /logiciel-suivi-de-production. À vérifier par Karim : la fiche indique « Basée à Philippsbourg » alors que le site dit Strasbourg.
-- [ ] Pages Jaunes (envoyée le 16/11, en modération ; toujours introuvable aux contrôles du 23/11 et du 30/11)
-- [ ] Fiche Google (créée le 16/11, attend la vidéo de validation de Karim) : ajouter le lien Google Maps une fois validée
-- [ ] Codeur.com (compte existant : demander à Karim l'adresse du profil public ; ressort sur 4 questions le 30/11)
-- [ ] Sortlist (à créer par Karim dans son Chrome ; ressort encore les 23/11 et 30/11 sur « logiciel métier Strasbourg » (Talentic) et « site internet PME » (StriQ))
-- [ ] Digitiz, article « Les meilleures agences web en France en 2026 » (digitiz.fr/agences-web, aussi digitiz.fr/annuaire/agences-web le 23/11) : cité le 16/11, le 23/11 et le 30/11. Pas de formulaire d'inscription ; e-mail à l'auteur préparé dans l'outil (à valider, jamais envoyé automatiquement).
+- [x] La Fabrique du Net : https://www.lafabriquedunet.fr/agences/agence/jbkt-solutions-digitales (en ligne au contrôle du 23/11 ; c'est elle qui fait nommer JBKT le 07/12 sur « agence digitale dans le Bas-Rhin pour automatiser »), ajoutée dans `sameAs` et liée depuis /logiciel-metier-sur-mesure et /logiciel-suivi-de-production. À vérifier par Karim : la fiche indique « Basée à Philippsbourg » alors que le site dit Strasbourg.
+- [ ] Pages Jaunes (envoyée le 16/11, en modération ; toujours introuvable aux contrôles du 23/11, du 30/11 et du 07/12)
+- [ ] Fiche Google (créée le 16/11, attend la vidéo de validation de Karim ; introuvable au contrôle du 07/12) : ajouter le lien Google Maps une fois validée
+- [ ] Codeur.com (compte existant : demander à Karim l'adresse du profil public ; ressort sur 4 questions les 30/11 et 07/12)
+- [ ] Sortlist (à créer par Karim dans son Chrome ; ressort encore les 23/11, 30/11 et 07/12 sur « logiciel métier Strasbourg » (Talentic) et « site internet PME » (StriQ))
+- [ ] Digitiz, article « Les meilleures agences web en France en 2026 » (digitiz.fr/agences-web, aussi digitiz.fr/annuaire/agences-web le 23/11) : cité le 16/11, le 23/11, le 30/11 et le 07/12. Pas de formulaire d'inscription ; e-mail à l'auteur préparé dans l'outil (à valider, jamais envoyé automatiquement).
 
 Gloova :
-- [ ] AlternativeTo (envoyée le 16/11, file d'attente longue ; alternativeto.net/software/gloova répond encore 404 aux contrôles du 23/11 et du 30/11)
+- [ ] AlternativeTo (envoyée le 16/11, file d'attente longue ; alternativeto.net/software/gloova répond encore 404 aux contrôles du 23/11, du 30/11 et du 07/12)
 - [x] G2 : https://www.g2.com/products/gloova/reviews (en ligne le 16/11/2026, compte contact@gloova.fr). Liens G2 retirés du site le 19/11 (commit « liens G2 retirés ») : ne pas les remettre sans l'accord de Karim.
 - [ ] Capterra / GetApp / Software Advice : non cochés exprès (Capterra = paiement au clic). Seulement si Karim le décide.
 - [ ] Appvizer (formulaire d'inscription en panne le 16/11 : réessayer)
-- [ ] Tool-Advisor, annuaire gratuit (ressort encore sur 3 questions le 30/11) : sur https://tool-advisor.fr/contact/ choisir « Je souhaite ajouter mon logiciel à l'annuaire (gratuit) ». Ne PAS choisir « être présent sur un comparatif » (payant). Action pour Karim.
-- [ ] Hack'celeration, comparatif « Meilleur logiciel institut de beauté et spa » (Romain Cochard, hello@hackceleration.com affiché sur la page) : cité 4 fois de suite (encore le 30/11) ; e-mail préparé dans l'outil (à valider, jamais envoyé automatiquement).
+- [ ] Tool-Advisor, annuaire gratuit (ressort encore sur 4 questions le 07/12) : sur https://tool-advisor.fr/contact/ choisir « Je souhaite ajouter mon logiciel à l'annuaire (gratuit) ». Ne PAS choisir « être présent sur un comparatif » (payant). Action pour Karim.
+- [ ] Hack'celeration, comparatif « Meilleur logiciel institut de beauté et spa » (Romain Cochard, hello@hackceleration.com affiché sur la page) : cité 5 fois de suite (encore le 07/12, 4 questions) ; e-mail préparé dans l'outil (à valider, jamais envoyé automatiquement).
 - [ ] Capterra en fiche gratuite seule (sans campagne au clic) : à vérifier sur digitalmarkets.gartner.com avant d'inscrire, accord de Karim
-- [ ] La Fabrique du Net, rubrique logiciels (annuaire gratuit) : citée le 16/11, le 23/11 et le 30/11 (fiches Welcome RDV, Kiute, guide « site internet institut de beauté »). Inscription gratuite sur https://www.lafabriquedunet.fr/logiciels/inscrire-mon-logiciel (ne pas prendre « Logiciel Certifié » ni les options sponsorisées, payantes). Demande un compte : action pour Karim.
+- [ ] La Fabrique du Net, rubrique logiciels (annuaire gratuit) : citée le 16/11, le 23/11, le 30/11 et le 07/12 (fiches Welcome RDV, Kiute, guide « site internet institut de beauté »). Inscription gratuite sur https://www.lafabriquedunet.fr/logiciels/inscrire-mon-logiciel (ne pas prendre « Logiciel Certifié » ni les options sponsorisées, payantes). Demande un compte : action pour Karim.
