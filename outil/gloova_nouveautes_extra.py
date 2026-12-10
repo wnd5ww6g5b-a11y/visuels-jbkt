@@ -37,6 +37,13 @@ P8=page(f"""<style>{SER}</style>{head(FN,NOIR)}
 <div style="position:absolute;left:80px;right:80px;top:560px;display:flex;justify-content:space-between">{grid}</div>
 <div style="position:absolute;left:80px;right:80px;top:1040px;font:500 22px J;color:{GRIS}">Exemples de visuels créés avec Gloova pour un salon d'exemple.</div>
 <div style="position:absolute;left:80px;bottom:80px">{cta("Essai gratuit sur gloova.fr")}</div>""",CREME,1080,1350)
+
+KIT=b64('/home/claude/visuels-jbkt/banque/kit-exemple-cl.jpg','image/jpeg')
+P8B=page(f"""{head(FN,NOIR)}
+<div style="position:absolute;left:80px;right:80px;top:190px"><h1 style="font:500 88px/1.0 J;letter-spacing:-.045em;color:{NOIR}">Tes visuels Insta, prêts à&nbsp;publier.</h1>
+<p style="margin-top:22px;font:500 29px/1.38 J;color:{GRIS}">Tes couleurs, tes polices, tes photos : Gloova crée ton kit.</p></div>
+<div style="position:absolute;left:90px;width:900px;top:470px;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(29,31,32,.16)"><img src="{KIT}" style="display:block;width:100%"></div>
+<div style="position:absolute;left:80px;bottom:80px">{cta("Essai gratuit sur gloova.fr")}</div>""",CREME,1080,1350)
 def story(bg,enc,titre,sous,emoji):
     logo=FB if enc=='#fff' else FN
     return page(f"""{head(logo,enc).replace('top:80px','top:150px')}
@@ -50,7 +57,7 @@ S3=story(CREME,NOIR,"Tu vends des produits dans ton&nbsp;salon&nbsp;?","Vote �
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch()
-        for name,h,w,hh in [('p8',P8,1080,1350),('story-quiz',S1,1080,1920),('story-mardi',S2,1080,1920),('story-produits',S3,1080,1920)]:
+        for name,h,w,hh in [('p8',P8,1080,1350),('p8-kit-reel',P8B,1080,1350),('story-quiz',S1,1080,1920),('story-mardi',S2,1080,1920),('story-produits',S3,1080,1920)]:
             pg=await b.new_page(viewport={'width':w,'height':hh}); await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(150)
             await pg.screenshot(path=f'{O}/{name}.jpg',type='jpeg',quality=92); await pg.close()
         await b.close()
