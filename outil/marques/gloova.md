@@ -114,3 +114,10 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 **Liens** : Instagram « lien en bio » (la bio mène à gloova.fr) ; Facebook : « gloova.fr » à la fin du texte.
 
 **Validation** : chaque post est envoyé à Karim avant publication → les posts Gloova sont créés en `status: "to_validate"` (jamais `scheduled`), et on lui envoie la liste à valider.
+
+## Fonction « SMS promo » (Karim, 10/12/2026)
+- Le salon envoie une offre, une nouveauté ou ses dispos de dernière minute par SMS à ses clients, en quelques clics depuis son espace Gloova (rubrique SMS promo).
+- Seuls les clients qui ont donné leur accord reçoivent les SMS (case à cocher en réservant, ou accord donné au salon).
+- Nom du salon et mention STOP ajoutés automatiquement ; envois bloqués le dimanche, les jours fériés et en dehors de 8 h – 20 h.
+- SMS achetés par packs, sans abonnement, sans expiration. Jamais de prix des packs, jamais de chiffres de résultats. Écrire « vos/tes clients » (pas « clientes »).
+- Visuel de référence : images/gloova-sms/sms-promo.jpg (outil/gloova_sms_promo.py). Annonce publiée le 10/12.
