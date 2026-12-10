@@ -44,6 +44,33 @@ P8B=page(f"""{head(FN,NOIR)}
 <p style="margin-top:22px;font:500 29px/1.38 J;color:{GRIS}">Tes couleurs, tes polices, tes photos : Gloova crée ton kit.</p></div>
 <div style="position:absolute;left:90px;width:900px;top:470px;border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(29,31,32,.16)"><img src="{KIT}" style="display:block;width:100%"></div>
 <div style="position:absolute;left:80px;bottom:80px">{cta("Essai gratuit sur gloova.fr")}</div>""",CREME,1080,1350)
+
+MOKA,IVOIRE,BLUSH='#4A3428','#F4EEE6','#E6D3C8'
+sc=lambda t,c,sz=10: f'<div style="font:600 {sz}px J;letter-spacing:.22em;color:{c}">{t}</div>'
+A_=(f'<div style="width:282px;height:500px;border-radius:18px;overflow:hidden;background:{IVOIRE};box-shadow:0 20px 44px rgba(29,31,32,.14)">'
+    f'<img src="{PH("cils")}" style="display:block;width:100%;height:268px;object-fit:cover;object-position:50% 45%">'
+    f'<div style="padding:26px 22px 0;text-align:center"><div style="font:500 34px/1 S;color:{MOKA}">Ton salon</div>'
+    f'<div style="margin-top:8px">{sc("INSTITUT DE BEAUTÉ",MOKA,9)}</div>'
+    f'<div style="margin:16px auto 0;width:30px;height:1px;background:{MOKA};opacity:.5"></div>'
+    f'<div style="margin-top:14px;font:500 13px/1.45 J;color:{MOKA}">Réserve ton prochain soin<br>en ligne, 24&nbsp;h/24</div>'
+    f'<div style="margin:16px auto 0;display:inline-block;padding:9px 26px;border-radius:999px;background:{MOKA};color:{IVOIRE};font:600 12px J">Lien en bio</div></div></div>')
+B_=(f'<div style="position:relative;width:282px;height:352px;border-radius:18px;overflow:hidden;box-shadow:0 20px 44px rgba(29,31,32,.14)">'
+    f'<img src="{PH("ongles-rose")}" style="display:block;width:100%;height:236px;object-fit:cover">'
+    f'<div style="height:116px;background:{MOKA};padding:18px 20px;color:{IVOIRE}">{sc("NOUVEAU",BLUSH,9)}'
+    f'<div style="margin-top:8px;font:500 27px/1 S">Pose gel &amp; nail art</div><div style="margin-top:8px;font:500 11px J;opacity:.8">Disponible à la réservation</div></div></div>')
+C_=(f'<div style="width:282px;height:500px;border-radius:18px;overflow:hidden;background:{MOKA};box-shadow:0 20px 44px rgba(29,31,32,.14);padding:34px 24px;color:{IVOIRE};position:relative">'
+    f'{sc("TON SALON",BLUSH,9)}<div style="margin-top:26px;font:500 46px/.98 S">Créneaux<br>disponibles</div>'
+    f'<div style="margin-top:12px;font:500 12px J;opacity:.75">Cette semaine</div><div style="margin-top:26px">'
+    +''.join(f'<div style="display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid rgba(244,238,230,.25);font:500 15px J"><span>{j}</span><span>{h}</span></div>' for j,h in [('Mardi','14:00'),('Jeudi','10:00'),('Samedi','16:00')])+
+    f'</div><div style="position:absolute;left:24px;right:24px;bottom:30px;font:500 12px J;opacity:.85">Réserve en ligne · lien en bio</div></div>')
+lab2=lambda t: f'<div style="margin-top:16px;font:600 20px J;color:{NOIR}">{t}</div>'
+P8C=page(f"""<style>{SER}</style>{head(FN,NOIR)}
+<div style="position:absolute;left:80px;right:80px;top:190px"><h1 style="font:500 88px/1.0 J;letter-spacing:-.045em;color:{NOIR}">Tes visuels Insta, prêts à&nbsp;publier.</h1>
+<p style="margin-top:22px;font:500 29px/1.38 J;color:{GRIS}">Tes couleurs, tes polices, tes photos : Gloova crée ton kit.</p></div>
+<div style="position:absolute;left:90px;width:900px;top:480px;display:flex;justify-content:space-between;align-items:flex-start">
+<div>{A_}{lab2("Story")}</div><div>{B_}{lab2("Post")}</div><div>{C_}{lab2("Créneaux dispo")}</div></div>
+<div style="position:absolute;left:80px;bottom:80px">{cta("Essai gratuit sur gloova.fr")}</div>
+<div style="position:absolute;right:80px;bottom:112px;font:500 21px J;color:{GRIS}">Exemples de visuels</div>""",CREME,1080,1350)
 def story(bg,enc,titre,sous,emoji):
     logo=FB if enc=='#fff' else FN
     return page(f"""{head(logo,enc).replace('top:80px','top:150px')}
@@ -57,7 +84,7 @@ S3=story(CREME,NOIR,"Tu vends des produits dans ton&nbsp;salon&nbsp;?","Vote �
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch()
-        for name,h,w,hh in [('p8',P8,1080,1350),('p8-kit-reel',P8B,1080,1350),('story-quiz',S1,1080,1920),('story-mardi',S2,1080,1920),('story-produits',S3,1080,1920)]:
+        for name,h,w,hh in [('p8',P8C,1080,1350),('p8-kit-reel',P8B,1080,1350),('story-quiz',S1,1080,1920),('story-mardi',S2,1080,1920),('story-produits',S3,1080,1920)]:
             pg=await b.new_page(viewport={'width':w,'height':hh}); await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(150)
             await pg.screenshot(path=f'{O}/{name}.jpg',type='jpeg',quality=92); await pg.close()
         await b.close()
