@@ -75,7 +75,7 @@ def ecran(p):
 
 
 def prix(p):
-    formules = [('Pro', '9,99', "L'essentiel pour gérer votre institut"),
+    formules = [('Pro', '9,99', p.get('desc_pro', "L'essentiel pour gérer ton institut")),
                 ('Pro+', '13,99', 'Tout Pro, plus les fonctions avancées'),
                 ('Ultra', '15,99', 'Tout Pro+, plus la gestion multi-équipe')]
     cartes = ''.join(
@@ -91,7 +91,7 @@ def prix(p):
     <p style="margin-top:26px;font:500 31px/1.38 J;color:{GRIS};max-width:820px">{p['subtitle']}</p>
     <div style="margin-top:40px;display:flex;flex-direction:column;gap:18px">{cartes}</div>
     <div style="margin-top:30px;display:flex;gap:14px;flex-wrap:wrap">
-      {''.join(f'<span style="padding:14px 26px;border-radius:999px;background:{ROSE};font:600 25px J;color:{NOIR}">{t}</span>' for t in ['30 jours d’essai gratuit', 'Sans commission sur vos rendez-vous', 'Sans engagement'])}
+      {''.join(f'<span style="padding:14px 26px;border-radius:999px;background:{ROSE};font:600 25px J;color:{NOIR}">{t}</span>' for t in p.get('pastilles', ['Gratuit pour commencer', 'Sans commission sur tes rendez-vous', 'Sans engagement']))}
     </div>
   </div>
   <div style="position:absolute;left:80px;bottom:80px">{cta(p['cta'])}</div>
