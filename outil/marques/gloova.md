@@ -121,3 +121,10 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - Nom du salon et mention STOP ajoutés automatiquement ; envois bloqués le dimanche, les jours fériés et en dehors de 8 h – 20 h.
 - SMS achetés par packs, sans abonnement, sans expiration. Jamais de prix des packs, jamais de chiffres de résultats. Écrire « vos/tes clients » (pas « clientes »).
 - Visuel de référence : images/gloova-sms/sms-promo.jpg (outil/gloova_sms_promo.py). Annonce publiée le 10/12.
+
+## Série « nouveautés » (validée par Karim le 10/12 à 15 h)
+- Exception au rythme : 1 post par jour du 11 au 19/12 à 19 h (8 posts + carrousel récap), Instagram et Facebook. Après le 19/12, retour à 3 posts par semaine.
+- Story chaque jour : interactive les 11, 12 et 16/12 (Karim la poste avec le sticker, status manual), sinon le post en story à 19 h 30.
+- Hashtags : 4 à 7, pas plus (confirmé par Karim le 10/12).
+- Ne pas parler des SMS promo : l'offre n'est pas encore lancée (brief du 10/12).
+- Nouveautés réelles : zéro commission (seuls les frais Stripe), boutique click & collect (Pro+ et Ultra), forfaits et cures, bons cadeaux validité 3 mois à 3 ans, liens et QR codes de paiement, prix heures creuses et dernière minute, rendez-vous dans le calendrier du téléphone, export comptable Excel, kit réseaux sociaux, notifications sur le téléphone.
