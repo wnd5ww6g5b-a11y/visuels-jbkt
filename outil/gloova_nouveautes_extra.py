@@ -11,15 +11,32 @@ def head(logo,c): return f'<div style="position:absolute;left:80px;top:80px;disp
 def page(b,bg,w,h): return f'<html><head><style>{FONT}*{{margin:0;box-sizing:border-box}}body{{width:{w}px;height:{h}px;position:relative;overflow:hidden;background:{bg};font-family:J}}</style></head><body>{b}</body></html>'
 ARR='<span style="width:64px;height:64px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1D1F20" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>'
 def cta(t): return f'<div style="display:inline-flex;align-items:center;gap:18px;height:92px;padding:0 14px 0 38px;border-radius:999px;background:{NOIR};color:#fff;font:700 31px J">{t}{ARR}</div>'
-# post 8 : 4 mini-visuels d'exemple aux couleurs d'un salon fictif
-tuiles=[("Créneaux dispo","Mar 10 h · Jeu 15 h","#7A8C74"),("Nouvelle prestation","Soin éclat","#C98B6B"),("Offre du mois","Sur une prestation","#3E4A5C"),("Fermeture","Du 24 au 26","#B9A27E")]
-grid=''.join(f'<div style="height:300px;border-radius:26px;background:{c};padding:30px;display:flex;flex-direction:column;justify-content:space-between;color:#fff"><div style="font:600 22px J;opacity:.8">Ton salon</div><div><div style="font:700 36px/1.05 J;letter-spacing:-.02em">{t}</div><div style="margin-top:10px;font:500 24px J;opacity:.85">{s}</div></div></div>' for t,s,c in tuiles)
-P8=page(f"""{head(FN,NOIR)}
+# post 8 : 4 exemples de visuels réalistes (photos) pour un salon d'exemple, en format story
+SER=''.join(f"@font-face{{font-family:S;font-weight:{w};src:url({b64(f'{A}/fonts/cormorant/cormorant-garamond-latin-{w}-normal.woff2','font/woff2')})}}" for w in (500,600))
+PH=lambda n: b64(f'/home/claude/visuels-jbkt/banque/photos-unsplash/{n}.jpg','image/jpeg')
+SAUGE,BEIGE='#55634F','#EFE7DC'
+def carte(photo,pos,haut,bas):
+    return (f'<div style="position:relative;width:212px;height:377px;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(29,31,32,.18)">'
+            f'<img src="{photo}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos}">'
+            f'<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.15) 45%,rgba(0,0,0,.62))"></div>'
+            f'<div style="position:absolute;left:14px;top:14px;font:600 11px J;letter-spacing:.06em;color:#fff;opacity:.9">TON SALON</div>{haut}'
+            f'<div style="position:absolute;left:14px;right:14px;bottom:16px;color:#fff">{bas}</div></div>')
+pill=lambda t,bg=BEIGE,c=SAUGE: f'<span style="display:inline-block;padding:5px 10px;border-radius:999px;background:{bg};color:{c};font:600 11px J">{t}</span>'
+c1=carte(PH('mains-bague'),'50% 90%','',f'<div style="font:600 30px/1 S">Créneaux dispo</div><div style="margin-top:8px;display:flex;flex-direction:column;gap:5px">'+''.join(f'<div style="display:flex;justify-content:space-between;padding:6px 9px;border-radius:9px;background:rgba(255,255,255,.92);color:{SAUGE};font:600 11px J"><span>{j}</span><span>{h}</span></div>' for j,h in [('Mardi','10:00'),('Jeudi','15:30'),('Samedi','11:00')])+'</div><div style="margin-top:8px;font:500 10px J;opacity:.9">Réserve via le lien en bio</div>')
+c2=carte(PH('cils'),'50% 40%','',f'{pill("Nouveau")}<div style="margin-top:8px;font:600 30px/1 S">Rehaussement<br>de cils</div><div style="margin-top:6px;font:500 10px J;opacity:.9">Disponible dès maintenant</div>')
+c3=carte(PH('ongles-rose'),'50% 50%','',f'{pill("Offre du mois")}<div style="margin-top:8px;font:600 30px/1 S">Pose gel<br>et nail art</div><div style="margin-top:6px;font:500 10px J;opacity:.9">Réserve ton créneau</div>')
+c4=(f'<div style="position:relative;width:212px;height:377px;border-radius:22px;overflow:hidden;background:{SAUGE};box-shadow:0 18px 40px rgba(29,31,32,.18);color:{BEIGE}">'
+    f'<div style="position:absolute;left:14px;top:14px;font:600 11px J;letter-spacing:.06em;opacity:.9">TON SALON</div>'
+    f'<div style="position:absolute;left:16px;right:16px;top:120px;text-align:center"><div style="font:600 34px/1 S">Fermeture</div><div style="margin:12px auto;width:40px;height:1px;background:{BEIGE};opacity:.6"></div>'
+    f'<div style="font:500 13px/1.4 J">Du 24 au 26 décembre</div><div style="margin-top:16px;font:500 italic 20px S">On se retrouve le&nbsp;27&nbsp;✨</div></div></div>')
+lab=lambda t: f'<div style="margin-top:14px;font:600 20px J;color:{NOIR};text-align:center">{t}</div>'
+grid=''.join(f'<div>{c}{lab(l)}</div>' for c,l in [(c1,'Créneaux dispo'),(c2,'Nouvelle prestation'),(c3,'Offre du mois'),(c4,'Fermeture')])
+P8=page(f"""<style>{SER}</style>{head(FN,NOIR)}
 <div style="position:absolute;left:80px;right:80px;top:190px"><h1 style="font:500 88px/1.0 J;letter-spacing:-.045em;color:{NOIR}">Tes visuels Insta, prêts à&nbsp;publier.</h1>
 <p style="margin-top:22px;font:500 29px/1.38 J;color:{GRIS}">À tes couleurs, avec tes polices et tes photos.</p></div>
-<div style="position:absolute;left:80px;right:80px;top:560px;display:grid;grid-template-columns:1fr 1fr;gap:18px">{grid}</div>
-<div style="position:absolute;left:80px;bottom:80px">{cta("Essai gratuit sur gloova.fr")}</div>
-<div style="position:absolute;right:80px;bottom:108px;font:500 22px J;color:{GRIS}">Exemples de visuels</div>""",CREME,1080,1350)
+<div style="position:absolute;left:80px;right:80px;top:560px;display:flex;justify-content:space-between">{grid}</div>
+<div style="position:absolute;left:80px;right:80px;top:1040px;font:500 22px J;color:{GRIS}">Exemples de visuels créés avec Gloova pour un salon d'exemple.</div>
+<div style="position:absolute;left:80px;bottom:80px">{cta("Essai gratuit sur gloova.fr")}</div>""",CREME,1080,1350)
 def story(bg,enc,titre,sous,emoji):
     logo=FB if enc=='#fff' else FN
     return page(f"""{head(logo,enc).replace('top:80px','top:150px')}
