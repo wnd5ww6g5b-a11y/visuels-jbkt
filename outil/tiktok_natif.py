@@ -14,15 +14,17 @@ def card(bg,lines,pos='mid',dim=.35,blur=0,screen=None,note=''):
          'w':'color:#fff;font:800 62px/1.2 J;text-shadow:0 3px 18px rgba(0,0,0,.55)',
          'big':'color:#fff;font:800 92px/1.08 J;letter-spacing:-.02em;text-shadow:0 3px 22px rgba(0,0,0,.6)',
          'small':'color:#fff;font:600 40px/1.35 J;text-shadow:0 2px 12px rgba(0,0,0,.6)',
-         'pink':'display:inline;background:#F4B6C2;color:#1D1F20;padding:.08em .28em;border-radius:.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;font:800 64px/1.42 J'}
+         'raw':'','pink':'display:inline;background:#F4B6C2;color:#1D1F20;padding:.08em .28em;border-radius:.18em;box-decoration-break:clone;-webkit-box-decoration-break:clone;font:800 64px/1.42 J'}
     top={'top':'300px','mid':'50%','low':'1150px'}[pos]
     tr='translateY(-50%)' if pos=='mid' else 'none'
-    body=''.join(f'<div style="margin:18px 0;text-align:center"><span style="{css[s]}">{t}</span></div>' for t,s in lines)
+    body=''.join((t if s=='raw' else f'<div style="margin:18px 0;text-align:center"><span style="{css[s]}">{t}</span></div>') for t,s in lines)
     bgimg=f'<img src="{b64(bg)}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness({1-dim}) blur({blur}px);transform:scale({1.06 if blur else 1})">' if bg else ''
     scr=f'<img src="{b64(screen)}" style="position:absolute;left:90px;top:620px;width:900px;border-radius:48px;box-shadow:0 30px 80px rgba(0,0,0,.5)">' if screen else ''
     nt=f'<div style="position:absolute;left:0;right:0;top:540px;text-align:center;color:rgba(255,255,255,.6);font:500 26px J">{note}</div>' if note else ''
     return f'<html><head><style>{FONT}*{{margin:0;box-sizing:border-box}}body{{width:1080px;height:1920px;position:relative;overflow:hidden;background:#1D1F20;font-family:J}}</style></head><body>{bgimg}{scr}<div style="position:absolute;left:80px;right:80px;top:{top};transform:{tr}">{body}</div>{nt}</body></html>'
-FIN=lambda bg: card(bg,[("L'app qu'on utilise :",'small'),("Gloova 🌸",'box'),("lien en bio",'small')],dim=.55,blur=14)
+FW=b64(A+'/logos/gloova-fleur-blanche.png')
+LOGO=f'<div style="display:flex;justify-content:center;align-items:center;gap:26px;margin:10px 0"><img src="{FW}" style="height:132px"><span style="font:800 128px J;letter-spacing:-.04em;color:#fff">Gloova</span></div>'
+FIN=lambda bg: card(bg,[("L'app qu'on utilise :",'small'),(LOGO,'raw'),("lien en bio 👆",'pink')],dim=.6,blur=14)
 # ---------- VIDÉOS ----------
 VIDEOS={
  'pov-23h':[card(ph('lit-nuit.jpg'),[("POV : il est 23 h 47",'box')],dim=.2),
@@ -129,7 +131,7 @@ async def main():
         async def shot(h,path):
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(150)
             await pg.screenshot(path=path,type='jpeg',quality=92)
-        for name,cards in VIDEOS.items():
+        for name,cards in ({} if 'CARS_ONLY' in os.environ else VIDEOS).items():
             d=f'/home/claude/ttn_{name}'; os.makedirs(d,exist_ok=True); ims=[]; durs=[]
             for i,h in enumerate(cards):
                 f=f'{d}/{i:02d}.jpg'; await shot(h,f); ims.append(f); durs.append(dur_for(h))
