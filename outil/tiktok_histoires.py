@@ -58,7 +58,7 @@ def build(story):
             off=max(0,min(h-ch,fy*h-ch*0.55)) if fy>.3 else 0
             g=sc.get('glow'); gl=''
             if g:
-                gl=f'<div class="glow" style="position:absolute;left:{g[0]*w-14}px;top:{g[1]*h-off-14}px;width:{g[2]*w+28}px;height:{g[3]*h+28}px;border:8px solid #F4B6C2;border-radius:34px;box-shadow:0 0 60px rgba(244,182,194,.9);opacity:0"></div>'
+                gl=f'<div class="glow" style="position:absolute;left:{g[0]*w-10}px;top:{g[1]*h-off-10}px;width:{g[2]*w+20}px;height:{g[3]*h+20}px;border:6px solid #F4B6C2;border-radius:30px;box-shadow:0 0 60px rgba(244,182,194,.9);opacity:0"></div>'
                 d['glow']=a+sc.get('gt',.6)
             inner=(f'<div style="position:absolute;inset:0;background:#1D1F20"></div>'
                    f'<div class="scr" style="position:absolute;left:{x}px;top:{ctop}px;width:{w}px;height:{ch}px;border-radius:48px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)">'
