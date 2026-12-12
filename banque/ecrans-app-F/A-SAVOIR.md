@@ -1,5 +1,7 @@
 # Écrans de l'app Gloova, proposition F (reçus de Karim le 11/12/2026)
 
+- 12/12 19h21 : écrans remplacés par la version « nouvel accueil » (photo du salon en haut) envoyée par Karim : ce sont les bons.
+
 - Karim (11/12) : à considérer comme déjà dans l'app → utilisable dans les posts.
 
 - Maquettes validées de la nouvelle interface pro (iPhone 390×844 en @2x, iPad paysage), même numérotation iPhone / iPad.
