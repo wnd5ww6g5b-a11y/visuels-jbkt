@@ -4,7 +4,7 @@ R='/home/claude/visuels-jbkt/'
 def b64(p): return ('data:image/png;base64,' if p.endswith('png') else 'data:image/jpeg;base64,')+base64.b64encode(open(R+p,'rb').read()).decode()
 A='outil/assets/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-'
 FONT=''.join(f"@font-face{{font-family:J;font-weight:{w};src:url(data:font/woff2;base64,{base64.b64encode(open(R+A+str(w)+'-normal.woff2','rb').read()).decode()})}}" for w in (500,600,700,800))
-T=[('R','banque/cover-reel-tour.jpg','Reel · Ton app a changé'),('I','images/gloova-grille-v2/txt-commission.jpg','Texte · 0 % de commission'),('I','images/gloova-plan-c/site-look.jpg','Site · peau neuve'),
+T=[('R','banque/cover-reel-tour.jpg','Reel · Ton app a changé'),('I','images/gloova-nouveautes/p1.jpg','Texte · 0 % de commission'),('I','images/gloova-plan-c/site-look.jpg','Site · peau neuve'),
    ('I','images/gloova-grille-v2/ipad-accueil.jpg','iPad · ton salon'),('R','banque/cover-reel-dm.jpg',"Reel · Elle t'écrit à 23 h"),('I','images/gloova-grille-v2/txt-dispo.jpg','Texte · Dispo samedi ?'),
    ('C','images/gloova-plan-c/c1.jpg','Carrousel · 8 galères'),('I','images/gloova-grille-v2/site-page-tel.jpg','Site · ta page à ton nom'),('R','banque/cover-reel-couleur.jpg','Reel · App à ta couleur'),
    ('I','images/gloova-grille-v2/txt-question.jpg','Texte · Question du jour'),('C','images/gloova-grille-v2/ordi-agenda.jpg','Carrousel · Sur tous tes écrans'),('I','images/gloova-grille-v2/txt-prix.jpg','Texte · Pas une fortune')]
@@ -28,5 +28,5 @@ async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':1000})
         await pg.set_content(H); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
-        await pg.screenshot(path=R+'images/grille-proposition-gloova-v2.jpg',full_page=True,type='jpeg',quality=90); await b.close()
+        await pg.screenshot(path=R+'images/grille-proposition-gloova-v3.jpg',full_page=True,type='jpeg',quality=90); await b.close()
 asyncio.run(main())

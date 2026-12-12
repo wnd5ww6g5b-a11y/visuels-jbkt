@@ -8,7 +8,7 @@ def b64(p):
     return f'data:{m};base64,'+base64.b64encode(open(p,'rb').read()).decode()
 FONT=''.join(f"@font-face{{font-family:J;font-weight:{w};src:url({b64(f'{A}/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-{w}-normal.woff2')})}}" for w in (500,700,800))
 FN=b64(A+'/logos/gloova-fleur-noire.png')
-NUIT,CREME,ROSE,NOIR='#11131A','#F4F1EE','#F3E2E0','#1D1F20'
+NUIT,CREME,ROSE,NOIR='#1D1F20','#F6F2EE','#F3E2E0','#1D1F20'
 # segments : (début, fin, type, fond, texte, image)
 REELS={
 'reel-app-tour':[
@@ -26,7 +26,7 @@ REELS={
  (12,15,'cta',CREME,"",None)],
 'reel-app-journee':[
  (0,2,'big',NUIT,"Le matin, tu jongles entre <span style='color:#F4B6C2'>3&nbsp;applis</span>&nbsp;?",None),
- (2,3,'big','#F4B6C2',"Une seule suffit.",None),
+ (2,3,'big',ROSE,"Une seule suffit.",None),
  (3,5,'tel',CREME,"Ta journée <span class=a>d'un coup d'œil</span>",I+'02-accueil.png'),
  (5,7,'tel',CREME,"Ton agenda, <span class=a>clair</span>",I+'04-agenda-jour.png'),
  (7,9,'tel',ROSE,"Les <span class=a>allergies</span>, avant le soin",I+'07-rendez-vous.png'),

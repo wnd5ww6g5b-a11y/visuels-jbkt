@@ -27,26 +27,26 @@ HTML=f"""<html><head><style>{FONT}
 .tap{{position:absolute;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;background:rgba(163,69,91,.35);border:5px solid #A3455B;opacity:0}}
 .fic{{position:absolute;left:80px;font:500 26px J}}
 </style></head><body>
-<div class="sc" id="s1" style="background:#11131A">
+<div class="sc" id="s1" style="background:#1D1F20">
  <div class="t" id="t1" style="top:240px;color:#fff;font-size:132px">Elle t'écrit à <span style="color:#F4B6C2">23&nbsp;h</span>…</div>
  <div class="b" id="b1" style="left:80px;top:720px;background:#2B2E38;color:#fff">T'as une dispo samedi&nbsp;? 🙏<span class="h">23:04</span></div>
  <div class="b" id="b2" style="left:80px;top:990px;background:#2B2E38;color:#fff">Tu fais les cils aussi&nbsp;?<span class="h">23:05</span></div>
  <div class="b" id="b3" style="left:80px;top:1230px;background:#2B2E38;color:#fff">C'est combien la pose&nbsp;? 💅<span class="h">23:05</span></div>
 </div>
-<div class="sc" id="s2" style="background:#11131A">
+<div class="sc" id="s2" style="background:#1D1F20">
  <div class="t" id="t2" style="top:240px;color:#fff">Tu réponds le lendemain…</div>
  <div class="b" id="r1" style="right:80px;top:720px;background:#F4B6C2;color:#1D1F20">Coucou&nbsp;! Samedi 10&nbsp;h&nbsp;?<span class="h">08:12</span></div>
  <div class="b" id="r2" style="left:80px;top:990px;background:#2B2E38;color:#fff">Désolée, j'ai réservé ailleurs 😕<span class="h">08:15</span></div>
 </div>
-<div class="sc" id="s3" style="background:#F4B6C2"><div class="big" id="w3" style="color:#1D1F20"></div></div>
-<div class="sc" id="s4" style="background:#F4F1EE">
+<div class="sc" id="s3" style="background:#F3E2E0"><div class="big" id="w3" style="color:#1D1F20"></div></div>
+<div class="sc" id="s4" style="background:#F6F2EE">
  <div class="t" id="t4" style="top:200px;color:#1D1F20">Elle choisit…</div>
  <div class="fic" style="top:470px;color:#8A8580">Écran du site, données fictives</div>
  <div class="tel" style="top:560px"><div class="scr"><img id="ps" src="{PS}" style="position:absolute;left:0;top:0;width:560px">
   <div class="tap" id="tap"></div></div></div>
 </div>
-<div class="sc" id="s5" style="background:#2F9E62"><div class="big" id="w5" style="color:#fff;flex-direction:column;gap:30px"><div style="font-size:220px">✓</div><div>Réservé.</div></div></div>
-<div class="sc" id="s6" style="background:#11131A">
+<div class="sc" id="s5" style="background:#1D1F20"><div class="big" id="w5" style="color:#fff;flex-direction:column;gap:30px"><div style="font-size:220px;color:#F4B6C2">✓</div><div>Réservé.</div></div></div>
+<div class="sc" id="s6" style="background:#1D1F20">
  <div class="t" style="top:200px;color:#fff">Pendant que tu <span style="color:#F4B6C2">dors</span>&nbsp;😴</div>
  <div class="fic" style="top:470px;color:rgba(255,255,255,.5)">Écran de l'app, données fictives</div>
  <div class="tel" style="top:560px"><div class="scr"><img src="{LOCK}" style="width:560px"></div></div>
@@ -55,7 +55,7 @@ HTML=f"""<html><head><style>{FONT}
  {notif('n3','06:30','Nouveau rendez-vous','Jeudi 18:30 · Rehaussement de cils',1100)}
 </div>
 <div class="sc" id="s7" style="background:#1D1F20"><div class="big" id="w7" style="color:#fff;font-size:150px"></div></div>
-<div class="sc" id="s8" style="background:#F4F1EE">
+<div class="sc" id="s8" style="background:#F6F2EE">
  <div style="position:absolute;left:0;right:0;top:520px;display:flex;justify-content:center;align-items:center;gap:26px"><img src="{FN}" style="height:120px"><span style="font:800 110px J;letter-spacing:-.04em;color:#1D1F20">Gloova</span></div>
  <div id="e8" style="position:absolute;left:0;right:0;top:760px;text-align:center;font:800 96px/1.05 J;letter-spacing:-.04em;color:#1D1F20">Essai gratuit.<br><span style="color:#A3455B">Dès 9,99&nbsp;€ / mois.</span></div>
  <div id="c8" style="position:absolute;left:0;right:0;top:1080px;display:flex;justify-content:center"><div style="display:inline-flex;align-items:center;height:130px;padding:0 60px;border-radius:999px;background:#1D1F20;color:#fff;font:800 54px J">gloova.fr · lien en bio</div></div>
