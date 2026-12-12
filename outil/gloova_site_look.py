@@ -3,7 +3,7 @@ src=open('/home/claude/visuels-jbkt/outil/gloova_style_c.py').read()
 exec(src[:src.index('# 1. Accueil')])
 from playwright.async_api import async_playwright
 O='/home/claude/visuels-jbkt/images/gloova-plan-c'
-H=b64(B+'/site-gloova-C/crop-accueil-hero.jpg'); PS=b64(B+'/site-gloova-C/crop-page-salon-tel.jpg')
+H=b64(B+'/site-gloova-D/crop-accueil-hero.jpg'); PS=b64(B+'/site-gloova-C/crop-page-salon-tel.jpg')
 laptop=(f'<div style="width:880px;border-radius:22px 22px 0 0;background:{NOIR};padding:16px 16px 0;box-shadow:0 40px 80px rgba(29,31,32,.18)">'
  f'<div style="display:flex;gap:8px;padding:0 0 12px 6px">'+''.join(f'<span style="width:13px;height:13px;border-radius:50%;background:{c}"></span>' for c in ['#FF5F57','#FEBC2E','#28C840'])+'</div>'
  f'<img src="{H}" style="display:block;width:848px;border-radius:6px 6px 0 0"></div>'
