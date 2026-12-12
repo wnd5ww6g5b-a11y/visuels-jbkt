@@ -133,3 +133,10 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - Ligne à appliquer : douleur → démonstration (écran) → bénéfice concret → appel à l'action. Commencer par la situation vécue par la pro, pas par l'outil.
 - Points qui contredisent les règles actuelles, à trancher par Karim avant application : aucun face caméra (règle du 01/12 : reels avec Karim/Julien) ; rythme 4 reels + 2 carrousels par semaine (règle : 3 posts max) ; horaires à tester 12 h 30 et 19 h.
 - Toujours interdit malgré l'audit : prix d'un concurrent non vérifié (« plus de 80 € par mois »), témoignage ou avis inventé.
+
+## Grille Instagram : beauté visuelle (validée par Karim le 12/12 19h42)
+- Couleurs de base seulement : noir #1D1F20, rose poudré #F3E2E0, crème #F6F2EE. Rose vif #F4B6C2 uniquement pour surligner quelques mots. Pas de rose vif ni de vert en fond.
+- Police : Plus Jakarta Sans fine (500) pour les titres, comme les posts actuels.
+- Motif en diagonales : chaque ligne de 3 suit noir → rose poudré → crème, décalé d'une case par ligne (couleur = (ligne + colonne) modulo 3). Chaque nouveau post prend la couleur de la case qu'il va occuper.
+- Mélange : reels (souvent sur noir), carrousels, images de l'app, du site, de l'iPad et de l'ordinateur, et posts texte seul. Pas trop d'écrans d'iPhone à la suite.
+- Grille de départ (v5) : images/grille-proposition-gloova-v5.jpg. Ambassadrice et 0 % gardés.
