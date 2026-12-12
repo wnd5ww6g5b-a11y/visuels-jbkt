@@ -18,9 +18,9 @@ FIC=lambda t: f'<div style="position:absolute;right:60px;bottom:40px">{fictif(t)
 from PIL import Image
 Image.open(D+'2-site-telephone/06-page-salon.jpg').crop((0,0,390,844)).resize((780,1688)).save('/home/claude/ps_d.jpg',quality=95)
 V={}
-V['ipad-accueil']=page(f"""<div style="position:absolute;left:80px;right:80px;top:170px">{sur("App iPad")}{titre(f"Sur iPad, tout ton salon d'un {hl('coup d’œil')}.",84)}
+V['ipad-accueil']=page_bg(f"""{headc()}<div style="position:absolute;left:80px;right:80px;top:170px">{sur("App iPad")}{titre(f"Sur iPad, tout ton salon d'un {hl('coup d’œil')}.",84)}
 <p style="margin-top:22px;font:500 28px/1.5 J;color:{GRIS2}">Rendez-vous du jour, caisse, équipe, nouvelles réservations. Le même compte que sur ton iPhone.</p></div>
-<div style="position:absolute;left:140px;top:540px">{ipad(b64(B+'/ecrans-app-F/2-ipad/02-accueil.png'),800)}</div>{CTA()}{FIC("Écran de l'app, données fictives")}""")
+<div style="position:absolute;left:140px;top:540px">{ipad(b64(B+'/ecrans-app-F/2-ipad/02-accueil.png'),800)}</div>{CTA()}{FIC("Écran de l'app, données fictives")}""",ROSEP)
 V['ordi-agenda']=page(f"""<div style="position:absolute;left:80px;right:80px;top:170px">{sur("Sur ordinateur")}{titre(f"Ton agenda, aussi sur {hl('ordinateur')}.",88)}
 <p style="margin-top:22px;font:500 28px/1.5 J;color:{GRIS2}">Ta semaine en grand, toute ton équipe, à l'accueil ou depuis chez toi.</p></div>
 <div style="position:absolute;left:140px;top:520px">{laptop(b64(D+'3-espace-pro/04-agenda.jpg'),800)}</div>{CTA()}{FIC("Écran de l'espace pro, données fictives")}""")
@@ -36,7 +36,7 @@ V['txt-commission']=page_bg(f"""{headc()}<div style="position:absolute;left:80px
 V['txt-dispo']=page_bg(f"""{headc()}<div style="position:absolute;left:80px;right:80px;top:330px"><div style="font:500 300px/0.6 J;color:{ROSEV}">“</div>
 <div style="margin-top:-20px;font:500 120px/1.02 J;letter-spacing:-.045em;color:{NOIR}">T'as une dispo samedi&nbsp;?</div>
 <p style="margin-top:50px;font:500 36px/1.5 J;color:{GRIS2}">Si tu reçois ce message tous les jours, il est temps de mettre <b style="color:{NOIR}">ton lien de réservation en bio</b>.</p></div>
-<div style="position:absolute;left:80px;bottom:80px;font:700 30px J;color:{NOIR}">gloova.fr · lien en bio</div>""",FOND)
+<div style="position:absolute;left:80px;bottom:80px;font:700 30px J;color:{NOIR}">gloova.fr · lien en bio</div>""",ROSEP)
 V['txt-question']=page_bg(f"""{headc('#fff',FB)}<div style="position:absolute;left:80px;right:80px;top:250px"><div style="font:700 24px J;letter-spacing:.14em;color:{ROSEV}">QUESTION DU JOUR</div>
 <div style="margin-top:24px;font:500 96px/1.04 J;letter-spacing:-.04em;color:#fff">Tu prends tes rendez-vous comment&nbsp;?</div>
 <div style="margin-top:56px;display:flex;flex-direction:column;gap:18px">{''.join(f'<div style="display:flex;align-items:center;gap:26px;padding:28px 34px;border-radius:26px;background:rgba(255,255,255,.08);font:600 38px J;color:#fff"><span style="color:{ROSEV};font-weight:800">{i}</span>{t}</div>' for i,t in [("1","En message privé"),("2","Au téléphone"),("3","Sur un agenda papier"),("4","Avec une appli")])}</div>
