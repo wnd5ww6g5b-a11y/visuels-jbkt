@@ -63,7 +63,7 @@ function setT(t){{
  pop(document.getElementById('b2'),t,2.35); pop(document.getElementById('b3'),t,3.0);
  const t2=document.getElementById('t2'); t2.innerHTML=t<3.0?'Tu réponds le lendemain…':'…<span style="color:#F4B6C2">trop tard</span>.';
  const z=(id,t0,t1,y0,y1,s0,s1)=>{{const k=ease((t-t0)/(t1-t0));const el=document.getElementById(id);el.style.transform=`translateX(-50%) translateY(${{y0+(y1-y0)*k}}px) scale(${{s0+(s1-s0)*((t-t0)/(t1-t0))}})`;}};
- z('p3',4,4.5,500,0,1,1.06); z('p4',6.5,7,500,0,1,1.06); z('p5',9,9.4,400,0,1,1.04);
+ ['p3','p4','p5'].forEach(id=>document.getElementById(id).style.transform='translateX(-50%)');
  const n=document.getElementById('notif'); const kn=ease((t-9.6)/.25); n.style.opacity=t<9.6?0:1; n.style.transform=`translateY(${{-200*(1-kn)}}px)`;
  pop(document.getElementById('t6'),t,11.5,.2); pop(document.getElementById('l6'),t,12.0,.2); pop(document.getElementById('c6'),t,12.5,.2);
 }}
