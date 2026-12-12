@@ -128,3 +128,8 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - Hashtags : 4 à 7, pas plus (confirmé par Karim le 10/12).
 - Ne pas parler des SMS promo : l'offre n'est pas encore lancée (brief du 10/12).
 - Nouveautés réelles : zéro commission (seuls les frais Stripe), boutique click & collect (Pro+ et Ultra), forfaits et cures, bons cadeaux validité 3 mois à 3 ans, liens et QR codes de paiement, prix heures creuses et dernière minute, rendez-vous dans le calendrier du téléphone, export comptable Excel, kit réseaux sociaux, notifications sur le téléphone.
+
+## Audit Instagram du 12/12 (fichier gloova-audit-instagram-1212.md) — en attente des choix de Karim
+- Ligne à appliquer : douleur → démonstration (écran) → bénéfice concret → appel à l'action. Commencer par la situation vécue par la pro, pas par l'outil.
+- Points qui contredisent les règles actuelles, à trancher par Karim avant application : aucun face caméra (règle du 01/12 : reels avec Karim/Julien) ; rythme 4 reels + 2 carrousels par semaine (règle : 3 posts max) ; horaires à tester 12 h 30 et 19 h.
+- Toujours interdit malgré l'audit : prix d'un concurrent non vérifié (« plus de 80 € par mois »), témoignage ou avis inventé.
