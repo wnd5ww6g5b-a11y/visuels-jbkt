@@ -99,7 +99,7 @@ async def frames():
             await pg.evaluate(f'setT({i/FPS})')
             await pg.screenshot(path=f'{FR}/f{i:04d}.jpg',type='jpeg',quality=90)
         await b.close()
-def audio(path,sr=44100,bpm=120):
+def audio(path,sr=44100,bpm=120,musique=True):
     n=int(DUR*sr); out=np.zeros(n); beat=60/bpm; rng=np.random.default_rng(3)
     tt=lambda d: np.arange(int(d*sr))/sr
     def add(sig,t,g=1):
@@ -116,7 +116,7 @@ def audio(path,sr=44100,bpm=120):
     notes=[55,55,51.9,49]  # 808 : La, La, Sol#, Sol
     def b808(f,d): 
         x=tt(d); return np.tanh(2.2*np.sin(2*np.pi*f*x))*np.exp(-x*1.8)*.32
-    for k in range(int(DUR/beat)):
+    for k in (range(int(DUR/beat)) if musique else []):
         t=k*beat
         if t<2.0:   # hook : kick sourd + hats pour tenir l'attention
             if k%2==0: add(kick,t,.6)
@@ -140,7 +140,11 @@ def audio(path,sr=44100,bpm=120):
     out=np.tanh(out*1.3); out=out/np.max(np.abs(out))*.9
     with wave.open(path,'w') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((out*32767).astype(np.int16).tobytes())
-asyncio.run(frames()); audio('/home/claude/tt2.wav')
+import sys
+if 'audio' not in sys.argv: asyncio.run(frames())
+audio('/home/claude/tt2.wav'); audio('/home/claude/tt2-sfx.wav',musique=False)
 tmp=OUT+'/tiktok-dm-23h-v2.tmp.mp4'
 subprocess.run(['ffmpeg','-y','-loglevel','error','-framerate',str(FPS),'-i',f'{FR}/f%04d.jpg','-i','/home/claude/tt2.wav','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest',tmp],check=True)
 os.replace(tmp,OUT+'/tiktok-dm-23h-v2.mp4')
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',OUT+'/tiktok-dm-23h-v2.mp4','-i','/home/claude/tt2-sfx.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-shortest',OUT+'/tiktok-dm-23h-v2-bruitages.tmp.mp4'],check=True)
+os.replace(OUT+'/tiktok-dm-23h-v2-bruitages.tmp.mp4',OUT+'/tiktok-dm-23h-v2-bruitages.mp4')
