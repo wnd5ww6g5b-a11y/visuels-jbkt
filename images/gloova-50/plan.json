@@ -1,0 +1,402 @@
+[
+ {
+  "id": "r-liste-attente",
+  "fmt": "image",
+  "cap": "Une annulation ? Ta place se remplit 🙌\n\nLa liste d'attente te montre les clientes qui attendent ce créneau.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "R",
+  "k": 0
+ },
+ {
+  "id": "c-ordi-accueil",
+  "fmt": "image",
+  "cap": "Ton tableau de bord, sur grand écran 💻\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "C",
+  "k": 1
+ },
+ {
+  "id": "reel-annulation",
+  "fmt": "reel",
+  "cap": "Une annulation à 9 h ? Pas de panique 😮‍💨\n\nLa liste d'attente te montre qui attend un créneau. Tu préviens en un clic, la place se remplit.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "N",
+  "k": 2
+ },
+ {
+  "id": "c-semaine",
+  "fmt": "image",
+  "cap": "Ta semaine, en couleurs 🎨\n\nUne couleur par praticienne.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "C",
+  "k": 3
+ },
+ {
+  "id": "dk-rentable",
+  "fmt": "image",
+  "cap": "Le rendez-vous le plus rentable, c'est celui que tu ne perds pas ✨\n\nConfirmation tout de suite, rappel la veille, et une liste d'attente si quelqu'un annule.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "N",
+  "k": 4
+ },
+ {
+  "id": "r-ipad-jour",
+  "fmt": "image",
+  "cap": "Ton agenda du jour, en grand 📅\n\nSur iPad, à l'accueil, tout le monde voit la journée.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "R",
+  "k": 5
+ },
+ {
+  "id": "dk-lockscreen",
+  "fmt": "image",
+  "cap": "Une notif à chaque réservation 🔔\n\nTu es en soin ? Pas grave. Tu verras la réservation dès que tu regardes ton téléphone.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "N",
+  "k": 6
+ },
+ {
+  "id": "car-fetes",
+  "fmt": "carousel",
+  "ht": "b",
+  "cap": "Prépare les fêtes avec Gloova 🎄\n\nCartes cadeaux, congés, liste d'attente : 3 réglages avant Noël.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "R",
+  "k": 7
+ },
+ {
+  "id": "c-3signes",
+  "fmt": "image",
+  "cap": "3 signes qu'il te faut un agenda en ligne 👀\n\nTu te reconnais ? Dis-nous combien en commentaire.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "C",
+  "k": 8
+ },
+ {
+  "id": "r-site-trouver",
+  "fmt": "image",
+  "cap": "Tes futurs clients te trouvent sur gloova.fr 📍\n\nIls cherchent un soin près de chez eux, voient les créneaux libres et réservent.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "R",
+  "k": 9
+ },
+ {
+  "id": "car-installer",
+  "fmt": "carousel",
+  "ht": "c",
+  "cap": "Installer Gloova en 10 minutes ⏱️\n\nEt si tu préfères, on peut le faire avec toi.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "C",
+  "k": 10
+ },
+ {
+  "id": "car-premier-jour",
+  "fmt": "carousel",
+  "ht": "b",
+  "cap": "5 réglages à faire le premier jour sur Gloova 📌\n\nEnregistre ce post, tu le feras en 10 minutes.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "N",
+  "k": 11
+ },
+ {
+  "id": "c-ordi-clients",
+  "fmt": "image",
+  "cap": "Ton fichier clients, enfin rangé 🗂️\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "C",
+  "k": 12
+ },
+ {
+  "id": "reel-creer-salon",
+  "fmt": "reel",
+  "cap": "Créer ton salon sur Gloova, c'est 3 étapes ⏱️\n\nToi, ton salon, tes premières prestations. Et ta page de réservation est en ligne.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "N",
+  "k": 13
+ },
+ {
+  "id": "r-txt-rappel",
+  "fmt": "image",
+  "cap": "Un rappel la veille. Moins de lapins 🐰\n\nLe rappel part tout seul, tu n'as rien à faire.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "R",
+  "k": 14
+ },
+ {
+  "id": "dk-vrai-faux",
+  "fmt": "image",
+  "cap": "Vrai ou faux ? « Un agenda en ligne, c'est trop cher. » 🤔\n\nFaux. Gloova est gratuit pour commencer (jusqu'à 5 rendez-vous par mois). Le Pro, c'est 9,99 € TTC par mois, sans engagement et sans commission.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "N",
+  "k": 15
+ },
+ {
+  "id": "r-cadeaux",
+  "fmt": "image",
+  "cap": "Noël approche 🎁 Tes cartes cadeaux sont prêtes ?\n\nAvec Gloova (Pro+ et Ultra), tu les vends au salon ou en ligne.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "R",
+  "k": 16
+ },
+ {
+  "id": "c-nouveau-rdv",
+  "fmt": "image",
+  "cap": "Un rendez-vous en 3 gestes ✌️\n\nLa cliente, le soin, le créneau. C'est tout.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "C",
+  "k": 17
+ },
+ {
+  "id": "r-ipad-clientes",
+  "fmt": "image",
+  "cap": "Toutes tes clientes, à portée de main 💁‍♀️\n\nSur iPad, la fiche s'ouvre à côté de la liste.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "R",
+  "k": 18
+ },
+ {
+  "id": "c-24h",
+  "fmt": "image",
+  "cap": "Ta page est ouverte 24 h/24. Toi, non 😌\n\nTes clients réservent quand ils veulent.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "C",
+  "k": 19
+ },
+ {
+  "id": "dk-ipad-semaine",
+  "fmt": "image",
+  "cap": "Toute ton équipe sur un seul écran 👩‍🎨👩‍🎨👨‍🎨\n\nSur iPad, chaque praticienne a sa colonne. Idéal à l'accueil.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "N",
+  "k": 20
+ },
+ {
+  "id": "car-journee",
+  "fmt": "carousel",
+  "ht": "b",
+  "cap": "Une journée avec la nouvelle app Gloova ☀️\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "C",
+  "k": 21
+ },
+ {
+  "id": "reel-cloture",
+  "fmt": "reel",
+  "cap": "18 h 59. Tu fermes ta caisse en 1 minute ✅\n\nLa caisse du jour, les rendez-vous à vérifier, et tes chiffres du mois.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "N",
+  "k": 22
+ },
+ {
+  "id": "r-txt-gratuit",
+  "fmt": "image",
+  "cap": "Gratuit pour commencer 🌸\n\nTa page de réservation, ton agenda, jusqu'à 5 rendez-vous par mois. Sans carte bancaire.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "R",
+  "k": 23
+ },
+ {
+  "id": "car-chiffres",
+  "fmt": "carousel",
+  "ht": "b",
+  "cap": "Tes chiffres, sans tableur 📊\n\nChiffre d'affaires, dépenses, remplissage par jour : tout est dans l'app.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "N",
+  "k": 24
+ },
+ {
+  "id": "car-cote-cliente",
+  "fmt": "carousel",
+  "ht": "c",
+  "cap": "Comment tes clients réservent chez toi, étape par étape 📱\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "R",
+  "k": 25
+ },
+ {
+  "id": "c-ordi-finances",
+  "fmt": "image",
+  "cap": "Tes finances du mois, claires 📈\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "C",
+  "k": 26
+ },
+ {
+  "id": "r-fiche",
+  "fmt": "image",
+  "cap": "Chaque cliente a son historique 📒\n\nSes soins, tes notes (« préfère le samedi matin »), ses allergies.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "R",
+  "k": 27
+ },
+ {
+  "id": "c-stats",
+  "fmt": "image",
+  "cap": "Tes jours calmes, enfin visibles 📉📈\n\nLe remplissage jour par jour, pour savoir quand faire une offre.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "C",
+  "k": 28
+ },
+ {
+  "id": "dk-sondage-messages",
+  "fmt": "image",
+  "cap": "Sois honnête : combien de messages pour caler UN rendez-vous ? 😅\n\nRéponds en commentaire, A, B, C ou D 👇\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "N",
+  "k": 29
+ },
+ {
+  "id": "c-engagement",
+  "fmt": "image",
+  "cap": "Sans engagement. Tu restes parce que ça marche 🤍\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "C",
+  "k": 30
+ },
+ {
+  "id": "reel-allergies",
+  "fmt": "reel",
+  "cap": "Ta cliente a une allergie ? Tu le sais avant le soin ⚠️\n\nLa question est posée à la réservation. L'alerte s'affiche sur son rendez-vous et sur sa fiche.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "N",
+  "k": 31
+ },
+ {
+  "id": "r-ipad-caisse",
+  "fmt": "image",
+  "cap": "Ta caisse du jour, au comptoir 💳\n\nSur iPad, tu encaisses et tu clôtures ta journée.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "R",
+  "k": 32
+ },
+ {
+  "id": "dk-actions",
+  "fmt": "image",
+  "cap": "Tout se fait en un geste 👆\n\nNouveau rendez-vous, bloquer un créneau, encaisser, vendre un bon cadeau : un appui sur la fleur et c'est parti.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "N",
+  "k": 33
+ },
+ {
+  "id": "r-txt-fermeture",
+  "fmt": "image",
+  "cap": "Ta check-list de fin d'année ✅\n\nEnregistre-la pour ne rien oublier avant de fermer.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "R",
+  "k": 34
+ },
+ {
+  "id": "car-lien-bio",
+  "fmt": "carousel",
+  "ht": "d",
+  "cap": "Mettre ton lien de réservation dans ta bio Instagram 📲\n\nEnregistre ce tuto.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "C",
+  "k": 35
+ },
+ {
+  "id": "r-stock",
+  "fmt": "image",
+  "cap": "Ton stock te prévient avant la rupture 🧴\n\nUne alerte s'affiche quand il reste peu de produit.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "R",
+  "k": 36
+ },
+ {
+  "id": "c-site-blog",
+  "fmt": "image",
+  "cap": "Des conseils pour remplir ton agenda 📚\n\nLe blog Gloova : des articles courts, pour les pros de la beauté.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "C",
+  "k": 37
+ },
+ {
+  "id": "car-semaine-type",
+  "fmt": "carousel",
+  "ht": "d",
+  "cap": "Ta semaine avec Gloova, du lundi au samedi 🗓️\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "N",
+  "k": 38
+ },
+ {
+  "id": "c-sondage-pire",
+  "fmt": "image",
+  "cap": "Ton pire moment de la semaine ? 😩\n\nRéponds A, B, C ou D en commentaire 👇\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "C",
+  "k": 39
+ },
+ {
+  "id": "reel-site",
+  "fmt": "reel",
+  "cap": "Tes clients te trouvent sur gloova.fr 🔎\n\nIls cherchent un soin près de chez eux, voient tes créneaux libres et réservent.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "N",
+  "k": 40
+ },
+ {
+  "id": "car-formules",
+  "fmt": "carousel",
+  "ht": "c",
+  "cap": "Quelle formule Gloova pour toi ? 🤍\n\nGratuit, Pro, Pro+ ou Ultra. Sans engagement, sans commission.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "R",
+  "k": 41
+ },
+ {
+  "id": "dk-bio",
+  "fmt": "image",
+  "cap": "Ton lien en bio travaille pendant que tu dors 🌙\n\nTes clients réservent à 23 h, le dimanche, pendant tes soins.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "N",
+  "k": 42
+ },
+ {
+  "id": "r-site-tarifs",
+  "fmt": "image",
+  "cap": "Un prix fixe, zéro commission 💸\n\nPro dès 9,99 € TTC par mois, sans engagement.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "R",
+  "k": 43
+ },
+ {
+  "id": "c-ma-page",
+  "fmt": "image",
+  "cap": "Ta page de réservation, tes règles ⚙️\n\nRéservation en ligne, question allergies, QR code pour ton comptoir.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "C",
+  "k": 44
+ },
+ {
+  "id": "r-prestations",
+  "fmt": "image",
+  "cap": "Tes soins avec photo et prix 📸\n\nTes clients savent exactement ce qu'ils réservent.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "R",
+  "k": 45
+ },
+ {
+  "id": "car-nouvelle-app",
+  "fmt": "carousel",
+  "ht": "b",
+  "cap": "Ce qui change dans la nouvelle app Gloova ✨\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "C",
+  "k": 46
+ },
+ {
+  "id": "reel-equipe",
+  "fmt": "reel",
+  "cap": "Ton équipe, tes horaires, tes congés : tout au même endroit 👯‍♀️\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "N",
+  "k": 47
+ },
+ {
+  "id": "c-txt-acompte",
+  "fmt": "image",
+  "cap": "Un acompte en ligne, un rendez-vous tenu 🤝\n\nPour tes soins longs, l'acompte se paie à la réservation (Pro+ et Ultra).\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "C",
+  "k": 48
+ },
+ {
+  "id": "dk-30sec",
+  "fmt": "image",
+  "cap": "Ce que tes clients veulent vraiment 👇\n\nRéserver vite, quand ils veulent, sans t'appeler. Gloova leur donne exactement ça.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "N",
+  "k": 49
+ }
+]
