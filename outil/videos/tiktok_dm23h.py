@@ -31,7 +31,7 @@ HTML=f"""<html><head><style>{FONT}
 </div>
 <div class="sc" id="s3" style="background:#F4F1EE">
  <div class="t" style="top:200px;color:#1D1F20">Avec <span class="hl">Gloova</span>, ton lien est en bio 👇</div>
- <div class="tel" id="p3" style="top:640px"><img src="{IM['mapage']}"></div>
+ <div class="tel" id="p3" style="top:700px"><img src="{IM['mapage']}"></div>
 </div>
 <div class="sc" id="s4" style="background:#F3E2E0">
  <div class="t" style="top:200px;color:#1D1F20">Elle voit tes créneaux et réserve <span class="hl" style="background:linear-gradient(180deg,transparent 56%,#fff 56%,#fff 92%,transparent 92%)">seule</span>.</div>
@@ -39,8 +39,8 @@ HTML=f"""<html><head><style>{FONT}
 </div>
 <div class="sc" id="s5" style="background:#11131A">
  <div class="t" style="top:200px;color:#fff">Même quand tu <span style="color:#F4B6C2">dors</span> 😴</div>
- <div class="tel" id="p5" style="top:640px"><img src="{IM['lock']}"></div>
- <div id="notif" style="position:absolute;left:150px;right:150px;top:760px;padding:30px 34px;border-radius:40px;background:rgba(255,255,255,.96);display:flex;gap:24px;align-items:center;box-shadow:0 30px 60px rgba(0,0,0,.35)">
+ <div class="tel" id="p5" style="top:700px"><img src="{IM['lock']}"></div>
+ <div id="notif" style="position:absolute;left:150px;right:150px;top:820px;padding:30px 34px;border-radius:40px;background:rgba(255,255,255,.96);display:flex;gap:24px;align-items:center;box-shadow:0 30px 60px rgba(0,0,0,.35)">
   <div style="width:90px;height:90px;border-radius:22px;background:#1D1F20;display:flex;align-items:center;justify-content:center;flex:none"><img src="{IM['fleurB']}" style="height:52px"></div>
   <div><div style="font:700 30px J;color:#1D1F20">Gloova · maintenant</div><div style="margin-top:4px;font:600 34px/1.25 J;color:#1D1F20">Nouveau rendez-vous<br>Samedi 10:00 · Pose gel</div></div></div>
 </div>
