@@ -99,7 +99,7 @@ async def frames():
             await pg.evaluate(f'setT({i/FPS})')
             await pg.screenshot(path=f'{FR}/f{i:04d}.jpg',type='jpeg',quality=90)
         await b.close()
-def audio(path,sr=44100,bpm=120,musique=True):
+def audio(path,sr=44100,bpm=120,musique=True,souffle=True):
     n=int(DUR*sr); out=np.zeros(n); beat=60/bpm; rng=np.random.default_rng(3)
     tt=lambda d: np.arange(int(d*sr))/sr
     def add(sig,t,g=1):
@@ -130,21 +130,28 @@ def audio(path,sr=44100,bpm=120,musique=True):
         for h in ((0,.25,.5,.75,.875) if roll else (0,.5)): add(hat,t+h*beat)
         if k%2==0: add(b808(notes[(k//4)%4],beat*1.8),t)
     # montée avant la chute
-    x=tt(.75); riser=rng.standard_normal(len(x))*(x/.75)**2*.18; add(riser,3.0)
+    x=tt(.75); riser=rng.standard_normal(len(x))*(x/.75)**2*.18
+    if souffle: add(riser,3.0)
+    else:
+        boom=np.sin(2*np.pi*(38+60*np.exp(-tt(.9)*6))*tt(.9))*np.exp(-tt(.9)*3)
+        x=tt(.04); tap=np.sin(2*np.pi*1800*x)*np.exp(-x*120)*.25
     add(boom,4.0); add(boom,12.0,.7)
     for a in (.2,.7,1.2,9.75,10.25,10.75): add(ding,a)
     for a in (2.5,3.0,4,4.25,4.5,4.75,8.5,12,12.5,13,13.5,14): add(pop,a)
     for a in (6.0,7.0,7.5,8.1): add(tap,a)
-    for a in (2.0,5.0,9.5,14.0): add(whoosh,a-.15)
+    for a in ((2.0,5.0,9.5,14.0) if souffle else ()): add(whoosh,a-.15)
     out[int(16.2*sr):]*=np.linspace(1,0,n-int(16.2*sr))
     out=np.tanh(out*1.3); out=out/np.max(np.abs(out))*.9
     with wave.open(path,'w') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((out*32767).astype(np.int16).tobytes())
 import sys
 if 'audio' not in sys.argv: asyncio.run(frames())
-audio('/home/claude/tt2.wav'); audio('/home/claude/tt2-sfx.wav',musique=False)
+audio('/home/claude/tt2.wav'); audio('/home/claude/tt2-sfx.wav',musique=False); audio('/home/claude/tt2-sfx-propre.wav',musique=False,souffle=False)
 tmp=OUT+'/tiktok-dm-23h-v2.tmp.mp4'
 subprocess.run(['ffmpeg','-y','-loglevel','error','-framerate',str(FPS),'-i',f'{FR}/f%04d.jpg','-i','/home/claude/tt2.wav','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest',tmp],check=True)
 os.replace(tmp,OUT+'/tiktok-dm-23h-v2.mp4')
 subprocess.run(['ffmpeg','-y','-loglevel','error','-i',OUT+'/tiktok-dm-23h-v2.mp4','-i','/home/claude/tt2-sfx.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-shortest',OUT+'/tiktok-dm-23h-v2-bruitages.tmp.mp4'],check=True)
 os.replace(OUT+'/tiktok-dm-23h-v2-bruitages.tmp.mp4',OUT+'/tiktok-dm-23h-v2-bruitages.mp4')
+
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',OUT+'/tiktok-dm-23h-v2.mp4','-i','/home/claude/tt2-sfx-propre.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-shortest',OUT+'/tiktok-dm-23h-v4.tmp.mp4'],check=True)
+os.replace(OUT+'/tiktok-dm-23h-v4.tmp.mp4',OUT+'/tiktok-dm-23h-v4.mp4')
