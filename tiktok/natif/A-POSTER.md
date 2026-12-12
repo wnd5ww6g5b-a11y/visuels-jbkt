@@ -8,15 +8,15 @@
 Photos : Unsplash (licence libre), voir banque/photos-unsplash/tt/CREDITS.md.
 
 ## 2026-12-14 12:30
-- Fichier : `phrases-clientes.mp4`
-- Légende : Laquelle t'as entendue aujourd'hui ? 😂 #estheticienne #onglerie #institutdebeaute #pourtoi
+- Fichier : `retard-v2.mp4`
+- Légende : « 5 min max » 😐 Ta pire retardataire, c'était combien ? #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-14 19:00
 - Fichier : `car-dit-pense/`
 - Légende : Ce que je dis vs ce que je pense 🤭 Tu te reconnais ? #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-15 12:30
-- Fichier : `pov-23h.mp4`
+- Fichier : `pov-23h-v2.mp4`
 - Légende : Le message de 23 h 47… 🫠 Ça t'arrive aussi ? #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-15 19:00
@@ -28,7 +28,7 @@ Photos : Unsplash (licence libre), voir banque/photos-unsplash/tt/CREDITS.md.
 - Légende : Tag une collègue qui comprend 😮‍💨 #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-16 19:00
-- Fichier : `decembre.mp4`
+- Fichier : `decembre-v2.mp4`
 - Légende : Décembre en institut 🎁 Toi aussi ? #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-17 12:30
@@ -36,7 +36,7 @@ Photos : Unsplash (licence libre), voir banque/photos-unsplash/tt/CREDITS.md.
 - Légende : Les 4 types de clientes 😂 Laquelle cette semaine ? #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-17 19:00
-- Fichier : `lapin.mp4`
+- Fichier : `lapin-v2.mp4`
 - Légende : Le lapin de 1 h 30… 🐰 Tu demandes un acompte, toi ? #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-18 12:30
@@ -48,7 +48,7 @@ Photos : Unsplash (licence libre), voir banque/photos-unsplash/tt/CREDITS.md.
 - Légende : Ta check-list avant les fêtes ✅ #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-19 12:30
-- Fichier : `samedi-mardi.mp4`
+- Fichier : `mardi-v2.mp4`
 - Légende : Samedi complet, mardi vide 🙃 Tu fais comment ? #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-19 19:00
@@ -56,7 +56,7 @@ Photos : Unsplash (licence libre), voir banque/photos-unsplash/tt/CREDITS.md.
 - Légende : 5 erreurs qui vident ton agenda 👀 La 3 est la pire. #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-20 12:30
-- Fichier : `allergie.mp4`
+- Fichier : `allergie-v2.mp4`
 - Légende : À la réservation, pas pendant le soin 😬 #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-21 12:30
@@ -68,7 +68,7 @@ Photos : Unsplash (licence libre), voir banque/photos-unsplash/tt/CREDITS.md.
 - Légende : Remplir tes créneaux calmes sans casser tes prix 💡 #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-22 19:00
-- Fichier : `pas-dans-agenda.mp4`
+- Fichier : `introuvable-v2.mp4`
 - Légende : Le pire moment de la semaine 😳 #estheticienne #onglerie #institutdebeaute #pourtoi
 
 ## 2026-12-23 12:30
