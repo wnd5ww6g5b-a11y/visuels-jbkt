@@ -140,3 +140,10 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - Motif en diagonales : chaque ligne de 3 suit noir → rose poudré → crème, décalé d'une case par ligne (couleur = (ligne + colonne) modulo 3). Chaque nouveau post prend la couleur de la case qu'il va occuper.
 - Mélange : reels (souvent sur noir), carrousels, images de l'app, du site, de l'iPad et de l'ordinateur, et posts texte seul. Pas trop d'écrans d'iPhone à la suite.
 - Grille de départ (v5) : images/grille-proposition-gloova-v5.jpg. Ambassadrice et 0 % gardés.
+
+## Feed Instagram : publier par rangées de 3 (règle du 12/12, 23h)
+- La page suit le motif en diagonale (noir #1D1F20 / rose poudré #F3E2E0 / crème #F6F2EE). Instagram ajoute chaque post en haut à gauche et décale tout : on publie donc **3 posts d'un coup (une rangée)**, sinon la colonne de gauche se décale.
+- Ordre dans une rangée : publier la case de droite en premier, puis le milieu, puis la gauche.
+- Couleurs de la prochaine rangée = rangée du haut décalée d'une case vers la droite (ex. haut actuel N R C → prochaine rangée C N R, puis R C N, puis N R C).
+- Chaque rangée : 1 case noire (reel ou post texte sombre), 1 rose, 1 crème ; varier app / site / iPad / ordinateur / texte seul / carrousel.
+- Plan en cours : outil/gloova_suite.py (7 rangées du 14/12 au 31/12), maquette images/grille-gloova-suite.jpg.

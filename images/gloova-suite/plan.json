@@ -1,0 +1,233 @@
+[
+ {
+  "id": "c-relancer",
+  "fmt": "image",
+  "cap": "Les clientes à relancer s'affichent toutes seules 💌\n\nPas revue depuis 3 mois ? Un clic sur « Relancer » et c'est fait.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "C",
+  "date": "2026-12-14",
+  "row": 1,
+  "c": 0,
+  "pub_order": 2
+ },
+ {
+  "id": "reel-absente",
+  "fmt": "reel",
+  "cap": "Elle n'est pas venue ? Ton acompte est conservé 🤝\n\nAvec l'acompte en ligne (Pro+ et Ultra), un rendez-vous manqué ne te coûte plus rien.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "N",
+  "date": "2026-12-14",
+  "row": 1,
+  "c": 1,
+  "pub_order": 1
+ },
+ {
+  "id": "r-qr",
+  "fmt": "image",
+  "cap": "Un QR code pour ton comptoir 📲\n\nTes clients le scannent et reprennent rendez-vous avant de partir.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "R",
+  "date": "2026-12-14",
+  "row": 1,
+  "c": 2,
+  "pub_order": 0
+ },
+ {
+  "id": "r-promo",
+  "fmt": "image",
+  "cap": "Une offre pour remplir tes jours calmes ? 🏷️\n\nCrée un code promo en quelques secondes (Pro+ et Ultra).\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "R",
+  "date": "2026-12-16",
+  "row": 2,
+  "c": 0,
+  "pub_order": 2
+ },
+ {
+  "id": "c-site-ville",
+  "fmt": "image",
+  "cap": "Ton métier, ta ville 📍\n\nSur gloova.fr, tes futurs clients trouvent les salons près de chez eux.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "C",
+  "date": "2026-12-16",
+  "row": 2,
+  "c": 1,
+  "pub_order": 1
+ },
+ {
+  "id": "dk-sondage-fetes",
+  "fmt": "image",
+  "cap": "Tu fermes combien de jours pour les fêtes ? 🎄\n\nRéponds A, B, C ou D en commentaire 👇\n\nAstuce : bloque tes congés dans Gloova, ta page n'affichera aucun créneau.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "N",
+  "date": "2026-12-16",
+  "row": 2,
+  "c": 2,
+  "pub_order": 0
+ },
+ {
+  "id": "reel-relance",
+  "fmt": "reel",
+  "cap": "Une cliente pas revue depuis 95 jours ? 👀\n\nGloova te la montre. Tu la relances, elle reprend rendez-vous.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "N",
+  "date": "2026-12-18",
+  "row": 3,
+  "c": 0,
+  "pub_order": 2
+ },
+ {
+  "id": "r-ipad-equipe",
+  "fmt": "image",
+  "cap": "Invite une collègue 👯‍♀️\n\nElle reçoit un lien pour voir son agenda. Tu choisis qui est réservable en ligne.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "R",
+  "date": "2026-12-18",
+  "row": 3,
+  "c": 1,
+  "pub_order": 1
+ },
+ {
+  "id": "c-txt-noel",
+  "fmt": "image",
+  "cap": "Ce Noël, offre-toi des soirées sans messages 🎁\n\nTes clients réservent seuls sur ta page. Toi, tu profites.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "C",
+  "date": "2026-12-18",
+  "row": 3,
+  "c": 2,
+  "pub_order": 0
+ },
+ {
+  "id": "car-reglages",
+  "fmt": "carousel",
+  "ht": "c",
+  "cap": "3 réglages de réservation qui changent tout ⚙️\n\nEnregistre ce post.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "col": "C",
+  "date": "2026-12-20",
+  "row": 4,
+  "c": 0,
+  "pub_order": 2
+ },
+ {
+  "id": "dk-resume",
+  "fmt": "image",
+  "cap": "Chaque matin à 8 h, ton résumé du jour ☕\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "N",
+  "date": "2026-12-20",
+  "row": 4,
+  "c": 1,
+  "pub_order": 1
+ },
+ {
+  "id": "r-site-app",
+  "fmt": "image",
+  "cap": "Ton salon dans la poche 📱\n\nL'app Gloova est gratuite sur l'App Store.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "R",
+  "date": "2026-12-20",
+  "row": 4,
+  "c": 2,
+  "pub_order": 0
+ },
+ {
+  "id": "r-txt-merci",
+  "fmt": "image",
+  "cap": "Un merci après le soin, un retour plus vite 💗\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "R",
+  "date": "2026-12-22",
+  "row": 5,
+  "c": 0,
+  "pub_order": 2
+ },
+ {
+  "id": "c-ordi-prestations",
+  "fmt": "image",
+  "cap": "Tes prestations, bien rangées 🗂️\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "C",
+  "date": "2026-12-22",
+  "row": 5,
+  "c": 1,
+  "pub_order": 1
+ },
+ {
+  "id": "reel-deplacer",
+  "fmt": "reel",
+  "cap": "Déplacer un rendez-vous ? 2 secondes ⏱️\n\nTa cliente est prévenue, ton agenda se met à jour.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "N",
+  "date": "2026-12-22",
+  "row": 5,
+  "c": 2,
+  "pub_order": 0
+ },
+ {
+  "id": "dk-bilan",
+  "fmt": "image",
+  "cap": "2026, c'est fait. Prête pour 2027 ? ✨\n\nOuvre tes créneaux de janvier : tes clients réservent pendant les fêtes.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "N",
+  "date": "2026-12-27",
+  "row": 6,
+  "c": 0,
+  "pub_order": 2
+ },
+ {
+  "id": "r-fidelite",
+  "fmt": "image",
+  "cap": "Tes clientes fidèles, récompensées 💝\n\nDes points fidélité à chaque visite (Pro+ et Ultra).\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "R",
+  "date": "2026-12-27",
+  "row": 6,
+  "c": 1,
+  "pub_order": 1
+ },
+ {
+  "id": "c-janvier",
+  "fmt": "image",
+  "cap": "Janvier se prépare maintenant 🗓️\n\nEnregistre cette liste.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "C",
+  "date": "2026-12-27",
+  "row": 6,
+  "c": 2,
+  "pub_order": 0
+ },
+ {
+  "id": "c-installe",
+  "fmt": "image",
+  "cap": "Pas le temps de tout régler ? On installe ton compte avec toi 🤝\n\nEnvoie-nous un message en privé.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "b",
+  "col": "C",
+  "date": "2026-12-31",
+  "row": 7,
+  "c": 0,
+  "pub_order": 2
+ },
+ {
+  "id": "dk-bonne-annee",
+  "fmt": "image",
+  "cap": "Bonne année 2027 ✨\n\nMerci à toutes les pros qui nous font confiance. On te souhaite un agenda bien rempli.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "d",
+  "col": "N",
+  "date": "2026-12-31",
+  "row": 7,
+  "c": 1,
+  "pub_order": 1
+ },
+ {
+  "id": "r-demo",
+  "fmt": "image",
+  "cap": "Essaie Gloova sans t'inscrire 👀\n\nLe mode démo te montre l'app avec un salon d'exemple.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+  "ht": "c",
+  "col": "R",
+  "date": "2026-12-31",
+  "row": 7,
+  "c": 2,
+  "pub_order": 0
+ }
+]
