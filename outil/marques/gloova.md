@@ -147,3 +147,10 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - Couleurs de la prochaine rangée = rangée du haut décalée d'une case vers la droite (ex. haut actuel N R C → prochaine rangée C N R, puis R C N, puis N R C).
 - Chaque rangée : 1 case noire (reel ou post texte sombre), 1 rose, 1 crème ; varier app / site / iPad / ordinateur / texte seul / carrousel.
 - Plan en cours : outil/gloova_suite.py (7 rangées du 14/12 au 31/12), maquette images/grille-gloova-suite.jpg.
+
+## TikTok (règle du 12/12, 23h30)
+- TikTok ≠ Instagram : pas de grille en diagonale, pas de logo ni de bouton « Essai gratuit », pas de look pub.
+- Style natif : texte sur photo (encadré blanc façon TikTok), POV, humour et situations du métier, conseils à enregistrer ; l'app seulement à la fin de certains posts (« L'app qu'on utilise : Gloova »), environ 1 post sur 5 centré app.
+- Pas de visage filmé ni de voix off pour l'instant (Karim et Julien ne peuvent pas). Photos Unsplash (crédits dans banque/photos-unsplash/tt).
+- Son tendance ajouté dans l'app TikTok au moment de poster. 1 à 2 posts par jour. Légende courte + question + 3-5 hashtags.
+- Fichiers : tiktok/natif (outil/tiktok_natif.py). L'ancien dossier tiktok/gloova (copie d'Instagram) est abandonné.
