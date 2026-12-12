@@ -60,7 +60,7 @@ P8=page(f"""<div style="position:absolute;left:80px;right:80px;top:170px">{sur("
 # Carrousel récap (10 slides)
 def slide(n,prob,solution,bg=FOND):
     return page(f"""<div style="position:absolute;right:80px;top:80px;font:600 26px J;color:{GRIS2}">{n}/10</div>
-<div style="position:absolute;left:80px;right:80px;top:230px">{sur("Le problème")}<h1 style="margin-top:22px;font:800 80px/1.02 J;letter-spacing:-.04em;color:{NOIR}">{prob}</h1></div>
+<div style="position:absolute;left:80px;right:80px;top:230px">{sur("Le problème")}<h1 style="margin-top:22px;font:500 80px/1.02 J;letter-spacing:-.04em;color:{NOIR}">{prob}</h1></div>
 <div style="position:absolute;left:80px;right:80px;top:720px;padding:40px 44px;border-radius:30px;background:#fff;border:1px solid {TRAIT}">
 <div>{etiquette("Avec Gloova")}</div><div style="margin-top:18px;font:700 40px/1.25 J;letter-spacing:-.02em;color:{NOIR}">{solution}</div></div>
 <div style="position:absolute;left:80px;bottom:80px;font:600 26px J;color:{GRIS2}">Glisse →</div>""")

@@ -47,8 +47,8 @@ def html(segs):
     tags=''.join(f'<img id="i_{k}" src="{v}" style="display:none;width:560px">' for k,v in imgs.items())
     return f"""<html><head><style>{FONT}*{{margin:0;box-sizing:border-box}}
 body{{width:1080px;height:1920px;overflow:hidden;font-family:J;position:relative}}
-#big{{position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;align-items:center;font:800 128px/1.04 J;letter-spacing:-.045em}}
-#ti{{position:absolute;left:80px;right:80px;top:200px;font:800 100px/1.04 J;letter-spacing:-.04em}}
+#big{{position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;align-items:center;font:500 128px/1.04 J;letter-spacing:-.045em}}
+#ti{{position:absolute;left:80px;right:80px;top:200px;font:500 100px/1.04 J;letter-spacing:-.04em}}
 .a{{color:#A3455B}} .dk .a{{color:#F4B6C2}}
 #tel{{position:absolute;left:240px;top:600px;width:600px;border-radius:96px;background:#1D1F20;padding:20px;box-shadow:0 50px 100px rgba(0,0,0,.25)}}
 #scr{{width:560px;height:1212px;border-radius:78px;overflow:hidden;background:#fff}}
@@ -57,8 +57,8 @@ body{{width:1080px;height:1920px;overflow:hidden;font-family:J;position:relative
 #flash{{position:absolute;inset:0;background:#fff;opacity:0}}
 </style></head><body><div id="big"></div><div id="ti"></div><div id="fic">Écran de l'app, données fictives</div>
 <div id="tel"><div id="scr"></div></div>
-<div id="cta"><div style="position:absolute;left:0;right:0;top:560px;display:flex;justify-content:center;align-items:center;gap:26px"><img src="{FN}" style="height:120px"><span style="font:800 110px J;letter-spacing:-.04em;color:#1D1F20">Gloova</span></div>
-<div id="e" style="position:absolute;left:0;right:0;top:790px;text-align:center;font:800 92px/1.08 J;letter-spacing:-.04em;color:#1D1F20">Mets ton app à jour.<br><span style="color:#A3455B">Pas encore sur Gloova&nbsp;?</span></div>
+<div id="cta"><div style="position:absolute;left:0;right:0;top:560px;display:flex;justify-content:center;align-items:center;gap:26px"><img src="{FN}" style="height:120px"><span style="font:500 110px J;letter-spacing:-.04em;color:#1D1F20">Gloova</span></div>
+<div id="e" style="position:absolute;left:0;right:0;top:790px;text-align:center;font:500 92px/1.08 J;letter-spacing:-.04em;color:#1D1F20">Mets ton app à jour.<br><span style="color:#A3455B">Pas encore sur Gloova&nbsp;?</span></div>
 <div id="c" style="position:absolute;left:0;right:0;top:1100px;display:flex;justify-content:center"><div style="display:inline-flex;align-items:center;height:130px;padding:0 60px;border-radius:999px;background:#1D1F20;color:#fff;font:800 50px J">Essai gratuit · lien en bio</div></div></div>
 <div id="hid" style="display:none">{tags}</div><div id="flash"></div>
 <script>

@@ -29,19 +29,19 @@ V['site-page-tel']=page_bg(f"""{headc()}<div style="position:absolute;left:80px;
 <div style="margin-top:44px">{pill("Essai gratuit")}</div><div style="margin-top:20px;font:600 24px J;color:{NOIR}">gloova.fr · lien en bio</div></div>
 <div style="position:absolute;left:600px;top:170px">{tel(b64('/home/claude/ps_d.jpg'),380)}</div>{FIC("Écran du site, données fictives")}""",ROSEP)
 # Posts texte seul
-V['txt-commission']=page_bg(f"""{headc()}<div style="position:absolute;left:80px;right:80px;top:300px"><div style="font:800 420px/0.9 J;letter-spacing:-.06em;color:{NOIR}">0&nbsp;%</div>
-<div style="margin-top:30px;font:800 84px/1.05 J;letter-spacing:-.04em;color:{NOIR}">de commission.<br><span style="color:{FRAMB}">Même en ligne.</span></div>
+V['txt-commission']=page_bg(f"""{headc()}<div style="position:absolute;left:80px;right:80px;top:300px"><div style="font:500 420px/0.9 J;letter-spacing:-.06em;color:{NOIR}">0&nbsp;%</div>
+<div style="margin-top:30px;font:500 84px/1.05 J;letter-spacing:-.04em;color:{NOIR}">de commission.<br><span style="color:{FRAMB}">Même en ligne.</span></div>
 <p style="margin-top:34px;font:500 32px/1.5 J;color:{NOIR}">Ni sur tes rendez-vous, ni sur tes acomptes, ni sur tes bons cadeaux.</p></div>
 <div style="position:absolute;left:80px;bottom:80px;font:700 30px J;color:{NOIR}">gloova.fr</div>""",ROSEV)
-V['txt-dispo']=page_bg(f"""{headc()}<div style="position:absolute;left:80px;right:80px;top:330px"><div style="font:800 300px/0.6 J;color:{ROSEV}">“</div>
-<div style="margin-top:-20px;font:800 120px/1.02 J;letter-spacing:-.045em;color:{NOIR}">T'as une dispo samedi&nbsp;?</div>
+V['txt-dispo']=page_bg(f"""{headc()}<div style="position:absolute;left:80px;right:80px;top:330px"><div style="font:500 300px/0.6 J;color:{ROSEV}">“</div>
+<div style="margin-top:-20px;font:500 120px/1.02 J;letter-spacing:-.045em;color:{NOIR}">T'as une dispo samedi&nbsp;?</div>
 <p style="margin-top:50px;font:500 36px/1.5 J;color:{GRIS2}">Si tu reçois ce message tous les jours, il est temps de mettre <b style="color:{NOIR}">ton lien de réservation en bio</b>.</p></div>
 <div style="position:absolute;left:80px;bottom:80px;font:700 30px J;color:{NOIR}">gloova.fr · lien en bio</div>""",FOND)
 V['txt-question']=page_bg(f"""{headc('#fff',FB)}<div style="position:absolute;left:80px;right:80px;top:250px"><div style="font:700 24px J;letter-spacing:.14em;color:{ROSEV}">QUESTION DU JOUR</div>
-<div style="margin-top:24px;font:800 96px/1.04 J;letter-spacing:-.04em;color:#fff">Tu prends tes rendez-vous comment&nbsp;?</div>
+<div style="margin-top:24px;font:500 96px/1.04 J;letter-spacing:-.04em;color:#fff">Tu prends tes rendez-vous comment&nbsp;?</div>
 <div style="margin-top:56px;display:flex;flex-direction:column;gap:18px">{''.join(f'<div style="display:flex;align-items:center;gap:26px;padding:28px 34px;border-radius:26px;background:rgba(255,255,255,.08);font:600 38px J;color:#fff"><span style="color:{ROSEV};font-weight:800">{i}</span>{t}</div>' for i,t in [("1","En message privé"),("2","Au téléphone"),("3","Sur un agenda papier"),("4","Avec une appli")])}</div>
 <div style="margin-top:40px;font:600 34px J;color:{ROSEV}">Réponds en commentaire 👇</div></div>""",NOIR)
-V['txt-prix']=page_bg(f"""{headc()}<div style="position:absolute;left:80px;right:80px;top:220px"><div style="font:800 100px/1.02 J;letter-spacing:-.045em;color:{NOIR}">Ton agenda ne devrait pas te coûter une {hl('fortune')}.</div>
+V['txt-prix']=page_bg(f"""{headc()}<div style="position:absolute;left:80px;right:80px;top:220px"><div style="font:500 100px/1.02 J;letter-spacing:-.045em;color:{NOIR}">Ton agenda ne devrait pas te coûter une {hl('fortune')}.</div>
 <div style="margin-top:44px;display:flex;flex-direction:column;gap:0">{''.join(f'<div style="padding:26px 0;border-top:1px solid #E7CFCB;font:700 40px J;color:{NOIR}">{t}</div>' for t in ["Dès 9,99 € par mois","Sans commission","Sans engagement","Essai gratuit, sans carte bancaire"])}</div></div>
 <div style="position:absolute;left:80px;bottom:80px;font:700 30px J;color:{NOIR}">gloova.fr</div>""",ROSEP)
 async def main():

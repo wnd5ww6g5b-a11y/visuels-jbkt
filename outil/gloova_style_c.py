@@ -15,7 +15,7 @@ def tel(src,w=420):
             f'<img src="{src}" style="display:block;width:{w}px;height:{h}px;border-radius:{r}px"></div>')
 def hl(t): return f'<span style="background:linear-gradient(180deg,transparent 55%,{ROSEV} 55%,{ROSEV} 92%,transparent 92%)">{t}</span>'
 def sur(t): return f'<div style="font:700 22px J;letter-spacing:.14em;text-transform:uppercase;color:{FRAMB}">{t}</div>'
-def titre(t,sz=86): return f'<h1 style="margin-top:20px;font:800 {sz}px/1.0 J;letter-spacing:-.04em;color:{NOIR}">{t}</h1>'
+def titre(t,sz=86): return f'<h1 style="margin-top:20px;font:500 {sz}px/1.0 J;letter-spacing:-.045em;color:{NOIR}">{t}</h1>'
 def head(): return f'<div style="position:absolute;left:80px;top:72px;display:flex;align-items:center;gap:12px"><img src="{FN}" style="height:44px"><span style="font:800 34px J;letter-spacing:-.03em;color:{NOIR}">Gloova</span></div>'
 def pill(t): return f'<div style="display:inline-flex;align-items:center;gap:14px;height:84px;padding:0 40px;border-radius:999px;background:{NOIR};color:#fff;font:700 29px J">{t} <span style="font-size:30px">→</span></div>'
 def fictif(t="Écran de l'app, données fictives"): return f'<div style="font:500 19px J;color:{GRIS2}">{t}</div>'

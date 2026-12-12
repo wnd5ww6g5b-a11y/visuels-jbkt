@@ -16,12 +16,12 @@ def notif(id_,h,l1,l2,top): return (f'<div id="{id_}" class="nt" style="top:{top
   f'<div style="margin-top:4px;font:600 31px/1.25 J;color:#1D1F20">{l1}<br><span style="font-weight:500;opacity:.75">{l2}</span></div></div></div>')
 HTML=f"""<html><head><style>{FONT}
 *{{margin:0;box-sizing:border-box}} body{{width:1080px;height:1920px;overflow:hidden;font-family:J;position:relative}}
-.sc{{position:absolute;inset:0;display:none}} .t{{position:absolute;left:80px;right:80px;font:800 104px/1.02 J;letter-spacing:-.04em}}
+.sc{{position:absolute;inset:0;display:none}} .t{{position:absolute;left:80px;right:80px;font:500 104px/1.02 J;letter-spacing:-.04em}}
 .b{{position:absolute;max-width:760px;padding:28px 38px;border-radius:44px;font:600 54px/1.25 J;box-shadow:0 20px 50px rgba(0,0,0,.3);opacity:0}}
 .h{{display:block;margin-top:6px;font:500 28px J;opacity:.6;text-align:right}}
 .tel{{position:absolute;left:240px;width:600px;border-radius:96px;background:#1D1F20;padding:20px;box-shadow:0 50px 100px rgba(0,0,0,.25)}}
 .scr{{width:560px;height:1212px;border-radius:78px;overflow:hidden;position:relative;background:#fff}}
-.big{{position:absolute;left:70px;right:70px;top:0;bottom:0;display:flex;align-items:center;justify-content:center;text-align:center;font:800 170px/1 J;letter-spacing:-.05em}}
+.big{{position:absolute;left:70px;right:70px;top:0;bottom:0;display:flex;align-items:center;justify-content:center;text-align:center;font:500 170px/1 J;letter-spacing:-.05em}}
 .nt{{position:absolute;left:150px;right:150px;padding:26px 30px;border-radius:38px;background:rgba(255,255,255,.96);display:flex;gap:22px;align-items:center;box-shadow:0 30px 60px rgba(0,0,0,.35);opacity:0}}
 .ic{{width:84px;height:84px;border-radius:20px;background:#1D1F20;display:flex;align-items:center;justify-content:center;flex:none}}
 .tap{{position:absolute;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;background:rgba(163,69,91,.35);border:5px solid #A3455B;opacity:0}}
@@ -56,8 +56,8 @@ HTML=f"""<html><head><style>{FONT}
 </div>
 <div class="sc" id="s7" style="background:#1D1F20"><div class="big" id="w7" style="color:#fff;font-size:150px"></div></div>
 <div class="sc" id="s8" style="background:#F6F2EE">
- <div style="position:absolute;left:0;right:0;top:520px;display:flex;justify-content:center;align-items:center;gap:26px"><img src="{FN}" style="height:120px"><span style="font:800 110px J;letter-spacing:-.04em;color:#1D1F20">Gloova</span></div>
- <div id="e8" style="position:absolute;left:0;right:0;top:760px;text-align:center;font:800 96px/1.05 J;letter-spacing:-.04em;color:#1D1F20">Essai gratuit.<br><span style="color:#A3455B">Dès 9,99&nbsp;€ / mois.</span></div>
+ <div style="position:absolute;left:0;right:0;top:520px;display:flex;justify-content:center;align-items:center;gap:26px"><img src="{FN}" style="height:120px"><span style="font:500 110px J;letter-spacing:-.04em;color:#1D1F20">Gloova</span></div>
+ <div id="e8" style="position:absolute;left:0;right:0;top:760px;text-align:center;font:500 96px/1.05 J;letter-spacing:-.04em;color:#1D1F20">Essai gratuit.<br><span style="color:#A3455B">Dès 9,99&nbsp;€ / mois.</span></div>
  <div id="c8" style="position:absolute;left:0;right:0;top:1080px;display:flex;justify-content:center"><div style="display:inline-flex;align-items:center;height:130px;padding:0 60px;border-radius:999px;background:#1D1F20;color:#fff;font:800 54px J">gloova.fr · lien en bio</div></div>
 </div>
 <div id="flash" style="position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none"></div>
