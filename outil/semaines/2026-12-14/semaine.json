@@ -755,7 +755,7 @@
    "format": "image",
    "link": "https://apps.apple.com/fr/app/id6829886766",
    "title": "Facebook : une capture, un verdict (App Store)",
-   "caption": "Une offre arrive : tu as quelques secondes pour décider.\n\nAvec Radar VTC, tu fais une capture d'écran de l'offre. L'app calcule le €/km et le €/h, approche comprise, et te dit si c'est rentable par rapport à ton seuil.\n\nSur cette vraie capture : 18,40 € pour 9,8 km de course, plus 2,1 km et 6 minutes d'approche, 25 minutes en tout.\n→ 18,40 ÷ (9,8 + 2,1 km) = 1,55 €/km\n→ 18,40 ÷ 25 min × 60 = 44,16 €/h\n\nEssai gratuit 7 jours, sans engagement, sur iPhone :\nhttps://apps.apple.com/fr/app/id6829886766\n\nRadar VTC est une app indépendante, sans lien avec les plateformes citées.",
+   "caption": "Une offre arrive : tu as quelques secondes pour décider.\n\nAvec Radar VTC, tu fais une capture d'écran de l'offre. L'app calcule le €/km et le €/h, approche comprise, et te dit si c'est rentable par rapport à ton seuil.\n\nSur cette vraie capture : 18,40 € pour 9,8 km de course, plus 2,1 km et 6 minutes d'approche, 25 minutes en tout (course et approche).\n→ 18,40 ÷ (9,8 + 2,1 km) = 1,55 €/km\n→ 18,40 ÷ 25 min (course et approche) × 60 = 44,16 €/h\n\nEssai gratuit 7 jours, sans engagement, sur iPhone :\nhttps://apps.apple.com/fr/app/id6829886766\n\nRadar VTC est une app indépendante, sans lien avec les plateformes citées.",
    "checks": [
     "Écrit pour Facebook",
     "Lien App Store en entier",

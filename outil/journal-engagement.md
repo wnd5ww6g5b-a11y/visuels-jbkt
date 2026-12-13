@@ -114,3 +114,33 @@ Une ligne par publication : date · marque · format · sujet. Ne pas répéter 
 - 2026-12-13 · radar · post · Mockup (vraie capture accueil) · Rentable ou pas, en un toucher
 - 2026-12-13 · rideradar · post · Photo · One screenshot: £/mile, £/hr and a verdict (+ Facebook)
 - Semaine du 7/12 : posts image seulement (pas de nouveaux reels), reels déjà programmés gardés (jbkt 8 et 11/12, radar 10/12). Higgsfield à 0,2 crédit : photos de la banque + 3 vraies photos Unsplash (bureau-cuir, entrepot, outils-mur). Démos JBKT stock et devis-factures reprises après 3 semaines (toutes les démos ont servi depuis moins de 6 semaines). Gloova : semaine déjà remplie, seul le Facebook du lundi ajouté (à valider).
+
+- 2026-12-14 · jbkt · post · Ce ou ça · Les congés de l'équipe, vous les notez où ?
+- 2026-12-14 · jbkt · facebook · image · Relancer un devis : 3 étapes
+- 2026-12-14 · radar · post · Tu la prends ? · Offre d'exemple 31,20 € (approche 6 km, 1,04 €/km, 50,59 €/h)
+- 2026-12-14 · radar · facebook · image · Ton coût par km en 3 étapes
+- 2026-12-14 · rideradar · post · Photo · £24.80 with a 4.5-mile pickup (£1.54/mile, £37.20/hr) (+ Facebook)
+- 2026-12-14 · gloova · facebook · image · Janvier calme ? 4 idées pour ton agenda (à valider)
+- 2026-12-15 · jbkt · post · Mockup (démo production) · Où en est la commande ? Sans descendre à l'atelier
+- 2026-12-15 · radar · post · Le verdict · 1,04 €/km mais 50,59 €/h
+- 2026-12-15 · rideradar · post · Photo · Verdict: £2.14/mile trip only, £1.54 with the pickup (+ Facebook)
+- 2026-12-16 · jbkt · post · Astuce · Avant d'envoyer un fichier Excel : 4 vérifications
+- 2026-12-16 · jbkt · facebook · question · Vos rendez-vous clients : A, B, C ou D
+- 2026-12-16 · radar · post · A ou B · Ton seuil : €/km ou €/h
+- 2026-12-16 · radar · facebook · question · Tes courses, tu les notes ? (A, B, C)
+- 2026-12-16 · rideradar · post · Photo · Do you have a minimum £/mile? (+ Facebook)
+- 2026-12-17 · jbkt · post · Question ouverte · En 2027, quelle tâche ne plus faire ?
+- 2026-12-17 · radar · post · Mockup (vraie capture historique) · Chaque course notée
+- 2026-12-17 · rideradar · post · Photo · Winter nights: 4 checks before you log on (+ Facebook)
+- 2026-12-18 · jbkt · post · Mockup (démo apps-restaurant) · Les réservations arrivent, même service fermé
+- 2026-12-18 · jbkt · facebook · lien · Logiciel métier sur mesure (lien du site)
+- 2026-12-18 · radar · post · Astuce · Ton année : 4 chiffres à connaître
+- 2026-12-18 · radar · facebook · lien · Une capture, un verdict (vraie capture offre, App Store)
+- 2026-12-18 · rideradar · post · Photo · Planes landing near you (+ Facebook)
+- 2026-12-19 · jbkt · post · Astuce · Votre fichier clients : 4 règles
+- 2026-12-19 · radar · post · A ou B · Le 24 au soir, tu roules ?
+- 2026-12-19 · rideradar · post · Photo · Christmas Eve: are you driving? (+ Facebook)
+- 2026-12-20 · jbkt · post · Astuce · Fin d'année : 3 questions à poser à votre équipe
+- 2026-12-20 · radar · post · Question ouverte · Ta meilleure astuce pour rouler l'hiver ?
+- 2026-12-20 · rideradar · post · Photo · Your year: 4 numbers worth knowing (+ Facebook)
+- Semaine du 14/12 : posts image seulement, reels déjà programmés gardés (jbkt 15 et 18/12, radar 17/12). Higgsfield à 0,2 crédit : photos de la banque + 4 nouvelles vraies photos Unsplash (vitre-pluie, pare-brise-pluie, carnet-cafe, outils-table). Démos JBKT production et apps-restaurant (les moins récentes). Gloova : semaine déjà remplie (rangées de grille 16, 18, 20/12 à valider, stories), seul le Facebook du lundi ajouté (à valider).

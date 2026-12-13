@@ -217,7 +217,7 @@ add('fb-radar-20261218', 'fb-radar-1218', 'mockup',
      "devices": [{"type": "phone", "src": "banque/radar/radar-offre.jpg", "x": 500, "y": 450, "w": 500, "rot": -4, "z": 2}]},
     brand_id='radar', channel='facebook', scheduled_at='2026-12-18T19:30', format='image', link=APP_FR,
     title="Facebook : une capture, un verdict (App Store)",
-    caption="Une offre arrive : tu as quelques secondes pour décider.\n\nAvec Radar VTC, tu fais une capture d'écran de l'offre. L'app calcule le €/km et le €/h, approche comprise, et te dit si c'est rentable par rapport à ton seuil.\n\nSur cette vraie capture : 18,40 € pour 9,8 km de course, plus 2,1 km et 6 minutes d'approche, 25 minutes en tout.\n→ 18,40 ÷ (9,8 + 2,1 km) = 1,55 €/km\n→ 18,40 ÷ 25 min × 60 = 44,16 €/h\n\nEssai gratuit 7 jours, sans engagement, sur iPhone :\nhttps://apps.apple.com/fr/app/id6829886766\n\n" + IND_FR,
+    caption="Une offre arrive : tu as quelques secondes pour décider.\n\nAvec Radar VTC, tu fais une capture d'écran de l'offre. L'app calcule le €/km et le €/h, approche comprise, et te dit si c'est rentable par rapport à ton seuil.\n\nSur cette vraie capture : 18,40 € pour 9,8 km de course, plus 2,1 km et 6 minutes d'approche, 25 minutes en tout (course et approche).\n→ 18,40 ÷ (9,8 + 2,1 km) = 1,55 €/km\n→ 18,40 ÷ 25 min (course et approche) × 60 = 44,16 €/h\n\nEssai gratuit 7 jours, sans engagement, sur iPhone :\nhttps://apps.apple.com/fr/app/id6829886766\n\n" + IND_FR,
     checks=["Écrit pour Facebook", "Lien App Store en entier", "Vraie capture", "Calculs vérifiés", "Mention d'indépendance"])
 
 # ---------------- Ride Radar Instagram + Facebook 19:00 ----------------
