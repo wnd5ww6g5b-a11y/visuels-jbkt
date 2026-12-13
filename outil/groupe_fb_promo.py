@@ -1,0 +1,37 @@
+"""Série promotion du groupe Facebook « Remplir son agenda sans galérer », DA Gloova, sans logo Gloova."""
+import asyncio
+from playwright.async_api import async_playwright
+R='/home/claude/visuels-jbkt'; O=R+'/images/groupe-fb-promo'
+F=R+'/outil/assets/fonts/plus-jakarta-sans'
+import sys; sys.path.insert(0,R+'/outil')
+from gloova_style_c import FONT as fonts
+NOIR,ROSEP,FOND,ROSEV,FRAMB,GRIS2='#1D1F20','#F3E2E0','#F6F2EE','#F4B6C2','#A3455B','#5E5A57'
+BG={'N':NOIR,'R':ROSEP,'C':FOND}
+def hl(t,dk): return f'<span style="color:{ROSEV}">{t}</span>' if dk else f'<span style="background:linear-gradient(transparent 62%,{ROSEV} 62%)">{t}</span>'
+def H(t,dk):
+    import re; return re.sub(r'\[(.+?)\]',lambda m:hl(m.group(1),dk),t)
+def page(bg,txt,sub,size):
+    dk=bg=='N'; c='#fff' if dk else NOIR; c2='rgba(255,255,255,.72)' if dk else GRIS2
+    return f"""<html><head><style>{fonts}*{{margin:0;box-sizing:border-box}}body{{width:1080px;height:1350px;background:{BG[bg]};font-family:J;color:{c};position:relative;overflow:hidden}}</style></head><body>
+<div style="position:absolute;left:90px;top:96px;font:800 30px J;letter-spacing:.16em;color:{ROSEV if dk else FRAMB}">PROS DE LA BEAUTÉ</div>
+<div style="position:absolute;left:90px;top:150px;width:90px;height:4px;background:{ROSEV if dk else FRAMB}"></div>
+<div style="position:absolute;left:90px;right:90px;top:50%;transform:translateY(-58%)">
+ <div style="font:500 {size}px/1.04 J;letter-spacing:-.045em">«&nbsp;{H(txt,dk).replace(" ?","&nbsp;?")}&nbsp;»</div>
+ <div style="margin-top:44px;font:500 44px/1.35 J;color:{c2}">{sub}</div>
+</div>
+<div style="position:absolute;left:90px;right:90px;bottom:96px;display:flex;justify-content:space-between;align-items:flex-end">
+ <div style="padding:30px 52px;border-radius:999px;background:{ROSEV if dk else NOIR};color:{NOIR if dk else '#fff'};font:700 40px J">Rejoins le groupe</div>
+ <div style="text-align:right;font:600 28px/1.35 J;color:{c2}">Groupe Facebook<br><span style="color:{c};font-weight:700">Remplir son agenda<br>sans galérer</span></div>
+</div></body></html>"""
+V=[('1-changer-outil','N',"Changer d'outil sans perdre [tes clientes]","C'est possible, et sans galère.",104),
+   ('2-te-lancer','R',"Tu te [lances] dans la beauté ?","Pose tes questions à des pros déjà installées.",116),
+   ('3-mardis-vides','C',"Tes mardis matins sont [vides] ?","On parle créneaux calmes entre pros.",116),
+   ('4-plateforme','N',"Ta plateforme t'amène [vraiment] des clientes ?","Retours honnêtes entre pros belges et françaises.",100)]
+async def main():
+    async with async_playwright() as p:
+        b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':1350})
+        for n,bg,t,s,z in V:
+            await pg.set_content(page(bg,t,s,z)); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(150)
+            await pg.screenshot(path=f'{O}/{n}.jpg',type='jpeg',quality=93)
+        await b.close()
+asyncio.run(main())
