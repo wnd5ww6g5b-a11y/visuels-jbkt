@@ -162,6 +162,7 @@
     "titre": "Démo 4 — Atelier / usine : suivi de production (marque fictive « Vogt Industrie », découpage et emboutissage)",
     "statut": "demo",
     "utilise_le": [
+      "2026-12-15",
       "2026-11-20"
     ],
     "ecrans": [
@@ -369,6 +370,7 @@
     "titre": "Démo 7 — Restaurant : réservation et commandes (marque fictive « Nonna Rosa », trattoria)",
     "statut": "demo",
     "utilise_le": [
+      "2026-12-18",
       "2026-11-18"
     ],
     "ecrans": [
