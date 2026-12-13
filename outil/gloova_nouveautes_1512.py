@@ -47,11 +47,17 @@ POSTS=[  # rangée A (R C N), rangée B (N R C), rangée C (C N R) ; gauche → 
      s_ill('R',2,4,"Sa carte de [fidélité].","Des tampons à chaque visite, et un soin offert au bout.",tampons()),
      s_ill('R',3,4,"Son [parrainage].","Son code à copier ou partager, et la liste de ses amies.",parrainage()),
      s_ill('R',4,4,"Ses prochains [rendez&#8209;vous].","Et un bouton pour reprendre le même soin en un geste.",prochain()),c_end('R')]),
-  dict(id='fidelite-tampons',fmt='image',page=lambda:illu('C',"Carte de fidélité","« Plus que 2 visites avant votre [soin&nbsp;offert].&nbsp;»","Tes clientes suivent leurs tampons dans leur espace perso. Et elles reviennent.",tampons(),top=700),
+  dict(id='fidelite-tampons',fmt='carousel',pages=lambda:[illu('C',"Carte de fidélité","« Plus que 2 visites avant votre [soin&nbsp;offert].&nbsp;»","Tes clientes suivent leurs tampons dans leur espace perso. Et elles reviennent.",tampons(),top=700),
+     s_ill('C',1,3,"Un [tampon] à chaque visite.","Elle voit sa progression dans son espace perso."),
+     s_ill('C',2,3,"Le soin offert arrive dans ses [récompenses].","Elle le voit en premier dans son espace perso.",recompense()),
+     s_ill('C',3,3,"Elle sait où elle en est. [Elle revient].","Le lien de son espace est dans tous ses e-mails et sur la page « Réservation confirmée »."),c_end('C')],
    cap="« Plus que 2 visites avant votre soin offert. » 🎁\n\nLa carte de fidélité en tampons est dans l'espace perso de chaque cliente. Elle sait où elle en est, elle revient."+END),
   dict(id='reel-parrainage',fmt='reel',cap="Ta cliente parraine une amie. Et cette fois, elle gagne vraiment quelque chose 🎉\n\nDès que l'amie a fait son premier rendez-vous, la marraine reçoit automatiquement son code perso, valable 6 mois."+END)]),
  ('B',[
-  dict(id='dk-marraine',fmt='image',page=lambda:g_txt('N',"La marraine gagne [vraiment] quelque chose.","Avant, seule l'amie avait une réduction. Maintenant, ta cliente qui parraine reçoit son propre code, automatiquement.",sz=112,sur_="Nouveau : parrainage"),
+  dict(id='dk-marraine',fmt='carousel',pages=lambda:[g_txt('N',"La marraine gagne [vraiment] quelque chose.","Avant, seule l'amie avait une réduction. Maintenant, ta cliente qui parraine reçoit son propre code, automatiquement.",sz=112,sur_="Nouveau : parrainage"),
+     s_ill('N',1,3,"Avant, seule [l'amie] gagnait.","Ta cliente parlait de toi… et ne recevait rien."),
+     s_ill('N',2,3,"Maintenant, elle reçoit [son code].","Après le 1er rendez-vous de son amie : un code perso, valable 6 mois.",email()),
+     s_ill('N',3,3,"Plus elle parraine, [plus elle gagne].","Et toi, tu gagnes de nouvelles clientes."),c_end('N')],
    cap="La marraine gagne vraiment quelque chose 💝\n\nAvant, seule l'amie avait une réduction. Maintenant, dès que l'amie a fait son premier rendez-vous, ta cliente reçoit son code personnel et un e-mail « Bravo, Julie est venue grâce à vous »."+END),
   dict(id='car-parrainage',fmt='carousel',cap="Le parrainage Gloova, étape par étape 👇\n\nTu choisis les deux réductions : celle de l'amie et celle de la marraine. Et les petits malins ne peuvent pas tricher."+END,
    pages=lambda:[c_cover('R',"Parrainage","Comment ça [marche] ?","4 étapes, tout se fait tout seul."),
@@ -59,10 +65,15 @@ POSTS=[  # rangée A (R C N), rangée B (N R C), rangée C (C N R) ; gauche → 
      s_ill('R',2,4,"Son amie [réserve].","Avec sa réduction de bienvenue."),
      s_ill('R',3,4,"Après son 1er rendez&#8209;vous, la marraine [gagne].","Un code perso à usage unique, valable 6 mois, et un e-mail pour la remercier.",email()),
      s_ill('R',4,4,"C'est toi qui [choisis].","Les deux réductions. Et pas de triche : on ne se parraine pas soi-même, et une cliente déjà venue ne compte pas comme nouvelle amie."),c_end('R')]),
-  dict(id='stats-parrainage',fmt='image',page=lambda:illu('C',"Dans ton espace pro","Ce que le parrainage [te rapporte].","Chaque mois, tu vois les nouvelles clientes arrivées grâce à tes clientes.",stats(),top=720),
+  dict(id='stats-parrainage',fmt='carousel',pages=lambda:[illu('C',"Dans ton espace pro","Ce que le parrainage [te rapporte].","Chaque mois, tu vois les nouvelles clientes arrivées grâce à tes clientes.",stats(),top=720),
+     s_ill('C',1,2,"Les [nouvelles clientes] parrainées.","Celles qui sont venues grâce au code d'une de tes clientes."),
+     s_ill('C',2,2,"Les [récompenses] gagnées.","Tu vois combien de récompenses tes clientes ont gagnées ce mois-ci."),c_end('C')],
    cap="Ce que le parrainage te rapporte, en un coup d'œil 📈\n\nDans ton espace pro : les nouvelles clientes parrainées du mois et les récompenses gagnées."+END)]),
  ('C',[
-  dict(id='sms-ongles',fmt='image',page=lambda:illu('C',"Nouveau : SMS de retour","« Vos ongles ont repoussé&nbsp;?&nbsp;»","Quand le délai que tu as fixé est passé et que ta cliente n'a rien réservé, Gloova lui envoie un SMS.",sms("Bonjour Julie, vos ongles ont repoussé ? C'est le bon moment pour un remplissage chez Institut Belle &amp; Zen 💅 Réservez ici : gloova.fr/…"),top=720),
+  dict(id='sms-ongles',fmt='carousel',pages=lambda:[illu('C',"Nouveau : SMS de retour","« Vos ongles ont repoussé&nbsp;?&nbsp;»","Quand le délai que tu as fixé est passé et que ta cliente n'a rien réservé, Gloova lui envoie un SMS.",sms("Bonjour Julie, vos ongles ont repoussé ? C'est le bon moment pour un remplissage chez Institut Belle &amp; Zen 💅 Réservez ici : gloova.fr/…"),top=720),
+     s_ill('C',1,3,"Tu fixes le [délai].","Sur chaque prestation : 3 semaines pour un remplissage, 6 pour une coupe…"),
+     s_ill('C',2,3,"Pas de réservation ? Le SMS [part tout seul].","Avec le lien pour réserver en un clic.",sms("Bonjour Léa, ça fait 6 semaines : on rafraîchit la coupe ? ✂️")),
+     s_ill('C',3,3,"Seulement si elle a [accepté].","Elle l'accepte en réservant, avec une case à cocher. STOP automatique, rien le dimanche ni les jours fériés."),c_end('C')],
    cap="« Bonjour Julie, vos ongles ont repoussé ? » 💅\n\nNouveau : le SMS « c'est le moment de revenir ». Il part tout seul quand le délai que tu as fixé sur la prestation est passé et que ta cliente n'a rien réservé."+END),
   dict(id='reel-sms-retour',fmt='reel',cap="Le SMS qui fait revenir tes clientes au bon moment 📲\n\nUn texte adapté à ton métier (ongles, cils, coiffure, barbier, massage, institut, tatouage), ou le tien."+END),
   dict(id='car-sms-metier',fmt='carousel',cap="Un SMS de retour adapté à ton métier ✨\n\nEnvoyé seulement aux clientes qui ont accepté les SMS de ton salon. STOP ajouté automatiquement, rien le dimanche ni les jours fériés."+END,
@@ -99,7 +110,7 @@ async def main(only=None):
     cells=plan()
     for e in cells:
         if e['fmt']!='reel':
-            h=e['page']() if e['fmt']=='image' else e['pages']()[0]
+            h=e['pages']()[0]
             assert f"background:{COL[e['col']]}" in h,(e['id'],e['col'])
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':1350})

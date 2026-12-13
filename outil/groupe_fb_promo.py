@@ -5,6 +5,9 @@ R='/home/claude/visuels-jbkt'; O=R+'/images/groupe-fb-promo'
 F=R+'/outil/assets/fonts/plus-jakarta-sans'
 import sys; sys.path.insert(0,R+'/outil')
 from gloova_style_c import FONT as fonts
+import base64
+def _b(f): return 'data:image/png;base64,'+base64.b64encode(open(R+'/outil/assets/logos/'+f,'rb').read()).decode()
+LOGO_B=_b('gloova-fleur-blanche.png'); LOGO_N=_b('gloova-fleur-noire.png')
 NOIR,ROSEP,FOND,ROSEV,FRAMB,GRIS2='#1D1F20','#F3E2E0','#F6F2EE','#F4B6C2','#A3455B','#5E5A57'
 BG={'N':NOIR,'R':ROSEP,'C':FOND}
 def hl(t,dk): return f'<span style="color:{ROSEV}">{t}</span>' if dk else f'<span style="background:linear-gradient(transparent 62%,{ROSEV} 62%)">{t}</span>'
@@ -19,9 +22,9 @@ def page(bg,txt,sub,size):
  <div style="font:500 {size}px/1.04 J;letter-spacing:-.045em">«&nbsp;{H(txt,dk).replace(" ?","&nbsp;?")}&nbsp;»</div>
  <div style="margin-top:44px;font:500 44px/1.35 J;color:{c2}">{sub}</div>
 </div>
-<div style="position:absolute;left:90px;right:90px;bottom:96px;display:flex;justify-content:space-between;align-items:flex-end">
- <div style="padding:30px 52px;border-radius:999px;background:{ROSEV if dk else NOIR};color:{NOIR if dk else '#fff'};font:700 40px J">Rejoins le groupe</div>
- <div style="text-align:right;font:600 28px/1.35 J;color:{c2}">Groupe Facebook<br><span style="color:{c};font-weight:700">Remplir son agenda<br>sans galérer</span></div>
+<div style="position:absolute;right:90px;bottom:90px;display:flex;flex-direction:column;align-items:flex-end;gap:12px">
+ <div style="display:flex;align-items:center;gap:14px"><img src="{LOGO_B if dk else LOGO_N}" style="height:58px"><span style="font:800 50px J;letter-spacing:-.03em;color:{c}">Gloova</span></div>
+ <div style="font:600 32px J;color:{c2}">gloova.fr</div>
 </div></body></html>"""
 V=[('1-changer-outil','N',"Changer d'outil sans perdre [tes clientes]","C'est possible, et sans galère.",104),
    ('2-te-lancer','R',"Tu te [lances] dans la beauté ?","Pose tes questions à des pros déjà installées.",116),

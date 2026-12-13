@@ -10,7 +10,7 @@
   },
   {
    "id": "fidelite-tampons",
-   "fmt": "image",
+   "fmt": "carousel",
    "cap": "« Plus que 2 visites avant votre soin offert. » 🎁\n\nLa carte de fidélité en tampons est dans l'espace perso de chaque cliente. Elle sait où elle en est, elle revient.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
    "col": "C",
    "row": "A",
@@ -26,7 +26,7 @@
   },
   {
    "id": "dk-marraine",
-   "fmt": "image",
+   "fmt": "carousel",
    "cap": "La marraine gagne vraiment quelque chose 💝\n\nAvant, seule l'amie avait une réduction. Maintenant, dès que l'amie a fait son premier rendez-vous, ta cliente reçoit son code personnel et un e-mail « Bravo, Julie est venue grâce à vous ».\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
    "col": "N",
    "row": "B",
@@ -42,7 +42,7 @@
   },
   {
    "id": "stats-parrainage",
-   "fmt": "image",
+   "fmt": "carousel",
    "cap": "Ce que le parrainage te rapporte, en un coup d'œil 📈\n\nDans ton espace pro : les nouvelles clientes parrainées du mois et les récompenses gagnées.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
    "col": "C",
    "row": "B",
@@ -50,7 +50,7 @@
   },
   {
    "id": "sms-ongles",
-   "fmt": "image",
+   "fmt": "carousel",
    "cap": "« Bonjour Julie, vos ongles ont repoussé ? » 💅\n\nNouveau : le SMS « c'est le moment de revenir ». Il part tout seul quand le délai que tu as fixé sur la prestation est passé et que ta cliente n'a rien réservé.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
    "col": "C",
    "row": "C",
