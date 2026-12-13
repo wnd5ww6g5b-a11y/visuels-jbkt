@@ -1,0 +1,94 @@
+{
+ "posts": [
+  {
+   "id": "car-espace-client",
+   "fmt": "carousel",
+   "cap": "Nouveau sur Gloova : l'espace perso de tes clientes 💗\n\nChaque cliente a son lien privé, reçu dans tous ses e-mails et sur la page « Réservation confirmée ». Elle y retrouve ses récompenses, sa carte de fidélité, son parrainage et ses prochains rendez-vous.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+   "col": "R",
+   "row": "A",
+   "c": 0
+  },
+  {
+   "id": "fidelite-tampons",
+   "fmt": "image",
+   "cap": "« Plus que 2 visites avant votre soin offert. » 🎁\n\nLa carte de fidélité en tampons est dans l'espace perso de chaque cliente. Elle sait où elle en est, elle revient.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+   "col": "C",
+   "row": "A",
+   "c": 1
+  },
+  {
+   "id": "reel-parrainage",
+   "fmt": "reel",
+   "cap": "Ta cliente parraine une amie. Et cette fois, elle gagne vraiment quelque chose 🎉\n\nDès que l'amie a fait son premier rendez-vous, la marraine reçoit automatiquement son code perso, valable 6 mois.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+   "col": "N",
+   "row": "A",
+   "c": 2
+  },
+  {
+   "id": "dk-marraine",
+   "fmt": "image",
+   "cap": "La marraine gagne vraiment quelque chose 💝\n\nAvant, seule l'amie avait une réduction. Maintenant, dès que l'amie a fait son premier rendez-vous, ta cliente reçoit son code personnel et un e-mail « Bravo, Julie est venue grâce à vous ».\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+   "col": "N",
+   "row": "B",
+   "c": 0
+  },
+  {
+   "id": "car-parrainage",
+   "fmt": "carousel",
+   "cap": "Le parrainage Gloova, étape par étape 👇\n\nTu choisis les deux réductions : celle de l'amie et celle de la marraine. Et les petits malins ne peuvent pas tricher.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+   "col": "R",
+   "row": "B",
+   "c": 1
+  },
+  {
+   "id": "stats-parrainage",
+   "fmt": "image",
+   "cap": "Ce que le parrainage te rapporte, en un coup d'œil 📈\n\nDans ton espace pro : les nouvelles clientes parrainées du mois et les récompenses gagnées.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+   "col": "C",
+   "row": "B",
+   "c": 2
+  },
+  {
+   "id": "sms-ongles",
+   "fmt": "image",
+   "cap": "« Bonjour Julie, vos ongles ont repoussé ? » 💅\n\nNouveau : le SMS « c'est le moment de revenir ». Il part tout seul quand le délai que tu as fixé sur la prestation est passé et que ta cliente n'a rien réservé.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+   "col": "C",
+   "row": "C",
+   "c": 0
+  },
+  {
+   "id": "reel-sms-retour",
+   "fmt": "reel",
+   "cap": "Le SMS qui fait revenir tes clientes au bon moment 📲\n\nUn texte adapté à ton métier (ongles, cils, coiffure, barbier, massage, institut, tatouage), ou le tien.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+   "col": "N",
+   "row": "C",
+   "c": 1
+  },
+  {
+   "id": "car-sms-metier",
+   "fmt": "carousel",
+   "cap": "Un SMS de retour adapté à ton métier ✨\n\nEnvoyé seulement aux clientes qui ont accepté les SMS de ton salon. STOP ajouté automatiquement, rien le dimanche ni les jours fériés.\n\n👉 Gratuit pour commencer, 14 jours de Pro offerts sans carte bancaire. Lien en bio : gloova.fr",
+   "col": "R",
+   "row": "C",
+   "c": 2
+  }
+ ],
+ "stories": [
+  {
+   "t": "2026-12-15T19:45",
+   "n": "st-espace-client"
+  },
+  {
+   "t": "2026-12-16T19:45",
+   "n": "st-marraine"
+  },
+  {
+   "t": "2026-12-17T19:45",
+   "n": "st-sms-retour"
+  },
+  {
+   "t": "2026-12-18T12:00",
+   "n": "st-sondage-parrainage"
+  }
+ ]
+}

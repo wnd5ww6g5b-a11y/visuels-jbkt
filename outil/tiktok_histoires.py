@@ -70,6 +70,9 @@ def build(story):
         if sc['type']=='counter':
             inner+=f'<div style="position:absolute;left:0;right:0;top:760px;text-align:center"><div class="cnt" style="font:800 220px/1 J;color:{sc.get("color","#F4B6C2")};letter-spacing:-.04em">{sc["fmt"].format(sc["from"])}</div><div style="margin-top:30px;font:700 52px J;color:#fff">{sc.get("label","")}</div></div>'
             d.update(cfrom=sc['from'],cto=sc['to'],fmt=sc['fmt'],ct=[a+sc.get('c0',.3),a+sc.get('c1',sc['d']-.4)])
+        if sc['type']=='card':
+            inner+=(f'<div style="position:absolute;inset:0;background:{sc.get("bg","#F6F2EE")}"></div>' if not sc.get('img') else '')+f'<div class="cardx" style="position:absolute;left:0;right:0;top:{sc.get("top",640)}px;display:flex;flex-direction:column;align-items:center;gap:26px;opacity:0">{sc["html"]}</div>'
+            d['card']=a+sc.get('ct',.25)
         if sc['type']=='end':
             inner=(f'<img class="bg" src="{b64(sc["img"])}" style="position:absolute;inset:-5%;width:110%;height:110%;object-fit:cover;filter:brightness(.4) blur(14px)">' if sc.get('img') else '<div style="position:absolute;inset:0;background:#1D1F20"></div>')
             inner+=(f'<div class="e" id="{sid}e1" style="position:absolute;left:0;right:0;top:660px;text-align:center;color:#fff;font:700 50px J;opacity:0">{sc.get("pre","L&#39;app qu&#39;on utilise :")}</div>'
@@ -98,6 +101,7 @@ function setT(t){{
  if(s.glow){{const g=el.querySelector('.glow'); const k=cl((t-s.glow)/.2); g.style.opacity=k>0?(.75+.25*Math.sin((t-s.glow)*8)):0; g.style.transform=`scale(${{1.15-.15*eo(k)}})`;}}
  if(s.type=='big'){{const b=el.querySelector('.bt'); const k=cl(u/.2); b.style.transform=`translateY(-50%) scale(${{2-eo(k)}}) translateX(${{s.shake&&u>.2&&u<.55?Math.sin(u*90)*16*(1-(u-.2)/.35):0}}px)`;}}
  if(s.type=='counter'){{const p=eo(cl((t-s.ct[0])/(s.ct[1]-s.ct[0]))); const v=Math.round(s.cfrom+(s.cto-s.cfrom)*p); el.querySelector('.cnt').innerText=s.fmt.replace('{{}}',v); }}
+ if(s.card){{const cx=el.querySelector('.cardx'); const k=cl((t-s.card)/.22); cx.style.opacity=k>0?1:0; cx.style.transform=`translateY(${{(1-eo(k))*120}}px) scale(${{.9+.1*eo(k)}})`;}}
  if(s.e) s.e.forEach(([id,t0])=>pop(document.getElementById(id),t0,t));
  let z=1; ZOOM.forEach(([a,d])=>{{if(t>=a&&t<a+d) z=1+.05*(1-(t-a)/d)}}); el.style.transform=`scale(${{z}})`;
  const c=CAPS.find(c=>t>=c[0]&&t<c[1]); const cap=document.getElementById('cap');
@@ -135,6 +139,7 @@ def audio(S,dur,story,path):
             tt=s['ct'][0]
             while tt<s['ct'][1]: add(tick,tt); tt+=.07
         if s.get('glow'): add(ding,s['glow'],.6)
+        if s.get('card'): add(pop,s['card'])
         if s.get('e'):
             add(pop,s['e'][0][1]); add(pop,s['e'][1][1]); add(ding,s['e'][2][1])
     a[int((dur-.3)*sr):]*=np.linspace(1,0,n-int((dur-.3)*sr))
