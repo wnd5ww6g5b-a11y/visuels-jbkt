@@ -4,3 +4,9 @@ Photos Unsplash (licence Unsplash, usage commercial autorisé) :
 - soin1.jpg, soin2.jpg, mousse.jpg, masque.jpg : kimia kazemi
 - tel-lit.jpg : Behnam Norouzi (X3P5wyq8nKo)
 - fauteuil.jpg : Stefan Vibes (N15dzf3dAUk)
+- coiffure.jpg : Daniel (@unsplashbydan, PnDr2j28gXA)
+- barbier.jpg : Chaps & Co (BX8OTlmHOaI)
+- massage.jpg : Mayur Roxan (JnsuyfJrxQw)
+- plage.jpg : Anastasiya Badun (490zD3PnQT4)
+- cils-pose.jpg : Hayley Kim Studios (sRSRuxkOuzI)
+- cils, ongles-rose, vernis, tel, manucure-bague : copies de banque/photos-unsplash (voir CREDITS.md du dossier parent)

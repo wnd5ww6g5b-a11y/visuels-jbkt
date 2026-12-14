@@ -73,6 +73,7 @@ def build(story):
         if sc['type']=='card':
             inner+=(f'<div style="position:absolute;inset:0;background:{sc.get("bg","#F6F2EE")}"></div>' if not sc.get('img') else '')+f'<div class="cardx" style="position:absolute;left:0;right:0;top:{sc.get("top",640)}px;display:flex;flex-direction:column;align-items:center;gap:26px;opacity:0">{sc["html"]}</div>'
             d['card']=a+sc.get('ct',.25)
+            if sc.get('fic'): inner+=f'<div class="fic" style="color:{sc.get("ficc","rgba(29,31,32,.5)")}">{sc["fic"]}</div>'
         if sc['type']=='end':
             inner=(f'<img class="bg" src="{b64(sc["img"])}" style="position:absolute;inset:-5%;width:110%;height:110%;object-fit:cover;filter:brightness(.4) blur(14px)">' if sc.get('img') else '<div style="position:absolute;inset:0;background:#1D1F20"></div>')
             inner+=(f'<div class="e" id="{sid}e1" style="position:absolute;left:0;right:0;top:660px;text-align:center;color:#fff;font:700 50px J;opacity:0">{sc.get("pre","L&#39;app qu&#39;on utilise :")}</div>'
