@@ -154,3 +154,7 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - Pas de visage filmé ni de voix off pour l'instant (Karim et Julien ne peuvent pas). Photos Unsplash (crédits dans banque/photos-unsplash/tt).
 - Son tendance ajouté dans l'app TikTok au moment de poster. 1 à 2 posts par jour. Légende courte + question + 3-5 hashtags.
 - Fichiers : tiktok/natif (outil/tiktok_natif.py). L'ancien dossier tiktok/gloova (copie d'Instagram) est abandonné.
+
+## Stories Instagram (règle du 14/12)
+- Pas de story qui a besoin d'un sticker ajouté à la main (sondage, question, curseur, quiz) : Karim ne veut pas en ajouter.
+- Les stories sont des affirmations, astuces ou annonces qui se suffisent à elles-mêmes. Une question rhétorique dans le texte est OK, pas une question qui attend une réponse par sticker.

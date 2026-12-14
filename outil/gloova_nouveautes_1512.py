@@ -104,7 +104,7 @@ STORIES=[
  ('2026-12-15T19:45','st-espace-client',story_ill('C',"Nouveau","L'espace perso de [tes clientes].","Récompenses, fidélité, parrainage, prochains rendez-vous : tout au même endroit.",tampons())),
  ('2026-12-16T19:45','st-marraine',story_ill('N',"Nouveau : parrainage","La marraine [gagne] aussi.","Dès que son amie est venue, elle reçoit son code perso. Automatiquement.",email())),
  ('2026-12-17T19:45','st-sms-retour',story_ill('R',"Nouveau","« Vos ongles ont [repoussé]&nbsp;?&nbsp;»","Le SMS qui fait revenir tes clientes au bon moment.",sms("Bonjour Julie, vos ongles ont repoussé ? C'est le bon moment pour un remplissage 💅"))),
- ('2026-12-18T12:00','st-sondage-parrainage',story_ill('C',"Sondage","Tes clientes te [recommandent] déjà ?","Avec le parrainage Gloova, elles gagnent quelque chose à le faire 😉",parrainage(False))),
+ ('2026-12-18T12:00','st-sondage-parrainage',story_ill('C',"Parrainage","Tes clientes te recommandent ? [Récompense-les].","Avec le parrainage Gloova, la marraine gagne aussi son propre code.",parrainage(False))),
 ]
 async def main(only=None):
     cells=plan()

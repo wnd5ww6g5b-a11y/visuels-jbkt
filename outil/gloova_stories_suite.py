@@ -18,15 +18,15 @@ L=[
  ('2026-12-14T18:30','sondage-papier-appli',story2('C',"Sondage","Agenda papier ou [appli] ?","Dis-nous comment tu gères tes rendez-vous aujourd'hui.","Ici : sticker sondage (Papier / Appli)")),
  ('2026-12-15T18:30','astuce-lien-story',story2('N',"Astuce","Ton lien de réservation [en story].","Une fois par semaine, partage ton lien en story avec tes créneaux libres. Tes clientes réservent directement.","Ici : sticker lien vers ta page")),
  ('2026-12-16T19:45','nouveau-1612',newpost('R',S+'r-promo.jpg',"Une offre pour tes [jours calmes] ?")),
- ('2026-12-17T18:30','question-excuse',story2('C',"Question","Ta pire [excuse] de cliente ?","Celle qui t'a fait rire… ou pleurer 😅","Ici : sticker question")),
+ ('2026-12-17T18:30','question-excuse',story2('C',"Astuce","Fini les [excuses] de dernière minute.","Avec l'acompte en ligne (Pro+ et Ultra), un rendez-vous manqué ne te coûte plus rien.","")),
  ('2026-12-18T19:45','nouveau-1812',newpost('N',S+'c-txt-noel.jpg',"Des soirées [sans messages] ce Noël")),
- ('2026-12-19T18:30','curseur-fermeture',story2('R',"Sondage","Tu fermes combien de jours [à Noël] ?","Fais glisser 👇","Ici : sticker curseur")),
+ ('2026-12-19T18:30','curseur-fermeture',story2('R',"Astuce de Noël","Tes fermetures, [dans ton agenda].","Pose tes jours de fermeture : tes clientes réservent avant ou après, jamais pendant.","")),
  ('2026-12-20T19:45','nouveau-2012',newpost('C',S+'car-reglages-1.jpg',"3 réglages qui [changent tout]")),
  ('2026-12-21T18:30','astuce-cartes-cadeaux',story2('N',"Astuce de dernière minute","Les cartes cadeaux, [jusqu'au 24].","Rappelle-le à tes clientes en story : une carte cadeau, c'est le cadeau parfait de dernière minute.","")),
  ('2026-12-22T19:45','nouveau-2212',newpost('R',S+'r-txt-merci.jpg',"Un merci après le soin, [un retour plus vite]")),
  ('2026-12-24T12:00','joyeux-noel',story2('C',"Joyeux Noël","Belles fêtes [à toutes] 🎄","Merci aux pros de la beauté qui nous font confiance. Repose-toi, ta page de réservation reste ouverte.","",big=True)),
  ('2026-12-27T19:45','nouveau-2712',newpost('N',S+'dk-bilan.jpg',"Prête pour [2027] ?")),
- ('2026-12-29T18:30','question-objectif',story2('R',"Question","Ton objectif [2027] ?","Plus de clientes, moins de messages, des vacances… Dis-nous tout !","Ici : sticker question")),
+ ('2026-12-29T18:30','question-objectif',story2('R',"En 2027","Moins de messages, [plus de rendez-vous].","Ton lien de réservation travaille pendant que tu prends soin de tes clientes.","")),
  ('2026-12-31T19:45','nouveau-3112',newpost('C',S+'dk-bonne-annee.jpg',"Bonne année [2027] ✨")),
 ]
 ST={}
