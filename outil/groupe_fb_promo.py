@@ -35,7 +35,13 @@ V=[('1-changer-outil','N',"Changer d'outil sans perdre [tes clientes]","C'est po
    ('7-dimanche','N',"Tu réponds encore aux messages clientes [le dimanche] ?","Comment tu fais pour décrocher ?",96),
    ('8-acompte','R',"Acompte ou [pas&nbsp;acompte] ?","Tu as osé le mettre en place ?",128),
    ('9-vrai-chiffre','C',"Ta plateforme t'a amené combien de [nouvelles clientes] ce mois&#8209;ci ?","Le vrai chiffre, pas celui de la pub.",88),
-   ('10-galere','N',"C'est quoi ta plus grosse [galère] d'agenda en ce moment ?","On cherche des solutions ensemble.",96)]
+   ('10-galere','N',"C'est quoi ta plus grosse [galère] d'agenda en ce moment ?","On cherche des solutions ensemble.",96),
+   ('11-cliente-14h','R',"Ta cliente de 14 h ne vient pas. [Encore.]","Tu fais quoi, toi, dans ces moments-là ?",104),
+   ('12-messages-prives','C',"Réserver par messages privés, ça te prend [combien de temps] par semaine ?","Raconte-moi ta journée type.",88),
+   ('13-fixer-prix','N',"Fixer tes prix, c'est facile ou c'est un [casse-tête] ?","Tu t'y prends comment ?",96),
+   ('14-premiere-cliente','R',"Ta toute [première cliente] hors entourage, tu l'as trouvée comment ?","Ton histoire peut aider celles qui démarrent.",88),
+   ('15-annulations-fetes','C',"Les annulations de dernière minute [avant les fêtes]…","Tu remplis comment les créneaux libérés ?",96),
+   ('16-agenda-janvier','N',"Ton agenda de janvier, il est déjà plein ou c'est [le calme plat] ?","Tu prépares comment la rentrée ?",92)]
 ONLY=None
 async def main():
     async with async_playwright() as p:
