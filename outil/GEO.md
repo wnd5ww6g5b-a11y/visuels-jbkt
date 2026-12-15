@@ -91,6 +91,24 @@ Dans `geo/<marque>`, champ `actions` (garder les 30 dernières) :
 `{"date": "AAAA-MM-JJ", "type": "page" | "annuaire" | "contact", "cible": "<question ou site>", "fait": "<1 phrase>", "url": "…", "statut": "fait" | "karim" | "to_validate"}`.
 Le résumé final liste ces actions. La page SEO de l'outil les affiche sous « Ce que l'outil a corrigé ».
 
+
+## Mise à jour du 15/12/2026 : viser aussi la longue traîne (demandée par Karim : « améliore »)
+
+Constat : Gloova est à 0/12 depuis 6 semaines sur les 12 questions générales. Ces questions sont tenues par de gros sites
+(Booksy, Zenoti, Capterra, comparatifs) et un site jeune ne les gagne pas en quelques semaines, même avec de bonnes pages.
+On garde les 12 questions (pour suivre l'évolution), mais on ajoute des questions plus précises que Gloova peut gagner vite :
+`longue_traine` dans `outil/geo/questions.json` (nouvelles fonctions, Belgique / Suisse, iPad, acompte, lien en bio).
+
+Ce qui change dans le test du lundi :
+1. Poser AUSSI chaque question `longue_traine` (mêmes règles que l'étape 1). Dans `geo/gloova`, les noter avec `"type": "longue_traine"`.
+2. Score : deux nombres dans `history` → `{"date", "cite", "mention", "total", "lt_cite", "lt_mention", "lt_total"}`.
+   Le résumé dit « générales x/12, longue traîne y/8 ».
+3. Priorités Gloova (étape 2) : **1 question générale + 1 question longue traîne** (au lieu de 2 générales).
+   La question longue traîne choisie n'a pas encore de page dédiée de préférence ; la page est créée le mercredi
+   (voir `outil/CONTENU-AUTO.md`, « Gloova — page réponse du mercredi »).
+4. Annuaires : si une action `karim` attend depuis 2 semaines ou plus, la remettre EN PREMIER dans le résumé avec le texte prêt
+   (kit `claude/kit-annuaires-geo.md` du projet), en une ligne par action : c'est le vrai frein (les IA citent surtout les annuaires).
+
 ## Fiches annuaires à relier aux sites (depuis le 16/11/2026)
 
 Inscriptions faites le 16/11 : à chaque test GEO du lundi, chercher si la fiche est en ligne (recherche web sur le nom + l'annuaire).

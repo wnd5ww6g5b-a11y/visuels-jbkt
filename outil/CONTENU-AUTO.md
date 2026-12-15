@@ -9,6 +9,7 @@ Comme rien n'est relu avant la mise en ligne, les règles de qualité ci-dessous
 | Jour | JBKT (jbktsolutionsdigitales.fr) | Gloova (gloova.fr) |
 |---|---|---|
 | Lundi | 1 article de blog | 1 article de blog |
+| Mercredi | — | 1 page « réponse » (longue traîne GEO, depuis le 15/12/2026) |
 | Jeudi | 1 page « service + zone » | 1 page « métier ou thème » |
 
 Radar VTC : rien (pas de site web).
@@ -111,7 +112,8 @@ Adresse : `https://www.jbktsolutionsdigitales.fr/zones/<slug>`.
 Thème propre à Gloova : les métiers de la beauté et ce que l'agenda change pour eux. Exemples, dans l'ordre :
 onglerie / prothésiste ongulaire ; barbier ; salon de coiffure ; extension de cils ; esthéticienne à domicile ;
 institut de massage ; épilation ; maquilleuse ; brow bar (sourcils) ;
-puis thèmes : rappels de rendez-vous, fiche cliente, page de réservation à mettre en bio Instagram,
+puis thèmes (nouvelles fonctions en priorité, depuis le 15/12/2026) : carte de fidélité digitale, parrainage entre clientes, espace perso des clientes,
+SMS « c'est le moment de revenir » par métier, rappels de rendez-vous, fiche cliente, page de réservation à mettre en bio Instagram,
 fermetures et congés, cartes cadeaux (seulement si la fonction existe sur le site).
 Adresse courte et claire, ex. `agenda-en-ligne-onglerie`, `logiciel-rendez-vous-barbier`.
 Ne pas reprendre une adresse qui existe déjà (le script refuse).
@@ -137,3 +139,19 @@ Gloova → même commande sans `type` (dépôt gloomy-site). Catégories : voir 
    article: {slug, description, category (ou le service), lead, body, faq, links}, published_url, validated_by: "Auto"}`.
 5. Ajouter une ligne dans `outil/journal-contenu.md` : date, marque, type, titre, recherche visée, adresse. Commit et push.
 6. En cas d'erreur : ne rien forcer, ne pas réessayer en boucle, le dire dans le résumé.
+
+## Gloova — page réponse du mercredi (depuis le 15/12/2026)
+
+But : être cité par les IA sur une question précise que Gloova peut gagner vite (longue traîne).
+1. Prendre la question `longue_traine` prioritaire de `outil/geo/priorites.md` ; si elle a déjà une page, prendre la première
+   question `longue_traine` de `outil/geo/questions.json` qui n'a pas encore de page (vérifier les routes du site et le journal).
+2. Page `"type": "page"` (même script que le jeudi), adresse courte qui reprend la question (ex. `carte-fidelite-digitale-institut`).
+3. Titre = la question presque mot pour mot. `lead` = la réponse en 2 phrases (40 à 60 mots) qui nomme Gloova.
+   Juste après : « En bref » en 3 à 5 puces factuelles. Puis 4 sous-titres en questions voisines, une liste d'étapes `1. `,
+   une FAQ de 4 questions (JSON-LD FAQPage fait par le script), « Mis à jour le <date> ».
+4. Fonctions : seulement celles décrites sur le site ou dans `outil/marques/gloova.md` (nouveautés du 13/12 : espace perso des clientes,
+   carte de fidélité à tampons, parrainage avec code pour la marraine après le 1er rendez-vous de l'amie, SMS « c'est le moment de revenir »
+   par métier, seulement aux clientes qui ont accepté les SMS, STOP automatique, jamais le dimanche ni les jours fériés).
+   Prix TTC, « sans commission sur vos rendez-vous ». Belgique / Suisse : ne rien affirmer sur les lois locales sans source officielle.
+5. 2 liens internes depuis des pages proches vers la nouvelle page. Même publication, journal et document `contents/auto-…` que les autres jours
+   (checks : « Page réponse GEO »).
