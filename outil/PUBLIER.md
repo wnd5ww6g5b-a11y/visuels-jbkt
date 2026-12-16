@@ -41,7 +41,8 @@ Quand une vidéo remplit les conditions de B (publication à l'heure), regarder 
 (absent = `["story","reel"]`) et ne faire que les formats listés :
 1. Si `story` : `execute_action`, connector `instagram`, action `create_story`, account = `account_id` de la marque,
    params = `{"video_url": <video_url>}`.
-2. Si `reel` : action `create_video_post`, params = `{"video_url": <video_url>, "caption": <légende finale>, "thumb_offset": 1500, "share_to_feed": true}`
+2. Si `reel` : action `create_video_post`, params = `{"video_url": <video_url>, "caption": <légende finale>, "thumb_offset": 1500, "share_to_feed": <share_to_feed du document, true s'il est absent>}`
+   (`share_to_feed` = false : reel hors grille, visible dans l'onglet Reels seulement, pour ne pas casser le motif du feed Gloova.)
    (légende finale = `caption` + ligne vide + `hashtags`, comme pour les images).
 3. Mettre à jour le document : `status` = `published`, `published_at` = maintenant, `story_media_id` et `instagram_media_id` = les id renvoyés.
 Si un des deux échoue : noter `publish_error` avec le message, mais garder l'id de celui qui a réussi, et ne pas republier celui-là.
@@ -93,6 +94,7 @@ Pour chaque document `channel` = `"facebook"`, status `scheduled` ou `validated`
       account = `account_id` de la marque, params = `{"image_url": <adresse raw>, "caption": <légende finale>}`.
       Légende finale = `caption` + ligne vide + les `hashtags` séparés par des espaces.
       Si `hashtags` est vide ou absent : ajouter 3 ou 4 hashtags pertinents de la liste de la marque ci-dessous.
+      **Instagram accepte 5 hashtags au maximum** (depuis fin 2025) : ne jamais en mettre plus de 5, garder les 5 premiers si besoin.
       La légende finale ne doit jamais dépasser 2 200 caractères (raccourcir les hashtags si besoin, jamais la légende).
    3. Mettre à jour le document `contents/<id>` (db_write `update` avec `ifVersion`) :
       `status` = `published`, `published_at` = maintenant (ISO), `instagram_media_id` = id renvoyé.
@@ -163,3 +165,13 @@ et sur le reel du concours (`contents/concours-gloova-reel`), les **participatio
 - **gloova** : #InstitutDeBeaute #Estheticienne #EstheticienneADomicile #ProthesisteOngulaire #Onglerie #SalonDeCoiffure #Barbier #ExtensionDeCils #ReservationEnLigne #AgendaEnLigne #ProsDeLaBeaute
 - **radar** (toute la France, jamais de hashtag local comme #VTCStrasbourg) : #ChauffeurVTC #VTC #VTCFrance #ChauffeurPrive #ChauffeurIndependant #AppliVTC
 - **jbkt** : #Strasbourg #Alsace #GrandEst #PME #Industrie #Digitalisation #OutilMetier #RemplacerExcel #Productivite #ApplicationSurMesure
+
+
+## Commentaire épinglé (règle du 16/12/2026)
+Si un document Instagram publié a un champ `commentaire_epingle` : juste après la publication, poster ce texte en commentaire sous le post
+(Windsor.ai for Social Media, connector `instagram`, action de commentaire, sur le `instagram_media_id` renvoyé), puis écrire
+`commentaire_poste` = true dans le document. L'API ne peut pas épingler : la liste « à épingler » est rappelée à Karim dans le message de fin.
+
+## Rythme Gloova (règle du 16/12/2026)
+1 publication dans le feed ou l'onglet Reels par jour au maximum (les stories ne comptent pas). Horaires alternés 12 h 30 / 19 h.
+Ne jamais publier deux posts Gloova le même jour, même si plusieurs documents sont en retard : publier le plus ancien et laisser les autres.

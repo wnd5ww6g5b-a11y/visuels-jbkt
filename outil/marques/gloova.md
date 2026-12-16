@@ -164,3 +164,12 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - Les 1,5 % sur les paiements en ligne sont les **frais de Stripe**, pas de Gloova. L'argent arrive directement sur le compte Stripe du salon.
 - Ne jamais écrire « Gloova prélève 1,5 % ». Formules autorisées : « sans commission sur tes rendez-vous » ; pour l'acompte : « versé directement sur ton compte Stripe (seuls les frais Stripe s'appliquent) ».
 - Faits vérifiés sur gloova.fr le 16/12 : liste d'attente en ligne, Ultra = 30 SMS par mois inclus, rappels SMS en option (packs) sur toutes les formules, acompte sur Pro+ et Ultra.
+
+## Instagram : vues et hashtags (Marc + Karim, 16/12/2026)
+- **1 publication par jour maximum** (grille + reels), horaires alternés 12 h 30 / 19 h. Les rangées de 3 du feed sont étalées sur 3 jours (droite, milieu, gauche) ; un post peut prendre la case d'un autre post de la même couleur.
+- **Reels d'abord** : 3 à 4 par semaine. Les reels qui ne sont pas dans le motif sont publiés **hors grille** (`share_to_feed` false, onglet Reels seulement).
+- **5 hashtags maximum** (limite Instagram), jeu différent à chaque post : métier + réservation/agenda + #gloova. Jeux : A esthétique, B ongles, C cils, D coiffure, E massage, F lancement, G Belgique/Suisse (voir outil/marques/gloova-hashtags.md).
+- **1re ligne de la légende = mots-clés de recherche** (« Réservation en ligne… », « Agenda en ligne… »), puis le texte, puis **une question**. La même question va dans `commentaire_epingle` (posté automatiquement, Karim l'épingle).
+- Pas de logo en ouverture d'un reel ; accroche = le problème de la pro en 2 secondes.
+- Toujours interdit : nom ou prix d'un concurrent (seule formule : « plus de 50 € par mois »), témoignage inventé, « essai gratuit » (dire « Gratuit pour commencer »).
+- Série « reels-marc-1612 » : 10 reels (videos/gloova/reels-marc, outil/reels_marc.py), docs `contents/rm-*` en `to_validate`.
