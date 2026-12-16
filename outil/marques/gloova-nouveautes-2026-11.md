@@ -117,7 +117,7 @@ L'app iPhone et iPad a été entièrement redessinée : fond blanc, cartes crèm
 
 ## À savoir avant de communiquer
 
-- Paiement en ligne obligatoire pour les bons cadeaux et l'acompte : le salon doit l'activer dans Paiements (Stripe). Gloova prélève 1,5 % sur ces paiements.
+- Paiement en ligne obligatoire pour les bons cadeaux et l'acompte : le salon doit l'activer dans Paiements (Stripe). Gloova ne prend rien : seuls les frais Stripe s'appliquent (correction de Karim du 16/12).
 - Parrainage clientes : désactivé par défaut, c'est le salon qui choisit de l'offrir et le pourcentage.
 - Parrainage pro : la réduction de -10 % vaut pour l'abonnement payé par carte sur gloova.fr, pas pour un abonnement acheté dans l'app via Apple.
 - Les nouveautés côté site (emails, page du salon) sont déjà en ligne. Les nouveautés de l'app (statistiques, réglages parrainage, bons cadeaux) arrivent avec la prochaine version, après validation par Apple : ne pas annoncer de date avant confirmation.

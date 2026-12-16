@@ -65,7 +65,7 @@ Marketing, Gestion, Digital, Croissance, Fidélisation
 ## Nouveautés de novembre 2026
 Voir `outil/marques/gloova-nouveautes-2026-11.md` (fiche de Karim du 16/11). Respecter sa partie « À savoir avant de communiquer » :
 nouveautés de l'app (statistiques, réglages parrainage, bons cadeaux dans l'app) = pas de date annoncée avant validation Apple ;
-bons cadeaux et acompte = paiement en ligne activé (1,5 % prélevé) ; parrainage clientes désactivé par défaut.
+bons cadeaux et acompte = paiement en ligne activé (via Stripe) ; parrainage clientes désactivé par défaut.
 Formule de chaque nouveauté : indiquée dans la fiche (tableau « En bref »). Toujours la préciser (« dès Pro+ », « avec Ultra »).
 
 ## Nouvelle DA « Pop » (depuis le 18/11/2026 — carte blanche de Karim : « il faut qu'on soit vendeur »)
@@ -158,3 +158,9 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 ## Stories Instagram (règle du 14/12)
 - Pas de story qui a besoin d'un sticker ajouté à la main (sondage, question, curseur, quiz) : Karim ne veut pas en ajouter.
 - Les stories sont des affirmations, astuces ou annonces qui se suffisent à elles-mêmes. Une question rhétorique dans le texte est OK, pas une question qui attend une réponse par sticker.
+
+## Commission et paiement en ligne (Karim, 16/12/2026, définitif)
+- **Gloova ne prend AUCUNE commission**, ni sur les rendez-vous, ni sur les paiements en ligne (acompte, bons cadeaux).
+- Les 1,5 % sur les paiements en ligne sont les **frais de Stripe**, pas de Gloova. L'argent arrive directement sur le compte Stripe du salon.
+- Ne jamais écrire « Gloova prélève 1,5 % ». Formules autorisées : « sans commission sur tes rendez-vous » ; pour l'acompte : « versé directement sur ton compte Stripe (seuls les frais Stripe s'appliquent) ».
+- Faits vérifiés sur gloova.fr le 16/12 : liste d'attente en ligne, Ultra = 30 SMS par mois inclus, rappels SMS en option (packs) sur toutes les formules, acompte sur Pro+ et Ultra.
