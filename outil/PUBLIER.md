@@ -175,3 +175,9 @@ Si un document Instagram publié a un champ `commentaire_epingle` : juste après
 ## Rythme Gloova (règle du 16/12/2026)
 1 publication dans le feed ou l'onglet Reels par jour au maximum (les stories ne comptent pas). Horaires alternés 12 h 30 / 19 h.
 Ne jamais publier deux posts Gloova le même jour, même si plusieurs documents sont en retard : publier le plus ancien et laisser les autres.
+
+## Ordre de la grille Gloova (règle du 17/12/2026)
+Les posts de la grille Gloova ont un champ `feed_seq` (ordre de publication dans le feed). Avant de publier un post qui a un `feed_seq` :
+vérifier que tous les posts Gloova Instagram avec un `feed_seq` plus petit sont `published`. Sinon, NE PAS le publier (le motif du feed casserait)
+et dire à Karim dans le message de fin quel post bloque (souvent : un post nouveauté encore « à valider »).
+Les reels avec `share_to_feed` false et les stories ne sont pas concernés.
