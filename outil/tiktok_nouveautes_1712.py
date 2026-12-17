@@ -27,7 +27,7 @@ V['02-campagne-email']=dict(scenes=[
     card(mail(), 3.0, cap='au nom de ton salon'),
     big('Tu t\'envoies un essai avant. 👀', 1.8, 104),
     big('Ils cliquent sur « Réserver ». C\'est tout.', 2.0, 96),
-    big('Sans coût par e‑mail.', 1.6, 120),
+    big('Des e‑mails inclus chaque mois.', 1.8, 104),
     end('salon.jpg', FIN)])
 V['03-appel-bientot']=dict(scenes=[
     big('Un numéro inconnu t\'appelle. 📞', 1.8, 110, img='tel.jpg'),
@@ -45,4 +45,6 @@ for k, s in V.items():
     s['scenes']=[{a:b for a,b in sc.items() if a!='cap' and b is not None} for sc in s['scenes']]
 if __name__=='__main__':
     prev='--preview' in sys.argv
-    for n in V: print(n, asyncio.run(render(n, V[n], prev)))
+    for n in V:
+        if len(sys.argv)>1 and not n.startswith(sys.argv[-1]): continue
+        print(n, asyncio.run(render(n, V[n], prev)))
