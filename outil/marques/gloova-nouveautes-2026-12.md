@@ -28,3 +28,11 @@ Vérifié le 17/12 : commission Gloova sur les paiements en ligne = 0 % (réglag
 ## Bientôt (jamais présenté comme disponible)
 18. Encaisser par carte avec l'iPhone (Tap to Pay), sans terminal : en attente de la validation d'Apple.
 19. Rappels par WhatsApp, à moitié prix des SMS.
+
+## Mise à jour de Karim (17/12/2026, 19h12)
+- NE PAS ANNONCER (pas encore disponible) : paiement par carte sur l'iPhone, reconnaissance du client quand il appelle, rappels WhatsApp, nouvelle animation de l'app. Même pas en « bientôt ». (Stories « bientôt » et TikTok appel annulés.)
+- Campagnes e-mail : des e-mails sont INCLUS chaque mois, puis options (gloova.fr/pricing). Ne pas écrire « sans coût par e-mail ».
+- Parrainage entre salons, à mettre en avant partout : 30 SMS + -50 % sur un mois quand le salon parrainé a payé 2 mois (60 SMS via App Store), le parrainé a -10 % sur 3 mois, 3 salons = badge ★ Ambassadrice/Ambassadeur/Partenaire + mise en avant annuaire, sans limite. Page gloova.fr/parrainage-gloova.
+  Les récompenses ne sont pas échangeables contre de l'argent : ne jamais écrire « gagner de l'argent », écrire « tu gagnes 30 SMS et -50 % ».
+- Parrainage clients (Pro+ et Ultra) : code personnel, réduction pour l'ami, client récompensé quand l'ami vient.
+- Tarifs : gloova.fr/pricing.
