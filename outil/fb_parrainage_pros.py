@@ -43,7 +43,11 @@ V={
    f'<div style="font:500 42px/1.4 J;color:{GRIS2}">Une prothésiste, une esthéticienne, un coiffeur, un barbier ou un pro à domicile qui cherche une app de réservation ? Envoie-lui ton lien.</div>',
    "Avec un abonnement par carte."),
  '4-comment':page('N','En 3 étapes',"Parrainer, c'est [simple].",
-   ligne(1,"Ton lien est dans ton tableau de bord, rubrique Parrainage.",True)+ligne(2,"Tu l'envoies à une pro qui cherche un agenda.",True)+ligne(3,"Son salon paie : tu choisis des SMS et un mois à moitié prix, ou de l’argent.",True),""),
+   ligne(1,"Ton lien est dans ton tableau de bord, rubrique Parrainage.",True)+ligne(2,"Tu l'envoies à un ou une pro qui cherche un agenda.",True)+ligne(3,"Dès que son salon a payé 2 mois : 30&nbsp;SMS et un mois à -50&nbsp;%. Ou, si tu préfères, de l’argent.",True),""),
+ '5-etre-paye':page('R','Tu préfères être payé ?',"Choisis [l’argent].",
+   ligne(1,"10&nbsp;% de son abonnement, chaque mois tant qu’il paie (12 mois max).",False)+ligne(2,"Ou 10&nbsp;€ dès qu’il a payé 3 mois.",False)
+   +f'<div style="margin-top:14px;font:500 34px/1.4 J;color:{GRIS2}">Pour ça, tu dois être abonné. Tu choisis ta formule avant son premier paiement.</div>',
+   "Une seule récompense par salon parrainé."),
 }
 async def main():
     async with async_playwright() as p:
