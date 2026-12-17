@@ -29,17 +29,21 @@ def page(bg,top,titre,corps,bas=''):
 </div></body></html>"""
 def ligne(n,t,dk): return f'<div style="display:flex;gap:28px;align-items:flex-start;margin-bottom:34px"><div style="flex:none;width:72px;height:72px;border-radius:50%;background:{ROSEV if dk else NOIR};color:{NOIR if dk else "#fff"};display:flex;align-items:center;justify-content:center;font:800 32px J">{n}</div><div style="font:500 40px/1.3 J;padding-top:8px">{t}</div></div>'
 V={
- '1-tu-gagnes':page('N','Parrainage Gloova',"Fais venir une autre pro. [Tu gagnes.]",
-   f'<div style="display:flex;gap:28px">{tuile("30&nbsp;SMS","offerts",True)}{tuile("-50&nbsp;%","sur un mois de ton abonnement",True)}</div>',
-   "Dès que le salon parrainé a payé 2 mois. Récompenses non échangeables contre de l'argent."),
+ '1-tu-gagnes':page('N','Parrainage Gloova',"Fais venir une autre pro. [Choisis ta récompense.]",
+   f'<div style="display:flex;flex-direction:column;gap:16px">'
+   f'<div style="padding:24px 34px;border-radius:30px;background:#2A2C2E"><div style="font:700 46px J">30&nbsp;SMS + -50&nbsp;% sur un mois</div><div style="margin-top:8px;font:500 30px J;color:rgba(255,255,255,.72)">quand son salon a payé 2 mois</div></div>'
+   f'<div style="padding:24px 34px;border-radius:30px;background:#2A2C2E"><div style="font:700 46px J"><span style="color:{ROSEV}">ou</span> 10&nbsp;% de son abonnement</div><div style="margin-top:8px;font:500 30px J;color:rgba(255,255,255,.72)">versés pendant 12 mois</div></div>'
+   f'<div style="padding:24px 34px;border-radius:30px;background:#2A2C2E"><div style="font:700 46px J"><span style="color:{ROSEV}">ou</span> une prime de 10&nbsp;€</div><div style="margin-top:8px;font:500 30px J;color:rgba(255,255,255,.72)">dès que son salon a payé 3 mois</div></div>'
+   f'</div>',
+   "Une seule récompense par salon parrainé."),
  '2-sans-limite':page('R','Sans limite',"Chaque salon parrainé = [une récompense].",
-   f'<div style="display:flex;gap:28px">{tuile("1 salon","30&nbsp;SMS + -50&nbsp;% sur un mois",False)}{tuile("3 salons","badge ★ et mise en avant",False)}</div>',
+   f'<div style="display:flex;gap:28px">{tuile("1 salon","1 récompense au choix",False)}{tuile("3 salons","badge ★ et mise en avant",False)}</div>',
    "Badge Ambassadrice, Ambassadeur ou Partenaire Gloova sur ta page et dans l'annuaire de ta ville."),
  '3-elle-aussi':page('C','Pour ta collègue',"Elle aussi y gagne : [-10&nbsp;%] sur ses 3 premiers mois.",
    f'<div style="font:500 42px/1.4 J;color:{GRIS2}">Une prothésiste, une esthéticienne, un coiffeur, un barbier ou un pro à domicile qui cherche une app de réservation ? Envoie-lui ton lien.</div>',
    "Avec un abonnement par carte."),
  '4-comment':page('N','En 3 étapes',"Parrainer, c'est [simple].",
-   ligne(1,"Ton lien est dans ton tableau de bord, rubrique Parrainage.",True)+ligne(2,"Tu l'envoies à une pro qui cherche un agenda.",True)+ligne(3,"Elle paie 2 mois : tu reçois 30&nbsp;SMS et -50&nbsp;% sur un mois.",True),""),
+   ligne(1,"Ton lien est dans ton tableau de bord, rubrique Parrainage.",True)+ligne(2,"Tu l'envoies à une pro qui cherche un agenda.",True)+ligne(3,"Son salon paie : tu choisis des SMS et un mois à moitié prix, ou de l’argent.",True),""),
 }
 async def main():
     async with async_playwright() as p:

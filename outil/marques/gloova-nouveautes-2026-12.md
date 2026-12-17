@@ -33,6 +33,6 @@ Vérifié le 17/12 : commission Gloova sur les paiements en ligne = 0 % (réglag
 - NE PAS ANNONCER (pas encore disponible) : paiement par carte sur l'iPhone, reconnaissance du client quand il appelle, rappels WhatsApp, nouvelle animation de l'app. Même pas en « bientôt ». (Stories « bientôt » et TikTok appel annulés.)
 - Campagnes e-mail : des e-mails sont INCLUS chaque mois, puis options (gloova.fr/pricing). Ne pas écrire « sans coût par e-mail ».
 - Parrainage entre salons, à mettre en avant partout : 30 SMS + -50 % sur un mois quand le salon parrainé a payé 2 mois (60 SMS via App Store), le parrainé a -10 % sur 3 mois, 3 salons = badge ★ Ambassadrice/Ambassadeur/Partenaire + mise en avant annuaire, sans limite. Page gloova.fr/parrainage-gloova.
-  Les récompenses ne sont pas échangeables contre de l'argent : ne jamais écrire « gagner de l'argent », écrire « tu gagnes 30 SMS et -50 % ».
+  MISE À JOUR 17/12 19h16 : le parrain peut CHOISIR d’être payé : 10 % de l’abonnement du salon parrainé pendant 12 mois, ou une prime de 10 € dès que le salon a payé 3 mois. Une seule récompense par salon. Accroche : « Fais venir une autre pro, et choisis ta récompense : des SMS et un mois à moitié prix, ou de l’argent. » (La page parrainage du site disait encore « non échangeables contre de l’argent » le 17/12 à 19h20 : à mettre à jour avant de publier.)
 - Parrainage clients (Pro+ et Ultra) : code personnel, réduction pour l'ami, client récompensé quand l'ami vient.
 - Tarifs : gloova.fr/pricing.
