@@ -335,6 +335,7 @@
     "titre": "Démo 5 — Planning d'équipe (marque fictive « Clairéo Services », propreté et entretien)",
     "statut": "demo",
     "utilise_le": [
+      "2026-12-22",
       "2026-11-22",
       "2026-11-18"
     ],
@@ -411,6 +412,7 @@
     "titre": "Démo 8 — Boulangerie : commande en ligne (marque fictive « Maison Paulin », boulangerie-pâtisserie)",
     "statut": "demo",
     "utilise_le": [
+      "2026-12-26",
       "2026-11-23"
     ],
     "ecrans": [

@@ -144,3 +144,36 @@ Une ligne par publication : date · marque · format · sujet. Ne pas répéter 
 - 2026-12-20 · radar · post · Question ouverte · Ta meilleure astuce pour rouler l'hiver ?
 - 2026-12-20 · rideradar · post · Photo · Your year: 4 numbers worth knowing (+ Facebook)
 - Semaine du 14/12 : posts image seulement, reels déjà programmés gardés (jbkt 15 et 18/12, radar 17/12). Higgsfield à 0,2 crédit : photos de la banque + 4 nouvelles vraies photos Unsplash (vitre-pluie, pare-brise-pluie, carnet-cafe, outils-table). Démos JBKT production et apps-restaurant (les moins récentes). Gloova : semaine déjà remplie (rangées de grille 16, 18, 20/12 à valider, stories), seul le Facebook du lundi ajouté (à valider).
+
+- 2026-12-21 · jbkt · post · Ce ou ça · Le matériel prêté à l'équipe, vous le notez où ?
+- 2026-12-21 · jbkt · facebook · image · Un nouveau salarié en janvier : 4 choses à préparer
+- 2026-12-21 · radar · post · Tu la prends ? · Offre d'exemple 12,80 € (approche 1,8 km, 1,60 €/km, 33,39 €/h)
+- 2026-12-21 · radar · facebook · image · Une pause toutes les 2 heures
+- 2026-12-21 · rideradar · post · Photo · £16.40 for 7.8 miles (£1.82/mile, £33.93/hr) (Facebook non programmé : Windsor)
+- 2026-12-22 · jbkt · post · Mockup (démo planning-equipe) · Le planning de l'équipe, dans la poche de chacun
+- 2026-12-22 · radar · post · Le verdict · 1,60 €/km mais 33,39 €/h (bouchons)
+- 2026-12-22 · rideradar · post · Photo · Verdict: £2.10/mile trip only, £1.82 with the pickup
+- 2026-12-23 · jbkt · post · Astuce · Un fichier partagé à plusieurs : 4 règles
+- 2026-12-23 · jbkt · facebook · question · Vos tickets de frais : A, B, C ou D
+- 2026-12-23 · radar · post · A ou B · Bouchons de fin d'année : tu coupes ou tu continues ?
+- 2026-12-23 · radar · facebook · question · Entre Noël et le Nouvel An, tu roules plus ? (A, B, C)
+- 2026-12-23 · rideradar · post · Photo · Christmas traffic: log off or keep going?
+- 2026-12-23 · gloova · story · Astuce · Tes horaires des fêtes, en une story (à valider)
+- 2026-12-24 · jbkt · post · Ce ou ça · Entre les fêtes, votre entreprise tourne ?
+- 2026-12-24 · radar · post · Astuce · Ton seuil en €/h, en 3 étapes
+- 2026-12-24 · rideradar · post · Photo · Your minimum £/hr, in 3 steps
+- 2026-12-25 · jbkt · post · Question ouverte · Joyeux Noël, merci à ceux qui travaillent
+- 2026-12-25 · radar · post · Question ouverte · Joyeux Noël aux chauffeurs qui roulent
+- 2026-12-25 · rideradar · post · Photo · Merry Christmas to every driver on the road
+- 2026-12-25 · gloova · story · Astuce · Aujourd'hui, coupe les notifs (à valider)
+- 2026-12-26 · jbkt · post · Mockup (démo apps-boulangerie) · La commande en ligne, retrait à l'heure choisie
+- 2026-12-26 · radar · post · Mockup (vraie capture zones) · Où ça paie, zone par zone
+- 2026-12-26 · rideradar · post · Photo · Boxing Day: driving or day off?
+- 2026-12-26 · gloova · story · Astuce · Une carte cadeau à Noël ? Rappelle-le (à valider)
+- 2026-12-27 · jbkt · post · Astuce · Votre boîte mail : 3 dossiers suffisent
+- 2026-12-27 · jbkt · facebook · lien · Application sur mesure (lien du site)
+- 2026-12-27 · radar · post · Question ouverte · Le 31 au soir, tu roules ?
+- 2026-12-27 · radar · facebook · lien · Rentable ou pas, en un toucher (App Store)
+- 2026-12-27 · rideradar · post · Photo · The zones that pay, at a glance
+- 2026-12-27 · gloova · story · Astuce · Prépare ta semaine de reprise (à valider)
+- Semaine du 21/12 : posts image seulement, reels déjà programmés gardés (jbkt 22 et 25/12, radar 24/12). Higgsfield de nouveau crédité (915 crédits) : 10 nouvelles photos IA (materiel-atelier, bureau-noel, poste-accueil, bouchons-noel, tableau-bord-fetes, aire-pause, rue-uk-noel, matin-givre, bureau-dossiers, atelier-fetes). Ride Radar : Facebook NON programmé (Windsor facebook_organic non connecté, formule gratuite limitée à 1 compte). Gloova : fil déjà rempli (n17, fs-c, rm-01), seules 4 stories ajoutées (à valider).
