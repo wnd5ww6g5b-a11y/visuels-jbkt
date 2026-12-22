@@ -43,6 +43,8 @@ Quand une vidéo remplit les conditions de B (publication à l'heure), regarder 
    params = `{"video_url": <video_url>}`.
 2. Si `reel` : action `create_video_post`, params = `{"video_url": <video_url>, "caption": <légende finale>, "thumb_offset": 1500, "share_to_feed": <share_to_feed du document, true s'il est absent>}`
    (`share_to_feed` = false : reel hors grille, visible dans l'onglet Reels seulement, pour ne pas casser le motif du feed Gloova.)
+   Si le document a `cover_url` : mettre `"cover_url": <cover_url>` à la place de `thumb_offset` (couverture dans la DA, règle du 22/12/2026).
+   Si le document a `is_ai_generated` = true : ajouter `"is_ai_generated": true` (étiquette « IA » d'Instagram, présentatrices virtuelles).
    (légende finale = `caption` + ligne vide + `hashtags`, comme pour les images).
 3. Mettre à jour le document : `status` = `published`, `published_at` = maintenant, `story_media_id` et `instagram_media_id` = les id renvoyés.
 Si un des deux échoue : noter `publish_error` avec le message, mais garder l'id de celui qui a réussi, et ne pas republier celui-là.
