@@ -1,0 +1,74 @@
+[
+ {
+  "id": "q-annule-1h",
+  "rep": "n17-liste-attente",
+  "col": "R",
+  "cap": "Prothésiste ongulaire, esthéticienne : une cliente annule 1 h avant, tu fais quoi ?\n\nRéponds A, B, C ou D en commentaire 👇 On lit tout.",
+  "ht": "#prothesisteongulaire #estheticienne #onglerie #institutdebeaute #prosdelabeaute",
+  "pin": "Et toi, ça t'arrive souvent ?"
+ },
+ {
+  "id": "q-resolution-2027",
+  "rep": "n17-avant-apres",
+  "col": "N",
+  "cap": "Résolution 2027 pour les pros de la beauté : c'est laquelle, la tienne ?\n\nRéponds A, B, C ou D en commentaire 👇",
+  "ht": "#prothesisteongulaire #estheticienne #coiffeuse #prosdelabeaute #onglerie",
+  "pin": "Une autre résolution ? Écris-la ici 👇"
+ },
+ {
+  "id": "q-retard",
+  "rep": "fs-r-ipad-equipe",
+  "col": "R",
+  "cap": "Cliente en retard en institut ou en onglerie : tu attends combien de temps ?\n\nRéponds A, B, C ou D en commentaire 👇",
+  "ht": "#prothesisteongulaire #estheticienne #institutdebeaute #onglerie #prosdelabeaute",
+  "pin": "Tu le préviens avant, ou le jour même ?"
+ },
+ {
+  "id": "q-pire-message",
+  "rep": "n17-export",
+  "col": "C",
+  "cap": "Prothésiste, esthéticienne, coiffeuse : le pire message reçu d'une cliente, c'était quoi ?\n\nRaconte en commentaire, on lit tout 👀",
+  "ht": "#prothesisteongulaire #estheticienne #coiffeuse #onglerie #prosdelabeaute",
+  "pin": "Le nôtre : « T'as une place dans 10 min ? » 😅"
+ },
+ {
+  "id": "q-acompte",
+  "rep": "fs-r-promo",
+  "col": "R",
+  "cap": "Acompte en onglerie et en institut : tu en prends un ?\n\nRéponds A, B, C ou D en commentaire 👇",
+  "ht": "#prothesisteongulaire #estheticienne #acompte #onglerie #prosdelabeaute",
+  "pin": "Si tu hésites, dis-nous pourquoi 👇"
+ },
+ {
+  "id": "q-dimanche",
+  "rep": "fs-c-site-ville",
+  "col": "C",
+  "cap": "Travailler le dimanche quand on est pro de la beauté : tu le fais ?\n\nRéponds A, B, C ou D en commentaire 👇",
+  "ht": "#prothesisteongulaire #estheticienne #coiffeuse #onglerie #prosdelabeaute",
+  "pin": "Et tes clientes, elles le demandent ?"
+ },
+ {
+  "id": "q-installation",
+  "rep": "fs-r-fidelite",
+  "col": "R",
+  "cap": "S'installer à son compte en onglerie ou en institut : ce que tu aurais aimé savoir avant ?\n\nTon conseil peut aider une pro qui débute. Écris-le en commentaire 👇",
+  "ht": "#prothesisteongulaire #estheticienne #autoentrepreneur #onglerie #prosdelabeaute",
+  "pin": "Tu t'es installée en quelle année ?"
+ },
+ {
+  "id": "q-reservation",
+  "rep": "fs-r-site-app",
+  "col": "R",
+  "cap": "Prise de rendez-vous en onglerie et en institut : tes clientes réservent comment ?\n\nRéponds A, B, C ou D en commentaire 👇",
+  "ht": "#prothesisteongulaire #estheticienne #onglerie #institutdebeaute #prosdelabeaute",
+  "pin": "Et toi, tu préfères quoi ?"
+ },
+ {
+  "id": "q-prestation",
+  "rep": "fs-c-ordi-prestations",
+  "col": "C",
+  "cap": "Onglerie : ta prestation la plus demandée en janvier ?\n\nRéponds A, B, C ou D en commentaire 👇",
+  "ht": "#prothesisteongulaire #onglerie #nailart #semipermanent #prosdelabeaute",
+  "pin": "Pas dans la liste ? Dis-nous laquelle 👇"
+ }
+]
