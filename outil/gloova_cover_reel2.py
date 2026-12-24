@@ -14,8 +14,7 @@ if sty=='A':
 elif sty=='B':
     body=f'''<div style="position:absolute;inset:0;{photo}"></div>
 <div style="position:absolute;left:0;right:0;top:960px;height:960px;background:linear-gradient(180deg,rgba(29,31,32,0),rgba(29,31,32,.82) 55%)"></div>
-<div style="position:absolute;left:80px;right:80px;top:1260px;color:#fff">{logo('#fff',True)}<div style="margin-top:24px;font:500 92px/1.03 J;letter-spacing:-.045em">{H(t,True)}</div></div>
-<div style="position:absolute;inset:0;border:22px solid {COL[bg]};pointer-events:none"></div>'''
+<div style="position:absolute;left:80px;right:80px;top:1260px;color:#fff">{logo('#fff',True)}<div style="margin-top:24px;font:500 92px/1.03 J;letter-spacing:-.045em">{H(t,True)}</div></div>'''
 else:
     body=f'''<div style="position:absolute;left:0;right:0;top:0;height:720px;background:{COL[bg]}"></div>
 <div style="position:absolute;left:80px;right:80px;top:300px;color:{c}">{logo(c,dk)}<div style="margin-top:26px;font:500 86px/1.03 J;letter-spacing:-.045em">{H(t,dk)}</div></div>
