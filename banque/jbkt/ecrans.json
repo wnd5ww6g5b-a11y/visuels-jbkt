@@ -4,6 +4,7 @@
     "titre": "Démo 3 — CRM commercial PME (marque fictive « Nordal Fenêtres & volets »)",
     "statut": "demo",
     "utilise_le": [
+      "2027-01-02",
       "2026-11-25",
       "2026-11-15"
     ],
@@ -482,6 +483,7 @@
     "titre": "Démo 10 — Tableau de bord dirigeant (marque fictive « Ritter Bâtiment », rénovation et second œuvre)",
     "statut": "demo",
     "utilise_le": [
+      "2026-12-29",
       "2026-11-28"
     ],
     "ecrans": [
