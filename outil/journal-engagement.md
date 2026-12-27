@@ -177,3 +177,38 @@ Une ligne par publication : date · marque · format · sujet. Ne pas répéter 
 - 2026-12-27 · rideradar · post · Photo · The zones that pay, at a glance
 - 2026-12-27 · gloova · story · Astuce · Prépare ta semaine de reprise (à valider)
 - Semaine du 21/12 : posts image seulement, reels déjà programmés gardés (jbkt 22 et 25/12, radar 24/12). Higgsfield de nouveau crédité (915 crédits) : 10 nouvelles photos IA (materiel-atelier, bureau-noel, poste-accueil, bouchons-noel, tableau-bord-fetes, aire-pause, rue-uk-noel, matin-givre, bureau-dossiers, atelier-fetes). Ride Radar : Facebook NON programmé (Windsor facebook_organic non connecté, formule gratuite limitée à 1 compte). Gloova : fil déjà rempli (n17, fs-c, rm-01), seules 4 stories ajoutées (à valider).
+
+- 2026-12-28 · jbkt · post · Ce ou ça · Vos objectifs 2027, vous les écrivez où ?
+- 2026-12-28 · jbkt · facebook · image · La réunion de rentrée en 20 minutes : 4 questions
+- 2026-12-28 · radar · post · Tu la prends ? · Offre d'exemple 22,40 € (approche 3,5 km, 1,24 €/km, 39,53 €/h)
+- 2026-12-28 · radar · facebook · image · Tes pneus en hiver : 3 vérifications
+- 2026-12-28 · rideradar · post · Photo · £19.60 for 11.2 miles (£1.45/mile, £33.60/hr) (Facebook non programmé : Windsor)
+- 2026-12-28 · gloova · story · Astuce · Écris aux clientes de l'automne (à valider)
+- 2026-12-29 · jbkt · post · Mockup (démo tableau de bord dirigeant) · Le chiffre du mois, sans ouvrir 4 fichiers
+- 2026-12-29 · radar · post · Le verdict · 1,54 €/km sans l'approche, 1,24 avec
+- 2026-12-29 · rideradar · post · Photo · Verdict: £1.75/mile trip only, £1.45 with the pickup
+- 2026-12-30 · jbkt · post · Astuce · Excel : 4 réglages (figer, filtrer, tableau, listes)
+- 2026-12-30 · radar · post · Astuce · Nuit du 31 : 3 règles pour décider vite
+- 2026-12-30 · radar · facebook · question · Ta plus longue course de 2026 (A, B, C)
+- 2026-12-30 · rideradar · post · Photo · New Year's Eve: 3 rules to decide fast
+- 2026-12-30 · gloova · story · Astuce · Bloque tes jours off de janvier (à valider)
+- 2026-12-31 · jbkt · post · Question ouverte · En 2026, qu'est-ce qui vous a fait gagner du temps ?
+- 2026-12-31 · jbkt · facebook · question · Le 31 décembre chez vous (A, B, C, D)
+- 2026-12-31 · radar · post · A ou B · Ce soir : les longues ou les courtes ?
+- 2026-12-31 · rideradar · post · Photo · Tonight: long jobs or short ones?
+- 2026-12-31 · gloova · story · Astuce · Une story pour dire merci (à valider)
+- 2027-01-01 · jbkt · post · Question ouverte · Bonne année 2027 à toutes les équipes
+- 2027-01-01 · radar · post · Question ouverte · Ta résolution de chauffeur pour 2027 ?
+- 2027-01-01 · rideradar · post · Photo · Your driver resolution for 2027?
+- 2027-01-01 · gloova · story · Astuce · Aujourd'hui, repose-toi (à valider)
+- 2027-01-02 · jbkt · post · Mockup (démo crm-commercial) · Les devis de décembre, relancés dès janvier
+- 2027-01-02 · radar · post · Mockup (vraie capture offre) · Une capture, un verdict
+- 2027-01-02 · rideradar · post · Photo · Every ride, scored
+- 2027-01-02 · gloova · story · Astuce · Tes tarifs changent en janvier ? (à valider)
+- 2027-01-03 · jbkt · post · Astuce · Votre fiche Google pour 2027 : 4 choses à revoir
+- 2027-01-03 · jbkt · facebook · lien · Solutions par métier (lien du site)
+- 2027-01-03 · radar · post · Tu la prends ? · Offre d'exemple 9,60 € (approche 2,4 km, 1,48 €/km, 30,32 €/h)
+- 2027-01-03 · radar · facebook · lien · Décide avec tes chiffres (App Store)
+- 2027-01-03 · rideradar · post · Photo · £8.90 for 3.4 miles (£1.68/mile, £31.41/hr)
+- 2027-01-03 · gloova · story · Astuce · Ta première semaine en 3 stories (à valider)
+- Semaine du 28/12 : posts image seulement, reels déjà programmés gardés (jbkt 29/12 et 1/01, radar 31/12). Higgsfield (29,45 crédits) : 8 nouvelles photos IA (agenda-2027, etabli-dossiers, comptoir-fermeture, nuit-31, station-nuit, carnet-voiture, rue-uk-pluie, aube-1er-janvier). Démos JBKT tableau de bord dirigeant et crm-commercial (les moins récentes). Ride Radar : Facebook NON programmé (Windsor facebook_organic toujours non connecté). Gloova : fil Instagram et Facebook déjà rempli (7 publications Instagram programmées, à revoir par Karim), seules 6 stories ajoutées (à valider).
