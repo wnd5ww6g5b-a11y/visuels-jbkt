@@ -38,11 +38,34 @@ P=[cover(),
  slide('N',5,'blanc-laiteux',"Blanc [laiteux]","Un blanc doux, un peu transparent. Le « propre et soigné » de janvier.","idéal en première pose de l'année, ça va avec tout."),
  slide('C',6,'fini-mat',"Fini [mat]","Un top coat mat, effet velours, surtout sur les teintes profondes.","on change la finition, pas la couleur."),
  fin('R')]
+
+# ---------- version B : photo plein cadre, texte posé dessus ----------
+def slideB(n,k,nom,quoi,pos='center'):
+    return page(f"""<div style="position:absolute;inset:0;{ph(k,pos)}"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:640px;background:linear-gradient(180deg,rgba(29,31,32,0),rgba(29,31,32,.78) 62%)"></div>
+<div style="position:absolute;left:44px;top:44px;padding:14px 22px;border-radius:999px;background:rgba(255,255,255,.92)">{logo(False)}</div>
+<div style="position:absolute;right:44px;top:50px;padding:12px 22px;border-radius:999px;background:rgba(29,31,32,.55);color:#fff;font:700 24px J">{n}/7</div>
+<div style="position:absolute;left:72px;right:72px;bottom:84px;color:#fff"><div style="display:flex;align-items:baseline;gap:22px"><span style="font:500 150px/0.9 J;letter-spacing:-.06em;color:{ROSEV}">{n-1:02d}</span><span style="font:500 96px/1.0 J;letter-spacing:-.05em">{nom}</span></div>
+<p style="margin-top:20px;font:500 33px/1.35 J;color:rgba(255,255,255,.88)">{quoi}</p></div>
+<div style="position:absolute;right:44px;bottom:30px;font:500 18px J;color:rgba(255,255,255,.7)">{IA}</div>""")
+def coverB():
+    return page(f"""<div style="position:absolute;inset:0;{ph('cerise-noire','center')}"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,31,32,.10),rgba(29,31,32,.80) 78%)"></div>
+<div style="position:absolute;left:44px;top:44px;padding:14px 22px;border-radius:999px;background:rgba(255,255,255,.92)">{logo(False)}</div>
+<div style="position:absolute;left:72px;right:72px;bottom:120px;color:#fff"><div style="font:700 24px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV}">Tendances ongles · {MOIS}</div>
+<div style="margin-top:18px;font:500 118px/0.98 J;letter-spacing:-.05em">Les 5 demandes de <span style="color:{ROSEV}">janvier</span>.</div></div>
+<div style="position:absolute;left:72px;bottom:56px;font:700 28px J;color:#fff">Glisse 👉</div><div style="position:absolute;right:44px;bottom:30px;font:500 18px J;color:rgba(255,255,255,.7)">{IA}</div>""")
+PB=[coverB(),slideB(2,'cerise-noire',"Cerise noire","Un rouge très profond, presque noir."),slideB(3,'brun-chocolat',"Brun chocolat","Le nouveau neutre de l'hiver."),
+ slideB(4,'french-velours',"French velours","Une pointe foncée, au fini velouté."),slideB(5,'blanc-laiteux',"Blanc laiteux","Doux, un peu transparent, il va avec tout."),
+ slideB(6,'fini-mat',"Fini mat","Effet velours, sur les teintes profondes."),fin('R')]
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':1350})
         for i,h in enumerate(P,1):
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(250)
             await pg.screenshot(path=f'{O}/ongles-janvier-{i}.jpg',type='jpeg',quality=92)
+        for i,h in enumerate(PB,1):
+            await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(250)
+            await pg.screenshot(path=f'{O}/ongles-janvier-B{i}.jpg',type='jpeg',quality=92)
         await b.close()
 asyncio.run(main())
