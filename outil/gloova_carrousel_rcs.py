@@ -28,8 +28,8 @@ def sms(k=1):
       f'<div style="margin:{int(26*k)}px {int(20*k)}px 0;padding:{int(20*k)}px {int(22*k)}px;border-radius:{int(26*k)}px {int(26*k)}px {int(26*k)}px {int(6*k)}px;background:#E9E6E4;font:500 {int(25*k)}px/1.35 J;color:{NOIR}">Rappel : rendez-vous demain mardi à 14:00, Institut Belle &amp; Zen.</div>')
 dk=BG=='N'
 num=lambda n: f'<div style="position:absolute;right:80px;top:78px;font:700 26px J;color:{ROSEV if dk else FRAMB}">{n}/4</div>'
-p1=base(BG,f"""{num(1)}<div style="position:absolute;left:80px;right:80px;top:330px">{surx("Bientôt sur Gloova",dk)}<div style="margin-top:24px;font:500 124px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",dk)}</div>{para("Ça arrive : fini le simple SMS. Glisse 👉",dk,36)}</div>
-<div style="position:absolute;left:80px;bottom:80px;font:700 30px J">gloova.fr</div>""")
+p1=base(BG,f"""{num(1)}<div style="position:absolute;left:80px;right:80px;top:160px">{surx("Bientôt sur Gloova",dk)}<div style="margin-top:20px;font:500 78px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",dk)}</div></div>
+<div style="position:absolute;left:270px;top:385px">{tel(entete(1.05)+f'<div style="padding:22px 20px 0">{carte_rcs(1.05)}</div>',540,900)}</div>{fic(ILL,dk)}""")
 p2=base(BG,f"""{num(2)}<div style="position:absolute;left:80px;top:200px;width:430px"><div style="font:500 70px/1.03 J;letter-spacing:-.045em">{H("Un vrai message [illustré].",dk)}</div>
 {para("Le logo Gloova avec le badge « expéditeur vérifié », une image, le nom du salon, la date et l'heure.",dk,30)}
 {para("Et sous le message, trois boutons.",dk,30)}
