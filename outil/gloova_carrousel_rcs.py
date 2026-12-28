@@ -8,11 +8,12 @@ BG=sys.argv[1] if len(sys.argv)>1 else 'R'
 ILL="Illustration, données fictives"
 VERT='#1F8A5B'
 def badge(sz=26): return f'<span style="display:inline-flex;align-items:center;justify-content:center;width:{sz}px;height:{sz}px;border-radius:50%;background:{VERT};color:#fff;font:800 {int(sz*.62)}px J">✓</span>'
-def entete(k=1):
+def entete(k=1,nom='Gloova',verif=True):
+    av=(f'<img src="{FB}" style="height:{int(40*k)}px">' if nom=='Gloova' else f'<span style="font:700 {int(26*k)}px J;color:#fff;letter-spacing:.02em">B&amp;Z</span>')
     return (f'<div style="display:flex;flex-direction:column;align-items:center;gap:{int(8*k)}px;padding:{int(22*k)}px 0 {int(18*k)}px;border-bottom:1px solid #ECE6E3">'
-      f'<div style="width:{int(72*k)}px;height:{int(72*k)}px;border-radius:50%;background:{NOIR};display:flex;align-items:center;justify-content:center"><img src="{FB}" style="height:{int(40*k)}px"></div>'
-      f'<div style="display:flex;align-items:center;gap:{int(8*k)}px;font:700 {int(28*k)}px J;color:{NOIR}">Gloova {badge(int(26*k))}</div>'
-      f'<div style="font:600 {int(19*k)}px J;color:{VERT}">Expéditeur vérifié</div></div>')
+      f'<div style="width:{int(72*k)}px;height:{int(72*k)}px;border-radius:50%;background:{NOIR if nom=="Gloova" else FRAMB};display:flex;align-items:center;justify-content:center">{av}</div>'
+      f'<div style="display:flex;align-items:center;gap:{int(8*k)}px;font:700 {int(28*k)}px J;color:{NOIR}">{nom} {badge(int(26*k)) if verif else ""}</div>'
+      f'<div style="font:600 {int(19*k)}px J;color:{VERT if verif else GRIS2}">{"Expéditeur vérifié" if verif else "&nbsp;"}</div></div>')
 def carte_rcs(k=1):
     b=lambda t,i: f'<div style="display:flex;align-items:center;justify-content:center;gap:{int(12*k)}px;padding:{int(19*k)}px 0;border-top:1px solid #ECE6E3;font:700 {int(27*k)}px J;color:#2563C9"><span style="font-size:{int(26*k)}px">{i}</span>{t}</div>'
     return (f'<div style="border-radius:{int(30*k)}px;overflow:hidden;background:#fff;border:1px solid #ECE6E3;box-shadow:0 {int(14*k)}px {int(34*k)}px rgba(29,31,32,.10);color:{NOIR}">'
@@ -51,13 +52,19 @@ def story_rcs(bg):
 <div style="position:absolute;left:90px;right:90px;top:320px">{surx("Bientôt sur Gloova",d)}<div style="margin-top:22px;font:500 92px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",d)}</div></div>
 <div style="position:absolute;left:240px;top:705px">{tel(entete(1.05)+f'<div style="padding:24px 20px 0">{carte_rcs(1.05)}</div>',600,925)}</div>
 <div style="position:absolute;left:90px;right:90px;bottom:215px;display:flex;justify-content:space-between;font:600 26px J;color:{"rgba(255,255,255,.6)" if d else GRIS2}"><span>Bientôt pour les formules Pro+ et Ultra</span><span>{ILL}</span></div></body></html>"""
+
+def duo(bg):
+    d=bg=='N'
+    col=lambda t,nom,v,x: f'<div style="position:absolute;left:{x}px;top:430px;width:445px"><div style="font:700 24px J;letter-spacing:.12em;text-transform:uppercase;color:{ROSEV if d else FRAMB};margin-bottom:20px">{t}</div>{tel(entete(.8,nom,v)+f'<div style="padding:16px 14px 0">{carte_rcs(.76)}</div>',445,770)}</div>'
+    return base(bg,f"""<div style="position:absolute;left:80px;right:80px;top:160px">{surx("Bientôt sur Gloova",d)}<div style="margin-top:20px;font:500 74px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",d)}</div></div>
+{col("Envoyé par Gloova","Gloova",True,80)}{col("Ou au nom de ton salon","Institut Belle &amp; Zen",False,555)}{fic(ILL,d)}""")
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':1350})
         for i,h in enumerate([p1,p2,p3,p4],1):
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
             await pg.screenshot(path=f'{O}/rcs-{i}-{BG}.jpg',type='jpeg',quality=92)
-        for n,h in [('1b',p1b)]:
+        for n,h in [('1b',p1b),('duo',duo(BG))]:
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
             await pg.screenshot(path=f'{O}/rcs-{n}-{BG}.jpg',type='jpeg',quality=92)
         await pg.set_viewport_size({'width':1080,'height':1920})
