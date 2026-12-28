@@ -28,7 +28,9 @@ def sms(k=1):
       f'<div style="margin:{int(26*k)}px {int(20*k)}px 0;padding:{int(20*k)}px {int(22*k)}px;border-radius:{int(26*k)}px {int(26*k)}px {int(26*k)}px {int(6*k)}px;background:#E9E6E4;font:500 {int(25*k)}px/1.35 J;color:{NOIR}">Rappel : rendez-vous demain mardi à 14:00, Institut Belle &amp; Zen.</div>')
 dk=BG=='N'
 num=lambda n: f'<div style="position:absolute;right:80px;top:78px;font:700 26px J;color:{ROSEV if dk else FRAMB}">{n}/4</div>'
-p1=base(BG,f"""{num(1)}<div style="position:absolute;left:80px;right:80px;top:160px">{surx("Bientôt sur Gloova",dk)}<div style="margin-top:20px;font:500 78px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",dk)}</div></div>
+p1=base(BG,f"""{num(1)}<div style="position:absolute;left:80px;right:80px;top:330px">{surx("Bientôt sur Gloova",dk)}<div style="margin-top:24px;font:500 124px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",dk)}</div>{para("Ça arrive : fini le simple SMS. Glisse 👉",dk,36)}</div>
+<div style="position:absolute;left:80px;bottom:80px;font:700 30px J">gloova.fr</div>""")
+p1b=base(BG,f"""{num(1)}<div style="position:absolute;left:80px;right:80px;top:160px">{surx("Bientôt sur Gloova",dk)}<div style="margin-top:20px;font:500 78px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",dk)}</div></div>
 <div style="position:absolute;left:270px;top:385px">{tel(entete(1.05)+f'<div style="padding:22px 20px 0">{carte_rcs(1.05)}</div>',540,900)}</div>{fic(ILL,dk)}""")
 p2=base(BG,f"""{num(2)}<div style="position:absolute;left:80px;top:200px;width:430px"><div style="font:500 70px/1.03 J;letter-spacing:-.045em">{H("Un vrai message [illustré].",dk)}</div>
 {para("Le logo Gloova avec le badge « expéditeur vérifié », une image, le nom du salon, la date et l'heure.",dk,30)}
@@ -41,11 +43,25 @@ p3=base(BG,f"""{num(3)}<div style="position:absolute;left:80px;right:80px;top:17
 p4=base(BG,f"""{num(4)}<div style="position:absolute;left:80px;right:80px;top:300px">{surx("Ça arrive",dk)}<div style="margin-top:24px;font:500 108px/1.0 J;letter-spacing:-.05em">{H("Bientôt pour les formules [Pro+ et Ultra].",dk)}</div>
 {para("La formule Pro garde ses rappels par SMS.",dk,34)}{para("Et si le téléphone du client n'affiche pas le nouveau message, il reçoit un SMS classique à la place.",dk,34)}</div>
 <div style="position:absolute;left:80px;bottom:80px;font:700 30px J">gloova.fr</div>""")
+
+def story_rcs(bg):
+    d=bg=='N'; c='#fff' if d else NOIR
+    return f"""<html><head><style>{FONT}*{{margin:0;box-sizing:border-box}}body{{width:1080px;height:1920px;position:relative;overflow:hidden;background:{COL[bg]};font-family:J;color:{c}}}</style></head><body>
+<div style="position:absolute;left:90px;top:230px;display:flex;align-items:center;gap:14px"><img src="{FB if d else FN}" style="height:52px"><span style="font:800 40px J;letter-spacing:-.03em">Gloova</span></div>
+<div style="position:absolute;left:90px;right:90px;top:320px">{surx("Bientôt sur Gloova",d)}<div style="margin-top:22px;font:500 92px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",d)}</div></div>
+<div style="position:absolute;left:240px;top:705px">{tel(entete(1.12)+f'<div style="padding:24px 20px 0">{carte_rcs(1.12)}</div>',600,925)}</div>
+<div style="position:absolute;left:90px;right:90px;bottom:215px;display:flex;justify-content:space-between;font:600 26px J;color:{"rgba(255,255,255,.6)" if d else GRIS2}"><span>Bientôt pour les formules Pro+ et Ultra</span><span>{ILL}</span></div></body></html>"""
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':1350})
         for i,h in enumerate([p1,p2,p3,p4],1):
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
             await pg.screenshot(path=f'{O}/rcs-{i}-{BG}.jpg',type='jpeg',quality=92)
+        for n,h in [('1b',p1b)]:
+            await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
+            await pg.screenshot(path=f'{O}/rcs-{n}-{BG}.jpg',type='jpeg',quality=92)
+        await pg.set_viewport_size({'width':1080,'height':1920})
+        await pg.set_content(story_rcs(BG)); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
+        await pg.screenshot(path=f'{O}/rcs-story-{BG}.jpg',type='jpeg',quality=92)
         await b.close()
 asyncio.run(main())
