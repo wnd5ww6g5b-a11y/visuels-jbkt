@@ -11,14 +11,14 @@ def page(html): return f'<html><head><style>{FONT}*{{margin:0;box-sizing:border-
 def logo(dk): return f'<div style="display:flex;align-items:center;gap:12px"><img src="{FB if dk else FN}" style="height:40px"><span style="font:800 32px J;letter-spacing:-.03em;color:{"#fff" if dk else NOIR}">Gloova</span></div>'
 def slide(bg,n,k,nom,quoi,astuce,pos='center'):
     dk=bg=='N'; c='#fff' if dk else NOIR
-    return page(f"""<div style="position:absolute;left:0;right:0;top:0;height:830px;{ph(k,pos)}"></div>
+    return page(f"""<div style="position:absolute;left:0;right:0;top:0;height:910px;{ph(k,pos)}"></div>
 <div style="position:absolute;left:44px;top:44px;padding:14px 22px;border-radius:999px;background:rgba(255,255,255,.92)">{logo(False)}</div>
 <div style="position:absolute;right:44px;top:50px;padding:12px 22px;border-radius:999px;background:rgba(29,31,32,.62);color:#fff;font:700 24px J">{n}/7</div>
-<div style="position:absolute;left:0;right:0;top:830px;bottom:0;background:{COL[bg]};color:{c};padding:46px 80px 0">
+<div style="position:absolute;left:0;right:0;top:910px;bottom:0;background:{COL[bg]};color:{c};padding:46px 80px 0">
 {surx(f"Tendance {n-1} · {MOIS}",dk)}<div style="margin-top:14px;font:500 92px/1.0 J;letter-spacing:-.05em">{H(nom,dk)}</div>
 <p style="margin-top:18px;font:500 31px/1.35 J;color:{"rgba(255,255,255,.75)" if dk else GRIS2}">{quoi}</p>
 <p style="margin-top:16px;font:600 29px/1.35 J"><span style="color:{ROSEV if dk else FRAMB}">Ton plus : </span>{astuce}</p></div>
-<div style="position:absolute;right:44px;top:776px;font:500 19px J;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)">{IA}</div>""")
+<div style="position:absolute;right:44px;top:858px;font:500 19px J;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)">{IA}</div>""")
 def cover():
     ks=['cerise-noire','french-velours','brun-chocolat','fini-mat']
     g=''.join(f'<div style="position:absolute;left:{(i%2)*544}px;top:{(i//2)*424}px;width:536px;height:416px;{ph(k)}"></div>' for i,k in enumerate(ks))
