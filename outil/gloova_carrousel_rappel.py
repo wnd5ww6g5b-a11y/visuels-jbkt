@@ -3,7 +3,7 @@ Illustrations = données fictives (Institut Belle & Zen = salon de démonstratio
 import asyncio, os, sys
 src=open('/home/claude/visuels-jbkt/outil/gloova_50.py').read()
 exec(src.split('# ---------- contenus ----------')[0])
-O='/home/claude/visuels-jbkt/images/gloova-rcs'; os.makedirs(O,exist_ok=True)
+O='/home/claude/visuels-jbkt/images/gloova-rappel-nouveau'; os.makedirs(O,exist_ok=True)
 BG=sys.argv[1] if len(sys.argv)>1 else 'R'
 ILL="Illustration, données fictives"
 VERT='#1F8A5B'
@@ -20,17 +20,22 @@ def entete(k=1,nom='Gloova',verif=True):
       f'<div style="width:{int(62*k)}px;height:{int(62*k)}px;border-radius:50%;background:{NOIR if nom=="Gloova" else FRAMB};display:flex;align-items:center;justify-content:center">{av}</div>'
       f'<div style="display:flex;align-items:center;gap:{int(7*k)}px;font:700 {int(24*k)}px J;color:{NOIR}">{nom} {badge(int(22*k)) if verif else ""}</div>'
       +(f'<div style="font:600 {int(17*k)}px J;color:{VERT}">Expéditeur vérifié</div>' if verif else '')+'</div>'
-      f'<div style="text-align:center;padding:{int(14*k)}px 0 {int(2*k)}px;font:600 {int(17*k)}px J;color:#8E8A87">Message texte · RCS<br>Aujourd\'hui 10:02</div>')
+      f'<div style="text-align:center;padding:{int(14*k)}px 0 {int(2*k)}px;font:600 {int(17*k)}px J;color:#8E8A87">Aujourd\'hui 10:02</div>')
+IC={'pin':'<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/>',
+    'tel':'<path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.700a2 2 0 0 1 2-2.2z"/>',
+    'cal':'<rect x="3.5" y="5" width="17" height="15.500" rx="3"/><path d="M3.500 10h17M8 3v4M16 3v4"/>'}
+def ico(n,sz): return f'<svg width="{sz}" height="{sz}" viewBox="0 0 24 24" fill="none" stroke="#2563C9" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round">{IC[n]}</svg>'
 def carte_rcs(k=1):
-    b=lambda t: f'<div style="margin-top:{int(10*k)}px;padding:{int(15*k)}px 0;border-radius:999px;background:#fff;border:1px solid #DAD5D2;text-align:center;font:600 {int(24*k)}px J;color:#2563C9">{t}</div>'
-    return (f'<div style="width:88%"><div style="border-radius:{int(26*k)}px;overflow:hidden;background:#EDEAE8;color:{NOIR}">'
-      f'<div style="height:{int(165*k)}px;background:url({PHOTO}) center 60%/cover"></div>'
-      f'<div style="padding:{int(18*k)}px {int(22*k)}px {int(20*k)}px"><div style="font:700 {int(30*k)}px/1.15 J;letter-spacing:-.01em">C\'est demain · Institut Belle &amp; Zen</div>'
-      f'<div style="margin-top:{int(8*k)}px;font:500 {int(24*k)}px/1.35 J;color:#4A4745">Mardi à 14:00<br>Soin visage éclat</div></div></div>'
-      +b('Itinéraire')+b('Appeler le salon')+b('Gérer mon rendez-vous')+'</div>')
+    b=lambda t,i: f'<div style="display:flex;align-items:center;justify-content:center;gap:{int(12*k)}px;padding:{int(17*k)}px 0;border-top:1px solid #ECE6E3;font:600 {int(25*k)}px J;color:#2563C9">{ico(i,int(26*k))}{t}</div>'
+    return (f'<div style="width:90%"><div style="border-radius:{int(28*k)}px;overflow:hidden;background:#fff;border:1px solid #E6E1DE;box-shadow:0 {int(8*k)}px {int(22*k)}px rgba(29,31,32,.08);color:{NOIR}">'
+      f'<div style="height:{int(175*k)}px;background:url({PHOTO}) center 60%/cover"></div>'
+      f'<div style="padding:{int(20*k)}px {int(24*k)}px {int(18*k)}px"><div style="font:700 {int(17*k)}px J;letter-spacing:.12em;text-transform:uppercase;color:{FRAMB}">C\'est demain</div>'
+      f'<div style="margin-top:{int(6*k)}px;font:700 {int(33*k)}px/1.1 J;letter-spacing:-.02em">Institut Belle &amp; Zen</div>'
+      f'<div style="margin-top:{int(8*k)}px;font:600 {int(25*k)}px J">Mardi à 14:00</div><div style="margin-top:{int(3*k)}px;font:500 {int(23*k)}px J;color:{GRIS2}">Soin visage éclat</div></div>'
+      +b('Itinéraire','pin')+b('Appeler le salon','tel')+b('Gérer mon rendez-vous','cal')+'</div></div>')
 def tel(inner,w=470,h=900):
     k=w/470
-    barre=f'<div style="position:absolute;left:0;right:0;bottom:0;padding:{int(12*k)}px {int(18*k)}px {int(30*k)}px;background:#fff;display:flex;align-items:center;gap:{int(12*k)}px"><span style="width:{int(44*k)}px;height:{int(44*k)}px;border-radius:50%;background:#EDEAE8;display:flex;align-items:center;justify-content:center;font:500 {int(30*k)}px J;color:#8E8A87">+</span><span style="flex:1;padding:{int(11*k)}px {int(20*k)}px;border-radius:999px;border:1px solid #DAD5D2;font:500 {int(21*k)}px J;color:#A8A4A1">Message texte · RCS</span></div>'
+    barre=f'<div style="position:absolute;left:0;right:0;bottom:0;padding:{int(12*k)}px {int(18*k)}px {int(30*k)}px;background:#fff;display:flex;align-items:center;gap:{int(12*k)}px"><span style="width:{int(44*k)}px;height:{int(44*k)}px;border-radius:50%;background:#EDEAE8;display:flex;align-items:center;justify-content:center;font:500 {int(30*k)}px J;color:#8E8A87">+</span><span style="flex:1;padding:{int(11*k)}px {int(20*k)}px;border-radius:999px;border:1px solid #DAD5D2;font:500 {int(21*k)}px J;color:#A8A4A1">Message</span></div>'
     btn=lambda side,top,hh: f'<div style="position:absolute;{side}:-{max(3,int(5*k))}px;top:{int(top*k)}px;width:{max(4,int(7*k))}px;height:{int(hh*k)}px;border-radius:{int(4*k)}px;background:linear-gradient(90deg,#1b1c1e,#6a6c71 45%,#2a2b2e)"></div>'
     metal='linear-gradient(135deg,#8e9096 0%,#3a3b3f 18%,#1d1e20 50%,#4b4d52 82%,#9a9ca2 100%)'
     return (f'<div style="position:relative;width:{w}px;height:{h}px;filter:drop-shadow(0 {int(46*k)}px {int(50*k)}px rgba(29,31,32,.30)) drop-shadow(0 {int(8*k)}px {int(12*k)}px rgba(29,31,32,.22))">'
@@ -41,7 +46,7 @@ def tel(inner,w=470,h=900):
       f'<div style="position:absolute;inset:0;background:linear-gradient(118deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 22%,rgba(255,255,255,0) 38%);pointer-events:none;z-index:4"></div></div></div></div></div>')
 def sms(k=1):
     return (statut(k)+f'<div style="position:relative;text-align:center;padding:{int(8*k)}px 0 {int(14*k)}px;border-bottom:1px solid #E6E1DE;background:#F7F4F2"><span style="position:absolute;left:{int(24*k)}px;top:{int(8*k)}px;font:500 {int(44*k)}px J;color:#2563C9;line-height:1">‹</span><div style="margin:0 auto;width:{int(62*k)}px;height:{int(62*k)}px;border-radius:50%;background:#B9B5B2"></div><div style="margin-top:{int(5*k)}px;font:700 {int(24*k)}px J;color:{NOIR}">38 200</div></div>'
-      f'<div style="text-align:center;padding:{int(14*k)}px 0 {int(6*k)}px;font:600 {int(17*k)}px J;color:#8E8A87">Message texte · SMS<br>Aujourd\'hui 10:02</div>'
+      f'<div style="text-align:center;padding:{int(14*k)}px 0 {int(6*k)}px;font:600 {int(17*k)}px J;color:#8E8A87">Aujourd\'hui 10:02</div>'
       f'<div style="margin:{int(8*k)}px {int(60*k)}px 0 {int(20*k)}px;padding:{int(16*k)}px {int(20*k)}px;border-radius:{int(26*k)}px {int(26*k)}px {int(26*k)}px {int(6*k)}px;background:#EDEAE8;font:500 {int(24*k)}px/1.35 J;color:{NOIR}">Rappel : rendez-vous demain mardi à 14:00, Institut Belle &amp; Zen.</div>')
 dk=BG=='N'
 num=lambda n: f'<div style="position:absolute;right:80px;top:78px;font:700 26px J;color:{ROSEV if dk else FRAMB}">{n}/4</div>'
@@ -79,12 +84,12 @@ async def main():
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':1350})
         for i,h in enumerate([p1,p2,p3,p4],1):
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
-            await pg.screenshot(path=f'{O}/rcs-{i}-{BG}.jpg',type='jpeg',quality=92)
+            await pg.screenshot(path=f'{O}/rappel-{i}-{BG}.jpg',type='jpeg',quality=92)
         for n,h in [('1b',p1b),('duo',duo(BG))]:
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
-            await pg.screenshot(path=f'{O}/rcs-{n}-{BG}.jpg',type='jpeg',quality=92)
+            await pg.screenshot(path=f'{O}/rappel-{n}-{BG}.jpg',type='jpeg',quality=92)
         await pg.set_viewport_size({'width':1080,'height':1920})
         await pg.set_content(story_rcs(BG)); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
-        await pg.screenshot(path=f'{O}/rcs-story-{BG}.jpg',type='jpeg',quality=92)
+        await pg.screenshot(path=f'{O}/rappel-story-{BG}.jpg',type='jpeg',quality=92)
         await b.close()
 asyncio.run(main())
