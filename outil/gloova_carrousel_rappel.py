@@ -86,7 +86,7 @@ async def main():
         for i,h in enumerate([p1,p2,p3,p4],1):
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
             await pg.screenshot(path=f'{O}/rappel-{i}-{BG}.jpg',type='jpeg',quality=92)
-        for n,h in [('1b',p1b),('duo',duo(BG))]:
+        for n,h in [('1b',p1b),('duo',duo(BG)),('fb',p2.replace(num(2),''))]:
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(200)
             await pg.screenshot(path=f'{O}/rappel-{n}-{BG}.jpg',type='jpeg',quality=92)
         await pg.set_viewport_size({'width':1080,'height':1920})
