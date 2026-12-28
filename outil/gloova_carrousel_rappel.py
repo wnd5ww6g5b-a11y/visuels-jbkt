@@ -59,9 +59,10 @@ p2=base(BG,f"""{num(2)}<div style="position:absolute;left:80px;top:200px;width:4
 {para("Et sous le message, trois boutons.",dk,30)}
 {para("Il arrive dans l'application Messages du téléphone, sur les iPhone et Android récents. [Rien à installer.]",dk,30)}</div>
 <div style="position:absolute;left:540px;top:210px">{tel(entete()+f'<div style="padding:8px 0 0">{carte_rcs(1.0)}</div>',470,960)}</div>{fic(ILL,dk)}""")
-col=lambda t,inner,x: f'<div style="position:absolute;left:{x}px;top:400px;width:440px"><div style="font:700 24px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV if dk else FRAMB};margin-bottom:22px">{t}</div>{inner}</div>'
-p3=base(BG,f"""{num(3)}<div style="position:absolute;left:80px;right:80px;top:170px"><div style="font:500 80px/1.03 J;letter-spacing:-.045em">{H("Avant, un SMS. Bientôt, [bien plus].",dk)}</div></div>
-{col("Aujourd'hui",tel(sms(),440,560),80)}{col("Bientôt",tel(entete(.8)+f'<div style="padding:8px 0 0">{carte_rcs(.74)}</div>',440,760),560)}{fic(ILL,dk)}""")
+col=lambda t,t2,inner,x: f'<div style="position:absolute;left:{x}px;top:455px;width:308px"><div style="font:700 21px J;letter-spacing:.12em;text-transform:uppercase;color:{ROSEV if dk else FRAMB}">{t}</div><div style="margin:6px 0 18px;font:600 25px J;height:32px">{t2}</div>{inner}</div>'
+ecran=lambda nom,v: tel(entete(.56,nom,v)+f'<div style="padding:5px 0 0">{carte_rcs(.56)}</div>',308,550)
+p3=base(BG,f"""{num(3)}<div style="position:absolute;left:80px;right:80px;top:170px"><div style="font:500 80px/1.03 J;letter-spacing:-.045em">{H("Avant, un SMS. Bientôt, [bien plus].",dk)}</div>{para("Envoyé par Gloova, ou au nom de ton salon avec son logo.",dk,30)}</div>
+{col("Aujourd'hui","Un SMS",tel(sms(.6),308,420),70)}{col("Bientôt","Envoyé par Gloova",ecran("Gloova",True),386)}{col("Bientôt","Au nom de ton salon",ecran("Institut Belle &amp; Zen",False),702)}{fic(ILL,dk)}""")
 p4=base(BG,f"""{num(4)}<div style="position:absolute;left:80px;right:80px;top:300px">{surx("Ça arrive",dk)}<div style="margin-top:24px;font:500 108px/1.0 J;letter-spacing:-.05em">{H("Bientôt pour les formules [Pro+ et Ultra].",dk)}</div>
 {para("La formule Pro garde ses rappels par SMS.",dk,34)}{para("Et si le téléphone du client n'affiche pas le nouveau message, il reçoit un SMS classique à la place.",dk,34)}</div>
 <div style="position:absolute;left:80px;bottom:80px;font:700 30px J">gloova.fr</div>""")
