@@ -58,6 +58,37 @@ def coverB():
 PB=[coverB(),slideB(2,'cerise-noire',"Cerise noire","Un rouge très profond, presque noir."),slideB(3,'brun-chocolat',"Brun chocolat","Le nouveau neutre de l'hiver."),
  slideB(4,'french-velours',"French velours","Une pointe foncée, au fini velouté."),slideB(5,'blanc-laiteux',"Blanc laiteux","Doux, un peu transparent, il va avec tout."),
  slideB(6,'fini-mat',"Fini mat","Effet velours, sur les teintes profondes."),fin('R')]
+
+# ---------- version C : « le match », deux tendances face à face, on vote en commentaire ----------
+def duel(n,tot,q,ka,na,kb,nb,pa='center',pb='center'):
+    past=lambda l,x: f'<div style="position:absolute;left:{x}px;top:1010px;width:92px;height:92px;border-radius:50%;background:#fff;color:{NOIR};display:flex;align-items:center;justify-content:center;font:700 46px J;box-shadow:0 10px 24px rgba(0,0,0,.25)">{l}</div>'
+    return page(f"""<div style="position:absolute;inset:0;background:{NOIR}"></div>
+<div style="position:absolute;left:0;top:0;width:536px;height:1350px;{ph(ka,pa)}"></div><div style="position:absolute;left:544px;top:0;width:536px;height:1350px;{ph(kb,pb)}"></div>
+<div style="position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(180deg,rgba(29,31,32,.78),rgba(29,31,32,0))"></div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(180deg,rgba(29,31,32,0),rgba(29,31,32,.82) 70%)"></div>
+<div style="position:absolute;left:44px;top:44px;padding:14px 22px;border-radius:999px;background:rgba(255,255,255,.92)">{logo(False)}</div>
+<div style="position:absolute;right:44px;top:50px;padding:12px 22px;border-radius:999px;background:rgba(29,31,32,.55);color:#fff;font:700 24px J">{n}/{tot}</div>
+<div style="position:absolute;left:60px;right:60px;top:150px;text-align:center;color:#fff"><div style="font:700 22px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV}">Match {n-1} · {MOIS}</div><div style="margin-top:12px;font:500 74px/1.0 J;letter-spacing:-.045em">{q}</div></div>
+<div style="position:absolute;left:494px;top:610px;width:92px;height:92px;border-radius:50%;background:{ROSEV};color:{NOIR};display:flex;align-items:center;justify-content:center;font:800 30px J;box-shadow:0 10px 24px rgba(0,0,0,.3)">VS</div>
+{past('A',222)}{past('B',766)}
+<div style="position:absolute;left:0;top:1124px;width:536px;text-align:center;color:#fff;font:500 58px J;letter-spacing:-.04em">{na}</div><div style="position:absolute;left:544px;top:1124px;width:536px;text-align:center;color:#fff;font:500 58px J;letter-spacing:-.04em">{nb}</div>
+<div style="position:absolute;left:0;right:0;bottom:56px;text-align:center;font:600 28px J;color:rgba(255,255,255,.85)">Réponds A ou B en commentaire 👇</div>
+<div style="position:absolute;right:30px;bottom:22px;font:500 17px J;color:rgba(255,255,255,.6)">{IA}</div>""")
+def coverC():
+    return page(f"""<div style="position:absolute;inset:0;background:{NOIR}"></div>
+<div style="position:absolute;left:0;top:0;width:536px;height:1350px;{ph('cerise-noire')}"></div><div style="position:absolute;left:544px;top:0;width:536px;height:1350px;{ph('fini-mat')}"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,31,32,.25),rgba(29,31,32,.85) 80%)"></div>
+<div style="position:absolute;left:44px;top:44px;padding:14px 22px;border-radius:999px;background:rgba(255,255,255,.92)">{logo(False)}</div>
+<div style="position:absolute;left:72px;right:72px;bottom:130px;color:#fff"><div style="font:700 24px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV}">Tendances ongles · {MOIS}</div>
+<div style="margin-top:18px;font:500 124px/0.98 J;letter-spacing:-.05em">Le match de <span style="color:{ROSEV}">janvier</span>.</div><p style="margin-top:22px;font:500 36px/1.35 J;color:rgba(255,255,255,.88)">3 duels. Tu votes en commentaire.</p></div>
+<div style="position:absolute;left:72px;bottom:56px;font:700 28px J;color:#fff">Glisse 👉</div><div style="position:absolute;right:30px;bottom:22px;font:500 17px J;color:rgba(255,255,255,.6)">{IA}</div>""")
+def finC():
+    return base('R',f"""<div style="position:absolute;right:80px;top:78px;font:700 26px J;color:{FRAMB}">5/5</div>
+<div style="position:absolute;left:80px;right:80px;top:300px">{surx("À toi",False)}<div style="margin-top:22px;font:500 112px/1.0 J;letter-spacing:-.05em">{H("Tes 3 réponses [en commentaire].",False)}</div>{para("Par exemple : A, B, A. On donne le résultat du match à la fin du mois.",False,36)}</div>
+<div style="position:absolute;left:80px;bottom:90px;font:700 30px J">gloova.fr · lien en bio</div>""")
+PC=[coverC(),duel(2,5,"Tes clients vont demander quoi ?",'cerise-noire',"Cerise noire",'brun-chocolat',"Brun chocolat"),
+ duel(3,5,"Pour une première pose de l'année ?",'french-velours',"French velours",'blanc-laiteux',"Blanc laiteux"),
+ duel(4,5,"Brillant ou mat ?",'cerise-noire',"Brillant",'fini-mat',"Mat"),finC()]
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':1350})
@@ -67,5 +98,8 @@ async def main():
         for i,h in enumerate(PB,1):
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(250)
             await pg.screenshot(path=f'{O}/ongles-janvier-B{i}.jpg',type='jpeg',quality=92)
+        for i,h in enumerate(PC,1):
+            await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(250)
+            await pg.screenshot(path=f'{O}/ongles-janvier-C{i}.jpg',type='jpeg',quality=92)
         await b.close()
 asyncio.run(main())
