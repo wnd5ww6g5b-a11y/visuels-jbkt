@@ -49,7 +49,7 @@ def story_rcs(bg):
     return f"""<html><head><style>{FONT}*{{margin:0;box-sizing:border-box}}body{{width:1080px;height:1920px;position:relative;overflow:hidden;background:{COL[bg]};font-family:J;color:{c}}}</style></head><body>
 <div style="position:absolute;left:90px;top:230px;display:flex;align-items:center;gap:14px"><img src="{FB if d else FN}" style="height:52px"><span style="font:800 40px J;letter-spacing:-.03em">Gloova</span></div>
 <div style="position:absolute;left:90px;right:90px;top:320px">{surx("Bientôt sur Gloova",d)}<div style="margin-top:22px;font:500 92px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",d)}</div></div>
-<div style="position:absolute;left:240px;top:705px">{tel(entete(1.12)+f'<div style="padding:24px 20px 0">{carte_rcs(1.12)}</div>',600,925)}</div>
+<div style="position:absolute;left:240px;top:705px">{tel(entete(1.05)+f'<div style="padding:24px 20px 0">{carte_rcs(1.05)}</div>',600,925)}</div>
 <div style="position:absolute;left:90px;right:90px;bottom:215px;display:flex;justify-content:space-between;font:600 26px J;color:{"rgba(255,255,255,.6)" if d else GRIS2}"><span>Bientôt pour les formules Pro+ et Ultra</span><span>{ILL}</span></div></body></html>"""
 async def main():
     async with async_playwright() as p:
