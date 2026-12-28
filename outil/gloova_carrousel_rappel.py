@@ -26,13 +26,13 @@ IC={'pin':'<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><c
     'cal':'<rect x="3.5" y="5" width="17" height="15.500" rx="3"/><path d="M3.500 10h17M8 3v4M16 3v4"/>'}
 def ico(n,sz): return f'<svg width="{sz}" height="{sz}" viewBox="0 0 24 24" fill="none" stroke="#2563C9" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round">{IC[n]}</svg>'
 def carte_rcs(k=1):
-    b=lambda t,i: f'<div style="display:flex;align-items:center;justify-content:center;gap:{int(12*k)}px;padding:{int(17*k)}px 0;border-top:1px solid #ECE6E3;font:600 {int(25*k)}px J;color:#2563C9">{ico(i,int(26*k))}{t}</div>'
-    return (f'<div style="width:90%"><div style="border-radius:{int(28*k)}px;overflow:hidden;background:#fff;border:1px solid #E6E1DE;box-shadow:0 {int(8*k)}px {int(22*k)}px rgba(29,31,32,.08);color:{NOIR}">'
+    b=lambda t,i: f'<div style="display:flex;align-items:center;justify-content:center;gap:{int(12*k)}px;padding:{int(17*k)}px 0;border-top:1px solid #ECE6E3;font:600 {int(25*k)}px J;color:#2563C9"><span style="font-size:{int(27*k)}px;line-height:1">{i}</span>{t}</div>'
+    return (f'<div style="width:90%;margin:0 auto"><div style="border-radius:{int(28*k)}px;overflow:hidden;background:#fff;border:1px solid #E6E1DE;box-shadow:0 {int(8*k)}px {int(22*k)}px rgba(29,31,32,.08);color:{NOIR}">'
       f'<div style="height:{int(175*k)}px;background:url({PHOTO}) center 60%/cover"></div>'
       f'<div style="padding:{int(20*k)}px {int(24*k)}px {int(18*k)}px"><div style="font:700 {int(17*k)}px J;letter-spacing:.12em;text-transform:uppercase;color:{FRAMB}">C\'est demain</div>'
       f'<div style="margin-top:{int(6*k)}px;font:700 {int(33*k)}px/1.1 J;letter-spacing:-.02em">Institut Belle &amp; Zen</div>'
       f'<div style="margin-top:{int(8*k)}px;font:600 {int(25*k)}px J">Mardi à 14:00</div><div style="margin-top:{int(3*k)}px;font:500 {int(23*k)}px J;color:{GRIS2}">Soin visage éclat</div></div>'
-      +b('Itinéraire','pin')+b('Appeler le salon','tel')+b('Gérer mon rendez-vous','cal')+'</div></div>')
+      +b('Itinéraire','📍')+b('Appeler le salon','📞')+b('Gérer mon rendez-vous','🗓️')+'</div></div>')
 def tel(inner,w=470,h=900):
     k=w/470
     barre=f'<div style="position:absolute;left:0;right:0;bottom:0;padding:{int(12*k)}px {int(18*k)}px {int(30*k)}px;background:#fff;display:flex;align-items:center;gap:{int(12*k)}px"><span style="width:{int(44*k)}px;height:{int(44*k)}px;border-radius:50%;background:#EDEAE8;display:flex;align-items:center;justify-content:center;font:500 {int(30*k)}px J;color:#8E8A87">+</span><span style="flex:1;padding:{int(11*k)}px {int(20*k)}px;border-radius:999px;border:1px solid #DAD5D2;font:500 {int(21*k)}px J;color:#A8A4A1">Message</span></div>'
@@ -53,15 +53,15 @@ num=lambda n: f'<div style="position:absolute;right:80px;top:78px;font:700 26px 
 p1=base(BG,f"""{num(1)}<div style="position:absolute;left:80px;right:80px;top:330px">{surx("Bientôt sur Gloova",dk)}<div style="margin-top:24px;font:500 124px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",dk)}</div>{para("Ça arrive : fini le simple SMS. Glisse 👉",dk,36)}</div>
 <div style="position:absolute;left:80px;bottom:80px;font:700 30px J">gloova.fr</div>""")
 p1b=base(BG,f"""{num(1)}<div style="position:absolute;left:80px;right:80px;top:160px">{surx("Bientôt sur Gloova",dk)}<div style="margin-top:20px;font:500 78px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",dk)}</div></div>
-<div style="position:absolute;left:270px;top:385px">{tel(entete(.9)+f'<div style="padding:8px 0 0 16px">{carte_rcs(.9)}</div>',540,905)}</div>{fic(ILL,dk)}""")
+<div style="position:absolute;left:270px;top:385px">{tel(entete(.9)+f'<div style="padding:8px 0 0">{carte_rcs(.9)}</div>',540,905)}</div>{fic(ILL,dk)}""")
 p2=base(BG,f"""{num(2)}<div style="position:absolute;left:80px;top:200px;width:430px"><div style="font:500 70px/1.03 J;letter-spacing:-.045em">{H("Un vrai message [illustré].",dk)}</div>
 {para("Le logo Gloova avec le badge « expéditeur vérifié », une image, le nom du salon, la date et l'heure.",dk,30)}
 {para("Et sous le message, trois boutons.",dk,30)}
 {para("Il arrive dans l'application Messages du téléphone, sur les iPhone et Android récents. [Rien à installer.]",dk,30)}</div>
-<div style="position:absolute;left:540px;top:210px">{tel(entete()+f'<div style="padding:8px 0 0 16px">{carte_rcs(1.0)}</div>',470,960)}</div>{fic(ILL,dk)}""")
+<div style="position:absolute;left:540px;top:210px">{tel(entete()+f'<div style="padding:8px 0 0">{carte_rcs(1.0)}</div>',470,960)}</div>{fic(ILL,dk)}""")
 col=lambda t,inner,x: f'<div style="position:absolute;left:{x}px;top:400px;width:440px"><div style="font:700 24px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV if dk else FRAMB};margin-bottom:22px">{t}</div>{inner}</div>'
 p3=base(BG,f"""{num(3)}<div style="position:absolute;left:80px;right:80px;top:170px"><div style="font:500 80px/1.03 J;letter-spacing:-.045em">{H("Avant, un SMS. Bientôt, [bien plus].",dk)}</div></div>
-{col("Aujourd'hui",tel(sms(),440,560),80)}{col("Bientôt",tel(entete(.8)+f'<div style="padding:8px 0 0 16px">{carte_rcs(.74)}</div>',440,760),560)}{fic(ILL,dk)}""")
+{col("Aujourd'hui",tel(sms(),440,560),80)}{col("Bientôt",tel(entete(.8)+f'<div style="padding:8px 0 0">{carte_rcs(.74)}</div>',440,760),560)}{fic(ILL,dk)}""")
 p4=base(BG,f"""{num(4)}<div style="position:absolute;left:80px;right:80px;top:300px">{surx("Ça arrive",dk)}<div style="margin-top:24px;font:500 108px/1.0 J;letter-spacing:-.05em">{H("Bientôt pour les formules [Pro+ et Ultra].",dk)}</div>
 {para("La formule Pro garde ses rappels par SMS.",dk,34)}{para("Et si le téléphone du client n'affiche pas le nouveau message, il reçoit un SMS classique à la place.",dk,34)}</div>
 <div style="position:absolute;left:80px;bottom:80px;font:700 30px J">gloova.fr</div>""")
@@ -71,12 +71,12 @@ def story_rcs(bg):
     return f"""<html><head><style>{FONT}*{{margin:0;box-sizing:border-box}}body{{width:1080px;height:1920px;position:relative;overflow:hidden;background:{COL[bg]};font-family:J;color:{c}}}</style></head><body>
 <div style="position:absolute;left:90px;top:230px;display:flex;align-items:center;gap:14px"><img src="{FB if d else FN}" style="height:52px"><span style="font:800 40px J;letter-spacing:-.03em">Gloova</span></div>
 <div style="position:absolute;left:90px;right:90px;top:320px">{surx("Bientôt sur Gloova",d)}<div style="margin-top:22px;font:500 92px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",d)}</div></div>
-<div style="position:absolute;left:240px;top:705px">{tel(entete(.92)+f'<div style="padding:8px 0 0 18px">{carte_rcs(.92)}</div>',600,940)}</div>
+<div style="position:absolute;left:240px;top:705px">{tel(entete(.92)+f'<div style="padding:8px 0 0">{carte_rcs(.92)}</div>',600,940)}</div>
 <div style="position:absolute;left:90px;right:90px;bottom:215px;display:flex;justify-content:space-between;font:600 26px J;color:{"rgba(255,255,255,.6)" if d else GRIS2}"><span>Bientôt pour les formules Pro+ et Ultra</span><span>{ILL}</span></div></body></html>"""
 
 def duo(bg):
     d=bg=='N'
-    col=lambda t,nom,v,x: f'<div style="position:absolute;left:{x}px;top:430px;width:445px"><div style="font:700 24px J;letter-spacing:.12em;text-transform:uppercase;color:{ROSEV if d else FRAMB};margin-bottom:20px">{t}</div>{tel(entete(.8,nom,v)+f'<div style="padding:8px 0 0 16px">{carte_rcs(.76)}</div>',445,770)}</div>'
+    col=lambda t,nom,v,x: f'<div style="position:absolute;left:{x}px;top:430px;width:445px"><div style="font:700 24px J;letter-spacing:.12em;text-transform:uppercase;color:{ROSEV if d else FRAMB};margin-bottom:20px">{t}</div>{tel(entete(.8,nom,v)+f'<div style="padding:8px 0 0">{carte_rcs(.76)}</div>',445,770)}</div>'
     return base(bg,f"""<div style="position:absolute;left:80px;right:80px;top:160px">{surx("Bientôt sur Gloova",d)}<div style="margin-top:20px;font:500 74px/1.0 J;letter-spacing:-.05em">{H("Le rappel de rendez-vous [change de dimension].",d)}</div></div>
 {col("Envoyé par Gloova","Gloova",True,80)}{col("Ou au nom de ton salon","Institut Belle &amp; Zen",False,555)}{fic(ILL,d)}""")
 async def main():
