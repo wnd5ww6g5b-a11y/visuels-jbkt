@@ -71,10 +71,26 @@ def feed4():
         elif k=='r': t.append(tile(cov+v+'.jpg',d+' · réel'))
         else: t.append(ph(v[0],d+' · '+v[1],v[2],v[3]))
     return grid('Nouveau feed de janvier : proposition','Réels au milieu (1 jour sur 3 au lieu de 1 sur 2). Sur les côtés : images beauté et posts texte en alternance.',t)
+def glv(img,titre,l1,l2,pos='center'):
+    return f'<div style="position:relative;width:356px;height:475px;background:url({b64(img)}) {pos}/cover"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,31,32,.10) 30%,rgba(29,31,32,.82))"></div><div style="position:absolute;left:18px;right:18px;top:18px;padding:13px 15px;border-radius:18px;background:rgba(255,255,255,.95);display:flex;gap:11px;align-items:center"><img src="{FN}" style="height:30px"><div><div style="font:800 15px/1.2 J;color:{NOIR}">{l1}</div><div style="font:500 14px/1.25 J;color:#666">{l2}</div></div></div><div style="position:absolute;left:22px;right:22px;bottom:22px;color:#fff"><div style="font:700 13px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV}">Avec Gloova</div><div style="margin-top:8px;font:500 31px/1.06 J;letter-spacing:-.04em">{titre}</div></div></div>'
+def feed5(video=True):
+    P=C+'janv27-'; Y=C+'2027/'; cov=R+'images/gloova-reels-couvertures/'
+    T=[ph(P+'ongles-couverture.jpg','Tendances · janvier','Les 5 ongles du mois','center'),ph(P+'maq-couverture.jpg','Tendances · janvier','Les 4 maquillages du mois'),ph(P+'coif-couverture.jpg','Tendances · janvier','Les 4 coiffures du mois')]
+    Co=[ph(Y+'oct-ongles.jpg','Conseil','Augmenter tes prix sans perdre tes clients','center'),ph(Y+'sept-maq.jpg','Conseil','Dire non à un petit prix, avec le sourire'),ph(Y+'mai-coif.jpg','Conseil','Les jours creux de février : 3 idées','center'),ph(Y+'juin-maq.jpg','Conseil','Ta bio Instagram en 4 lignes')]
+    M=[duo(P+'ongles-cerise-noire.jpg',P+'ongles-brun-chocolat.jpg','Le match : cerise noire ou brun chocolat ?'),duo(P+'maq-levres-baies.jpg',P+'maq-smoky-fondu.jpg','Le match : lèvres baies ou smoky ?'),duo(P+'coif-butterfly.jpg',P+'coif-bordeaux.jpg','Le match : butterfly cut ou bordeaux ?')]
+    G=[glv(Y+'avr-ongles.jpg','Tes clients réservent seuls. Même à 23 h.','Nouveau rendez-vous · 23:04','Pose complète, demain à 10:00'),glv(Y+'dec-coif.jpg','Le rappel part tout seul.','Rappel envoyé','C\'est demain, mardi à 14:00'),glv(Y+'juil-maq.jpg','L\'acompte, avant le rendez-vous.','Acompte reçu','Soin visage éclat, samedi à 11:00','center top'),glv(Y+'aout-ongles.jpg','Gratuit pour commencer.','Ta page de réservation est en ligne','Tes clients réservent depuis ton lien'),glv(Y+'mars-coif.jpg','Ton agenda, d\'un coup d\'œil.','Aujourd\'hui · 6 rendez-vous','Prochain : 14:00, brushing','center top'),glv(Y+'juin-coif.jpg','Une place se libère ? Tes clients le savent.','Liste d\'attente','Une place vient de se libérer')]
+    Re=[tile(cov+k+'.jpg','Réel') for k in ['p5-r04-soirees','p5-blog-dos','p5-r08-oublient','p5-r05-calcul','p5-blog-seule','p5-r07-23h']]
+    if video:
+        t=[T[0],Re[0],G[0], G[1],Re[1],T[1], M[0],Re[2],Co[0], G[2],Re[3],T[2], Co[1],Re[4],G[3], M[1],Re[5],Co[2]]
+        ti,so='Feed proposé, avec vidéo au milieu','Les posts « ce qu\'on vend » passent sur photo, dans la même DA que les tendances.'
+    else:
+        t=[T[0],G[0],T[1], G[1],M[0],Co[0], T[2],G[2],M[1], Co[1],G[3],Co[2], M[2],G[4],Co[3], G[5],ph(Y+'fev-ongles.jpg','Tendances · février','Les ongles du mois','center'),ph(Y+'fev-maq.jpg','Tendances · février','Les maquillages du mois')]
+        ti,so='Feed proposé, sans vidéo','Tendances, conseils, matchs et posts Gloova, tout sur photo.'
+    return grid(ti,so,t)
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':800})
-        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4())]:
+        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4()),('feed-propose-avec-video',feed5(True)),('feed-propose-sans-video',feed5(False))]:
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
             await pg.screenshot(path=f'/mnt/user-data/outputs/{n}.jpg',type='jpeg',quality=85,full_page=True)
         await b.close()
