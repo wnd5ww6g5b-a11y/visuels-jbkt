@@ -1,0 +1,485 @@
+[
+ {
+  "date": "2027-01-01T12:30",
+  "type": "x",
+  "key": "fs-dk-bonne-annee",
+  "id": "fs-dk-bonne-annee",
+  "existing": true,
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-damier/dk-bonne-annee-N.jpg"
+  ]
+ },
+ {
+  "date": "2027-01-02T12:30",
+  "type": "t",
+  "key": "ongles",
+  "id": "jv-tendances-ongles",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Tendances ongles janvier 2027",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/ongles-janvier-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/ongles-janvier-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/ongles-janvier-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/ongles-janvier-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/ongles-janvier-5.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/ongles-janvier-6.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/ongles-janvier-7.jpg"
+  ],
+  "caption": "Tendances ongles janvier 2027 : les 5 demandes du mois.\n\nCerise noire, brun chocolat, french velours, blanc laiteux, fini mat. Fais défiler et enregistre pour tes prochains rendez-vous.\n\nLaquelle on te demande déjà ?",
+  "commentaire": "Laquelle on te demande déjà ?",
+  "hashtags": "#tendancesongles #onglerie #prothesisteongulaire #prosdelabeaute #gloova"
+ },
+ {
+  "date": "2027-01-03T12:30",
+  "type": "m",
+  "key": "m1",
+  "id": "jv-m1",
+  "format": "Image",
+  "feed_color": "F",
+  "title": "Le match : Cerise noire ou brun chocolat ?",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/m1.jpg"
+  ],
+  "caption": "Tendances ongles janvier 2027 : cerise noire ou brun chocolat ?\n\nDeux teintes profondes, deux ambiances. Laquelle on te demande le plus en ce moment ?",
+  "commentaire": "Cerise noire ou brun chocolat ?",
+  "hashtags": "#tendancesongles #onglerie #prothesisteongulaire #prosdelabeaute #gloova"
+ },
+ {
+  "date": "2027-01-04T12:30",
+  "type": "g",
+  "key": "g1",
+  "id": "jv-g1",
+  "format": "Image",
+  "feed_color": "C",
+  "title": "Gloova : Tes clients réservent seuls. Même à 23 h.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g1.jpg"
+  ],
+  "caption": "Réservation en ligne pour pros de la beauté : tes clients réservent seuls, même à 23 h.\n\nTu dors, ton agenda se remplit. Ta page de réservation est à ton nom, avec tes prestations et tes horaires.\n\nGratuit pour commencer sur gloova.fr (lien en bio).\n\nTu reçois encore des demandes de rendez-vous tard le soir ?",
+  "commentaire": "Ton dernier message de réservation reçu, c'était à quelle heure ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #estheticienne #reservationenligne"
+ },
+ {
+  "date": "2027-01-05T12:30",
+  "type": "t",
+  "key": "maquillage",
+  "id": "jv-tendances-maquillage",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Tendances maquillage janvier 2027",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/maquillage-janvier-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/maquillage-janvier-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/maquillage-janvier-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/maquillage-janvier-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/maquillage-janvier-5.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/maquillage-janvier-6.jpg"
+  ],
+  "caption": "Tendances maquillage janvier 2027 : les 4 maquillages du mois.\n\nLèvres baies, regard givré, joues terracotta, smoky fondu. Fais défiler et enregistre.\n\nLequel on te demande déjà ?",
+  "commentaire": "Lequel on te demande déjà ?",
+  "hashtags": "#tendancesmaquillage #maquilleuse #maquillagepro #prosdelabeaute #gloova"
+ },
+ {
+  "date": "2027-01-06T12:30",
+  "type": "c",
+  "key": "co1",
+  "id": "jv-co1",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Conseil : Augmenter tes prix sans perdre tes clients",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co1-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co1-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co1-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co1-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co1-5.jpg"
+  ],
+  "caption": "Augmenter ses prix en institut ou en salon, sans perdre ses clients : 3 réflexes simples.\n\nPrévenir, dater, mettre à jour partout. Enregistre ce post pour le jour où tu t'y mets.\n\nTa dernière hausse de prix, c'était quand ?",
+  "commentaire": "Ta dernière hausse de prix, c'était quand ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #conseilspro #estheticienne"
+ },
+ {
+  "date": "2027-01-07T12:30",
+  "type": "g",
+  "key": "g2",
+  "id": "jv-g2",
+  "format": "Image",
+  "feed_color": "N",
+  "title": "Gloova : Le rappel part tout seul.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g2.jpg"
+  ],
+  "caption": "Rappel de rendez-vous automatique pour instituts et salons : le message part tout seul.\n\nTes clients reçoivent leur rappel la veille. Toi, tu n'as plus à y penser.\n\nGratuit pour commencer sur gloova.fr (lien en bio).\n\nTu envoies encore tes rappels à la main ?",
+  "commentaire": "Rappel à la main ou automatique chez toi ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #estheticienne #reservationenligne"
+ },
+ {
+  "date": "2027-01-08T12:30",
+  "type": "t",
+  "key": "coiffure",
+  "id": "jv-tendances-coiffure",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Tendances coiffure janvier 2027",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/coiffure-janvier-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/coiffure-janvier-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/coiffure-janvier-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/coiffure-janvier-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/coiffure-janvier-5.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-tendances/coiffure-janvier-6.jpg"
+  ],
+  "caption": "Tendances coiffure janvier 2027 : les 4 coiffures du mois.\n\nButterfly cut, volume généreux, tresses travaillées, bordeaux. Fais défiler et enregistre.\n\nLaquelle on te demande déjà ?",
+  "commentaire": "Laquelle on te demande déjà ?",
+  "hashtags": "#tendancescoiffure #coiffeuse #saloncoiffure #prosdelabeaute #gloova"
+ },
+ {
+  "date": "2027-01-09T12:30",
+  "type": "x",
+  "key": "q-retard",
+  "id": "q-retard",
+  "existing": true,
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-damier/q-retard-C.jpg"
+  ]
+ },
+ {
+  "date": "2027-01-10T12:30",
+  "type": "m",
+  "key": "m2",
+  "id": "jv-m2",
+  "format": "Image",
+  "feed_color": "F",
+  "title": "Le match : Lèvres baies ou smoky fondu ?",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/m2.jpg"
+  ],
+  "caption": "Tendances maquillage janvier 2027 : lèvres baies ou smoky fondu ?\n\nLa bouche ou le regard : lequel tes clients choisissent ?",
+  "commentaire": "Lèvres baies ou smoky fondu ?",
+  "hashtags": "#tendancesmaquillage #maquilleuse #maquillagepro #prosdelabeaute #gloova"
+ },
+ {
+  "date": "2027-01-11T12:30",
+  "type": "g",
+  "key": "g3",
+  "id": "jv-g3",
+  "format": "Image",
+  "feed_color": "R",
+  "title": "Gloova : L'acompte, avant le rendez-vous.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g3.jpg"
+  ],
+  "caption": "Acompte à la réservation pour pros de la beauté : le client paie une partie avant de venir.\n\nDisponible dès la formule Pro+. Pas de commission Gloova, seulement les frais Stripe (1,5 %).\n\nInfos sur gloova.fr (lien en bio).\n\nTu demandes un acompte, toi ?",
+  "commentaire": "Acompte : pour tout, pour les nouveaux clients, ou jamais ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #estheticienne #reservationenligne"
+ },
+ {
+  "date": "2027-01-12T12:30",
+  "type": "c",
+  "key": "co2",
+  "id": "jv-co2",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Conseil : Dire non à un petit prix, avec le sourire",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co2-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co2-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co2-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co2-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co2-5.jpg"
+  ],
+  "caption": "Comment répondre quand un client demande un petit prix : 3 phrases pour pros de la beauté.\n\nRemercier, expliquer, proposer autre chose. Sans baisser ton tarif.\n\nTu réponds quoi, toi, quand on te demande une remise ?",
+  "commentaire": "Ta phrase quand on te demande un petit prix ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #conseilspro #estheticienne"
+ },
+ {
+  "date": "2027-01-13T12:30",
+  "type": "m",
+  "key": "m3",
+  "id": "jv-m3",
+  "format": "Image",
+  "feed_color": "F",
+  "title": "Le match : Butterfly cut ou bordeaux ?",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/m3.jpg"
+  ],
+  "caption": "Tendances coiffure janvier 2027 : butterfly cut ou couleur bordeaux ?\n\nLa coupe ou la couleur : qu'est-ce qu'on te demande le plus ?",
+  "commentaire": "Butterfly cut ou bordeaux ?",
+  "hashtags": "#tendancescoiffure #coiffeuse #saloncoiffure #prosdelabeaute #gloova"
+ },
+ {
+  "date": "2027-01-14T12:30",
+  "type": "g",
+  "key": "g4",
+  "id": "jv-g4",
+  "format": "Image",
+  "feed_color": "C",
+  "title": "Gloova : Gratuit pour commencer.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g4.jpg"
+  ],
+  "caption": "Agenda et réservation en ligne pour pros de la beauté : gratuit pour commencer.\n\nTu crées ta page, tu ajoutes tes prestations, tu partages ton lien. Sans commission Gloova.\n\nÇa se passe sur gloova.fr (lien en bio).\n\nTu utilises quoi aujourd'hui pour ton agenda ?",
+  "commentaire": "Agenda papier, téléphone ou appli ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #estheticienne #reservationenligne"
+ },
+ {
+  "date": "2027-01-15T12:30",
+  "type": "c",
+  "key": "co3",
+  "id": "jv-co3",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Conseil : Ta bio Instagram en 3 infos",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co3-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co3-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co3-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co3-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co3-5.jpg"
+  ],
+  "caption": "Bio Instagram pour esthéticienne, coiffeuse ou prothésiste ongulaire : les 3 infos à mettre.\n\nCe que tu fais, où tu es, comment réserver. Relis ta bio après ce post.\n\nIl manque laquelle des trois chez toi ?",
+  "commentaire": "Il manque quoi dans ta bio : le métier, la ville ou le lien ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #conseilspro #estheticienne"
+ },
+ {
+  "date": "2027-01-16T12:30",
+  "type": "x",
+  "key": "q-acompte",
+  "id": "q-acompte",
+  "existing": true,
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-damier/q-acompte-R.jpg"
+  ]
+ },
+ {
+  "date": "2027-01-17T12:30",
+  "type": "c",
+  "key": "co4",
+  "id": "jv-co4",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Conseil : Les jours creux de février : 3 idées",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co4-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co4-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co4-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co4-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co4-5.jpg"
+  ],
+  "caption": "Remplir les jours creux de février en institut ou en salon : 3 idées faciles.\n\nRelancer, annoncer, proposer court. Enregistre pour février.\n\nC'est quel jour, ton jour le plus calme ?",
+  "commentaire": "Ton jour le plus calme de la semaine ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #conseilspro #estheticienne"
+ },
+ {
+  "date": "2027-01-18T12:30",
+  "type": "g",
+  "key": "g5",
+  "id": "jv-g5",
+  "format": "Image",
+  "feed_color": "N",
+  "title": "Gloova : Ton lien de réservation, dans ta bio.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g5.jpg"
+  ],
+  "caption": "Lien de réservation Instagram pour esthéticiennes, coiffeurs et prothésistes ongulaires.\n\nUn seul lien dans ta bio : tes clients choisissent la prestation et l'heure, sans t'écrire.\n\nGratuit pour commencer sur gloova.fr (lien en bio).\n\nTu as quoi dans ta bio aujourd'hui ?",
+  "commentaire": "Il y a un lien pour réserver dans ta bio ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #estheticienne #reservationenligne"
+ },
+ {
+  "date": "2027-01-19T12:30",
+  "type": "c",
+  "key": "co5",
+  "id": "jv-co5",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Conseil : Que répondre à un message à 23 h ?",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co5-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co5-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co5-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co5-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co5-5.jpg"
+  ],
+  "caption": "Messages de clients tard le soir : quoi répondre quand on est pro de la beauté.\n\nTrois réflexes pour garder tes soirées, sans perdre de rendez-vous.\n\nTu réponds jusqu'à quelle heure, toi ?",
+  "commentaire": "Tu réponds aux messages jusqu'à quelle heure ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #conseilspro #estheticienne"
+ },
+ {
+  "date": "2027-01-20T12:30",
+  "type": "m",
+  "key": "m4",
+  "id": "jv-m4",
+  "format": "Image",
+  "feed_color": "F",
+  "title": "Le match : French velours ou blanc laiteux ?",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/m4.jpg"
+  ],
+  "caption": "Tendances ongles janvier 2027 : french velours ou blanc laiteux ?\n\nUne pointe foncée ou un blanc tout doux : tu choisis quoi ?",
+  "commentaire": "French velours ou blanc laiteux ?",
+  "hashtags": "#tendancesongles #onglerie #prothesisteongulaire #prosdelabeaute #gloova"
+ },
+ {
+  "date": "2027-01-21T12:30",
+  "type": "g",
+  "key": "g6",
+  "id": "jv-g6",
+  "format": "Image",
+  "feed_color": "R",
+  "title": "Gloova : 0 % de commission Gloova.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g6.jpg"
+  ],
+  "caption": "Logiciel de réservation sans commission pour pros de la beauté.\n\nGloova ne prend rien sur tes prestations. Sur les paiements en ligne, seuls les frais Stripe (1,5 %) s'appliquent.\n\nDétails sur gloova.fr (lien en bio).\n\nTu savais combien te coûte chaque réservation aujourd'hui ?",
+  "commentaire": "Tu paies une commission sur tes réservations ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #estheticienne #reservationenligne"
+ },
+ {
+  "date": "2027-01-22T12:30",
+  "type": "c",
+  "key": "co6",
+  "id": "jv-co6",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Conseil : Rendez-vous manqués : ta règle, noir sur blanc",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co6-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co6-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co6-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co6-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co6-5.jpg"
+  ],
+  "caption": "Rendez-vous manqués et annulations de dernière minute : la règle à écrire quand on est pro de la beauté.\n\nUne phrase, affichée, appliquée à tous.\n\nTu as une règle écrite chez toi ?",
+  "commentaire": "Ta règle en cas de rendez-vous manqué ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #conseilspro #estheticienne"
+ },
+ {
+  "date": "2027-01-23T12:30",
+  "type": "x",
+  "key": "q-dimanche",
+  "id": "q-dimanche",
+  "existing": true,
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-damier/q-dimanche-N.jpg"
+  ]
+ },
+ {
+  "date": "2027-01-24T12:30",
+  "type": "c",
+  "key": "co7",
+  "id": "jv-co7",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Conseil : Préparer la Saint-Valentin dès maintenant",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co7-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co7-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co7-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co7-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co7-5.jpg"
+  ],
+  "caption": "Saint-Valentin en institut de beauté ou en salon : 3 choses à préparer dès janvier.\n\nOuvrir les créneaux, penser cadeau, annoncer tôt.\n\nTu prévois quelque chose pour le 14 février ?",
+  "commentaire": "Tu prévois une offre pour la Saint-Valentin ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #conseilspro #estheticienne"
+ },
+ {
+  "date": "2027-01-25T12:30",
+  "type": "g",
+  "key": "g7",
+  "id": "jv-g7",
+  "format": "Image",
+  "feed_color": "C",
+  "title": "Gloova : Chaque client a sa fiche.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g7.jpg"
+  ],
+  "caption": "Fichier clients pour instituts de beauté et salons : chaque client a sa fiche.\n\nSes rendez-vous passés, au même endroit, sur ton téléphone.\n\nGratuit pour commencer sur gloova.fr (lien en bio).\n\nTu notes où les infos de tes clients ?",
+  "commentaire": "Carnet, notes du téléphone ou appli ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #estheticienne #reservationenligne"
+ },
+ {
+  "date": "2027-01-26T12:30",
+  "type": "c",
+  "key": "co8",
+  "id": "jv-co8",
+  "format": "Carrousel",
+  "feed_color": "F",
+  "title": "Conseil : Ta fiche prestation : 3 infos à ne pas oublier",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co8-1.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co8-2.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co8-3.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co8-4.jpg",
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/co8-5.jpg"
+  ],
+  "caption": "Fiche prestation pour institut, salon ou onglerie : les 3 infos que tes clients cherchent.\n\nDurée, contenu, prix. Relis les tiennes ce soir.\n\nIl manque laquelle le plus souvent chez toi ?",
+  "commentaire": "Durée, contenu ou prix : il manque quoi sur tes fiches ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #conseilspro #estheticienne"
+ },
+ {
+  "date": "2027-01-27T12:30",
+  "type": "m",
+  "key": "m5",
+  "id": "jv-m5",
+  "format": "Image",
+  "feed_color": "F",
+  "title": "Le match : Regard givré ou joues terracotta ?",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/m5.jpg"
+  ],
+  "caption": "Tendances maquillage janvier 2027 : regard givré ou joues terracotta ?\n\nFroid sur les yeux ou chaud sur les joues : lequel part le plus chez toi ?",
+  "commentaire": "Regard givré ou joues terracotta ?",
+  "hashtags": "#tendancesmaquillage #maquilleuse #maquillagepro #prosdelabeaute #gloova"
+ },
+ {
+  "date": "2027-01-28T12:30",
+  "type": "g",
+  "key": "g8",
+  "id": "jv-g8",
+  "format": "Image",
+  "feed_color": "N",
+  "title": "Gloova : Un SMS promo pour remplir un jour calme.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g8.jpg"
+  ],
+  "caption": "SMS promo pour pros de la beauté : préviens tes clients quand tu as de la place.\n\nUn jour calme ? Un message, et tes clients savent qu'il reste un créneau.\n\nInfos sur gloova.fr (lien en bio).\n\nC'est quel jour, ton jour le plus calme ?",
+  "commentaire": "Ton jour le plus calme de la semaine ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #estheticienne #reservationenligne"
+ },
+ {
+  "date": "2027-01-29T12:30",
+  "type": "x",
+  "key": "q-reservation",
+  "id": "q-reservation",
+  "existing": true,
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-damier/q-reservation-C.jpg"
+  ]
+ },
+ {
+  "date": "2027-01-30T12:30",
+  "type": "g",
+  "key": "g9",
+  "id": "jv-g9",
+  "format": "Image",
+  "feed_color": "R",
+  "title": "Gloova : Tes chiffres, sans calcul.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g9.jpg"
+  ],
+  "caption": "Statistiques pour instituts de beauté et salons : tes chiffres, sans calcul.\n\nTon activité de la semaine, d'un coup d'œil, sans sortir la calculatrice.\n\nGratuit pour commencer sur gloova.fr (lien en bio).\n\nTu fais tes comptes quand ?",
+  "commentaire": "Tu regardes tes chiffres chaque semaine, chaque mois, ou jamais ?",
+  "hashtags": "#prosdelabeaute #gloova #institutdebeaute #estheticienne #reservationenligne"
+ },
+ {
+  "date": "2027-01-31T12:30",
+  "type": "x",
+  "key": "t-fevrier",
+  "id": "t-fevrier",
+  "existing": true,
+  "image_urls": [
+   "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-damier/t-fevrier-C.jpg"
+  ]
+ }
+]
