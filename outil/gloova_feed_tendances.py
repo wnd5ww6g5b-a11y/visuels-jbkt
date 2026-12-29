@@ -161,10 +161,29 @@ def feedfinal():
             ev.append(next(gi) if i%3==1 else next(pi)); i+=1
     ev=list(reversed(ev)); cut=(len(ev)//2)//3*3
     return [grid('Le feed de mars et février, sans réel dans la grille','Le plus récent en haut. Février et mars : maquette (tendances, matchs et photos provisoires).',ev[:cut]),grid('Suite : février, janvier, fin décembre','Janvier est programmé. Les réels de décembre déjà publiés restent tant que tu ne les retires pas.',ev[cut:])]
+def feeddamier():
+    import json
+    D=R+'images/gloova-damier/'; Y=C+'2027/'
+    ev=[tile(D+'q-annule-1h-C.jpg','23/12'),tile(D+'c-txt-noel-R.jpg','25/12'),tile(D+'c-janvier-N.jpg','27/12'),tile(R+'images/gloova-rappel-nouveau/rappel-1-C.jpg','29/12'),tile(R+'images/gloova-janvier-2027/co3-1.jpg','30/12'),tile(D+'q-resolution-2027-R.jpg','31/12')]
+    plan=json.load(open(R+'images/gloova-janvier-2027/planning.json'))
+    for e in plan: ev.append(tile(R+'images/'+e['image_urls'][0].split('/images/')[1],e['date'][8:10]+'/01'))
+    i=31; mid=0
+    for mk,nom,G,CT,nd in [('fev','février',GF,CF,28),('mars','mars',GM,CM,31)]:
+        P,_=feed7(mk,nom,G,CT,10,'parts'); pi=iter(P+P); gi=iter(G+G)
+        for d in range(nd):
+            if i%2==0: ev.append(next(pi))
+            else:
+                if i%3==1: k='CRN'[mid%3]; mid+=1
+                else: k='C'
+                ev.append(glv2(k,*next(gi)))
+            i+=1
+    ev=list(reversed(ev)); cut=(len(ev)//2)//3*3
+    return [grid('Le feed en damier : mars et février','Le plus récent en haut. Février et mars : maquette (tendances, matchs et photos provisoires).',ev[:cut]),grid('Suite : février, janvier, fin décembre','Janvier et fin décembre sont programmés ainsi.',ev[cut:])]
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':800})
-        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4()),('fin-decembre-avec-reels',findec()[0]),('fin-decembre-sans-reels',findec()[1]),('fevrier-2027-maquette',feed7('fev','février',GF,CF,9)),('mars-2027-maquette',feed7('mars','mars',GM,CM,10)),('feed-sans-reel-1-mars-fevrier',feedfinal()[0]),('feed-sans-reel-2-janvier-decembre',feedfinal()[1]),('feed-propose-avec-video',feed5(True)),('feed-propose-sans-video',feed5(False)),('feed-gloova-fond-uni-avec-video',feed6(True)),('feed-gloova-fond-uni-sans-video',feed6(False))]:
+        import sys
+        for n,h in [x for x in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4()),('fin-decembre-avec-reels',findec()[0]),('fin-decembre-sans-reels',findec()[1]),('fevrier-2027-maquette',feed7('fev','février',GF,CF,9)),('mars-2027-maquette',feed7('mars','mars',GM,CM,10)),('feed-damier-1-mars-fevrier',feeddamier()[0]),('feed-damier-2-janvier-decembre',feeddamier()[1]),('feed-propose-avec-video',feed5(True)),('feed-propose-sans-video',feed5(False)),('feed-gloova-fond-uni-avec-video',feed6(True)),('feed-gloova-fond-uni-sans-video',feed6(False))] if len(sys.argv)<2 or x[0].startswith(sys.argv[1])]:
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
             await pg.screenshot(path=f'/mnt/user-data/outputs/{n}.jpg',type='jpeg',quality=85,full_page=True)
         await b.close()
