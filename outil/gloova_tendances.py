@@ -16,27 +16,27 @@ def slide(n,tot,k,nom,quoi,pos):
 <div style="position:absolute;right:44px;top:50px;padding:12px 22px;border-radius:999px;background:rgba(29,31,32,.55);color:#fff;font:700 24px J">{n}/{tot}</div>
 <div style="position:absolute;left:72px;right:72px;bottom:84px;color:#fff"><div style="display:flex;align-items:baseline;gap:22px"><span style="font:500 150px/0.9 J;letter-spacing:-.06em;color:{ROSEV}">{n-1:02d}</span><span style="font:500 {sz}px/1.0 J;letter-spacing:-.05em">{nom}</span></div>
 <p style="margin-top:20px;font:500 33px/1.35 J;color:rgba(255,255,255,.9)">{quoi}</p></div>
-<div style="position:absolute;right:44px;bottom:30px;font:500 18px J;color:rgba(255,255,255,.7)">{IA}</div>""")
+""")
 def cover(k,sur,titre,pos):
     return page(f"""<div style="position:absolute;inset:0;{ph(k,pos)}"></div>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,31,32,.05) 30%,rgba(29,31,32,.82) 82%)"></div>{LOGO}
 <div style="position:absolute;left:72px;right:72px;bottom:120px;color:#fff"><div style="font:700 24px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV}">{sur} · {MOIS}</div>
 <div style="margin-top:18px;font:500 116px/0.98 J;letter-spacing:-.05em">{H(titre,True)}</div></div>
-<div style="position:absolute;left:72px;bottom:56px;font:700 28px J;color:#fff">Glisse 👉</div><div style="position:absolute;right:44px;bottom:30px;font:500 18px J;color:rgba(255,255,255,.7)">{IA}</div>""")
+<div style="position:absolute;left:72px;bottom:56px;font:700 28px J;color:#fff">Glisse 👉</div>""")
 def fin(tot,q,bg='R'):
     return base(bg,f"""<div style="position:absolute;right:80px;top:78px;font:700 26px J;color:{FRAMB}">{tot}/{tot}</div>
 <div style="position:absolute;left:80px;right:80px;top:300px">{surx("À toi",False)}<div style="margin-top:22px;font:500 112px/1.0 J;letter-spacing:-.05em">{H(q,False)}</div>{para("Dis-le en commentaire. Et enregistre ce post pour tes prochains rendez-vous.",False,36)}</div>
 <div style="position:absolute;left:80px;bottom:90px;font:700 30px J">gloova.fr · lien en bio</div>""")
 S={
- 'ongles':dict(cov=('ongles-cerise-noire',"Tendances ongles","Les 5 demandes de [janvier].",'center'),fin="Laquelle on te [demande déjà] ?",items=[
+ 'ongles':dict(cov=('ongles-couverture',"Tendances ongles","Les 5 demandes de [janvier].",'center'),fin="Laquelle on te [demande déjà] ?",items=[
    ('ongles-cerise-noire',"Cerise noire","Un rouge très profond, presque noir.",'center'),('ongles-brun-chocolat',"Brun chocolat","Le nouveau neutre de l'hiver.",'center'),
    ('ongles-french-velours',"French velours","Une pointe foncée, au fini velouté.",'center'),('ongles-blanc-laiteux',"Blanc laiteux","Doux, un peu transparent, il va avec tout.",'center'),
    ('ongles-fini-mat',"Fini mat","Effet velours, sur les teintes profondes.",'center')]),
- 'maquillage':dict(cov=('maq-regard-givre',"Tendances maquillage","Les 4 maquillages de [janvier].",'center top'),fin="Lequel on te [demande déjà] ?",items=[
+ 'maquillage':dict(cov=('maq-couverture',"Tendances maquillage","Les 4 maquillages de [janvier].",'center top'),fin="Lequel on te [demande déjà] ?",items=[
    ('maq-levres-baies',"Lèvres baies","Mûre, cassis, cerise noire : la bouche s'assombrit.",'center top'),('maq-regard-givre',"Regard givré","Argent, nacre, champagne sur les paupières.",'center top'),
    ('maq-joues-terracotta',"Joues terracotta","Un blush chaud, posé haut sur les pommettes.",'center top'),('maq-smoky-fondu',"Smoky fondu","Un regard estompé, sans trait net.",'center top')]),
- 'coiffure':dict(cov=('coif-bordeaux',"Tendances coiffure","Les 4 coiffures de [janvier].",'center top'),fin="Laquelle on te [demande déjà] ?",items=[
-   ('coif-butterfly',"Butterfly cut","Longueurs dégradées, mouvement années 90.",'center top'),('coif-volume',"Volume généreux","Le brushing qui a du ressort revient.",'center top'),
+ 'coiffure':dict(cov=('coif-couverture',"Tendances coiffure","Les 4 coiffures de [janvier].",'center top'),fin="Laquelle on te [demande déjà] ?",items=[
+   ('coif-butterfly',"Butterfly cut","Longueurs dégradées, mouvement années 90.",'center top'),('coif-volume',"Volume généreux","Un brushing rond, plein de mouvement.",'center top'),
    ('coif-tresses',"Tresses travaillées","Des tresses intégrées à un chignon bas.",'center top'),('coif-bordeaux',"Bordeaux","La couleur profonde de l'hiver.",'center top')]),
 }
 async def main():
