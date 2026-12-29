@@ -16,7 +16,7 @@ def cover(k,sur,titre,mois):
     de="d'" if mois[0] in 'aoAO' else 'de '
     return page(f"""<div style="position:absolute;inset:0;background:url({b64(PH+k+'.jpg')}) {POS.get(k,'center top')}/cover"></div>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,31,32,0) 50%,rgba(29,31,32,.60) 90%)"></div>{LOGO}
-<div style="position:absolute;left:72px;right:72px;bottom:120px;color:#fff"><div style="font:700 24px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV}">{sur} · {mois} 2027</div>
+<div style="position:absolute;left:72px;right:72px;bottom:120px;color:#fff;text-shadow:0 2px 22px rgba(29,31,32,.55)"><div style="font:700 24px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV}">{sur} · {mois} 2027</div>
 <div style="margin-top:18px;font:500 116px/0.98 J;letter-spacing:-.05em">{H(f'{titre} {de}[{mois}].',True)}</div></div>
 <div style="position:absolute;left:72px;bottom:56px;font:700 28px J;color:#fff">Glisse 👉</div>""")
 async def main():
