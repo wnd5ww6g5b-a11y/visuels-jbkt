@@ -179,7 +179,7 @@
   "key": "g2",
   "id": "jv-g2",
   "format": "Image",
-  "feed_color": "R",
+  "feed_color": "N",
   "title": "Gloova : Le rappel part tout seul.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g2.jpg"
@@ -228,7 +228,7 @@
   "key": "g4",
   "id": "jv-g4",
   "format": "Image",
-  "feed_color": "C",
+  "feed_color": "R",
   "title": "Gloova : Gratuit pour commencer.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g4.jpg"
@@ -277,7 +277,7 @@
   "key": "g6",
   "id": "jv-g6",
   "format": "Image",
-  "feed_color": "R",
+  "feed_color": "C",
   "title": "Gloova : 0 % de commission Gloova.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g6.jpg"
@@ -330,7 +330,7 @@
   "key": "g5",
   "id": "jv-g5",
   "format": "Image",
-  "feed_color": "C",
+  "feed_color": "R",
   "title": "Gloova : Ton lien de réservation, dans ta bio.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g5.jpg"
@@ -379,7 +379,7 @@
   "key": "g7",
   "id": "jv-g7",
   "format": "Image",
-  "feed_color": "R",
+  "feed_color": "N",
   "title": "Gloova : Chaque client a sa fiche.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g7.jpg"
