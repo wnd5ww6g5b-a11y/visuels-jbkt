@@ -12,14 +12,14 @@ LOGO=f'<div style="position:absolute;left:44px;top:44px;padding:14px 22px;border
 def slide(n,tot,k,nom,quoi,pos):
     sz=96 if len(nom)<=14 else 80
     return page(f"""<div style="position:absolute;inset:0;{ph(k,pos)}"></div>
-<div style="position:absolute;left:0;right:0;bottom:0;height:620px;background:linear-gradient(180deg,rgba(29,31,32,0),rgba(29,31,32,.80) 64%)"></div>{LOGO}
+<div style="position:absolute;left:0;right:0;bottom:0;height:560px;background:linear-gradient(180deg,rgba(29,31,32,0),rgba(29,31,32,.58) 70%)"></div>{LOGO}
 <div style="position:absolute;right:44px;top:50px;padding:12px 22px;border-radius:999px;background:rgba(29,31,32,.55);color:#fff;font:700 24px J">{n}/{tot}</div>
 <div style="position:absolute;left:72px;right:72px;bottom:84px;color:#fff"><div style="display:flex;align-items:baseline;gap:22px"><span style="font:500 150px/0.9 J;letter-spacing:-.06em;color:{ROSEV}">{n-1:02d}</span><span style="font:500 {sz}px/1.0 J;letter-spacing:-.05em">{nom}</span></div>
 <p style="margin-top:20px;font:500 33px/1.35 J;color:rgba(255,255,255,.9)">{quoi}</p></div>
 """)
 def cover(k,sur,titre,pos):
     return page(f"""<div style="position:absolute;inset:0;{ph(k,pos)}"></div>
-<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,31,32,.05) 30%,rgba(29,31,32,.82) 82%)"></div>{LOGO}
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,31,32,0) 50%,rgba(29,31,32,.60) 90%)"></div>{LOGO}
 <div style="position:absolute;left:72px;right:72px;bottom:120px;color:#fff"><div style="font:700 24px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV}">{sur} · {MOIS}</div>
 <div style="margin-top:18px;font:500 116px/0.98 J;letter-spacing:-.05em">{H(titre,True)}</div></div>
 <div style="position:absolute;left:72px;bottom:56px;font:700 28px J;color:#fff">Glisse 👉</div>""")

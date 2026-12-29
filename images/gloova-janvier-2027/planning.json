@@ -26,7 +26,7 @@
   "key": "g0",
   "id": "jv-g0",
   "format": "Image",
-  "feed_color": "N",
+  "feed_color": "C",
   "title": "Gloova : Bonne année 2027.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g0.jpg"
@@ -76,7 +76,7 @@
   "key": "g1",
   "id": "jv-g1",
   "format": "Image",
-  "feed_color": "C",
+  "feed_color": "R",
   "title": "Gloova : Tes clients réservent seuls. Même à 23 h.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g1.jpg"
@@ -130,7 +130,7 @@
   "key": "g3",
   "id": "jv-g3",
   "format": "Image",
-  "feed_color": "R",
+  "feed_color": "C",
   "title": "Gloova : L'acompte, avant le rendez-vous.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g3.jpg"
@@ -179,7 +179,7 @@
   "key": "g2",
   "id": "jv-g2",
   "format": "Image",
-  "feed_color": "N",
+  "feed_color": "R",
   "title": "Gloova : Le rappel part tout seul.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g2.jpg"
@@ -330,7 +330,7 @@
   "key": "g5",
   "id": "jv-g5",
   "format": "Image",
-  "feed_color": "N",
+  "feed_color": "C",
   "title": "Gloova : Ton lien de réservation, dans ta bio.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g5.jpg"
@@ -379,7 +379,7 @@
   "key": "g7",
   "id": "jv-g7",
   "format": "Image",
-  "feed_color": "C",
+  "feed_color": "R",
   "title": "Gloova : Chaque client a sa fiche.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g7.jpg"
@@ -428,7 +428,7 @@
   "key": "g9",
   "id": "jv-g9",
   "format": "Image",
-  "feed_color": "R",
+  "feed_color": "C",
   "title": "Gloova : Tes chiffres, sans calcul.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g9.jpg"
@@ -477,7 +477,7 @@
   "key": "g8",
   "id": "jv-g8",
   "format": "Image",
-  "feed_color": "N",
+  "feed_color": "R",
   "title": "Gloova : Un SMS promo pour remplir un jour calme.",
   "image_urls": [
    "https://raw.githubusercontent.com/wnd5ww6g5b-a11y/visuels-jbkt/main/images/gloova-janvier-2027/g8.jpg"
