@@ -106,7 +106,7 @@ GF=[("Tes rendez-vous récurrents, [posés une fois.]","Rendez-vous récurrent",
 GM=[("Ton agenda, [dans ta poche.]","Aujourd'hui","Ta journée est à jour",""),("Fini les rendez-vous [oubliés.]","Rappel envoyé","La veille, automatiquement",""),("Tes prestations, [en ligne.]","Ta page est à jour","Tes prix et tes durées",""),("Réserver, [en trois gestes.]","Nouveau rendez-vous","Brushing, vendredi à 9:30",""),("Ton lien, [dans ta bio.]","Nouveau rendez-vous","Réservé depuis ton lien Instagram",""),("Un acompte [à la réservation.]","Acompte reçu","Dès la formule Pro+",""),("[0 %] de commission Gloova.","Paiement en ligne reçu","Seuls les frais Stripe (1,5 %)",""),("Tes clients, [au même endroit.]","Fiche client","Son historique de rendez-vous",""),("Un jour calme ? [Préviens-les.]","SMS envoyé à tes clients","Une place libre jeudi à 15:00",""),("[Gratuit] pour commencer.","Ta page de réservation est en ligne","Sans commission Gloova","")]
 CF=["Saint-Valentin : ton offre en 3 étapes","Vacances d'hiver : prévenir tes clients","Ton premier message à un nouveau client","Retard : ta règle des 10 minutes","Proposer une carte cadeau sans forcer","Tes horaires, visibles partout","Créer une prestation en duo","Répondre à « c'est trop cher »","Bien finir un rendez-vous","Préparer le printemps dès février"]
 CM=["Printemps : rafraîchir ta carte","Fête des grands-mères : une idée simple","Mariages : ouvrir tes essais","Ton salon en photo, en 3 plans","Annoncer une nouveauté","Remplir tes lundis","Gérer un client mécontent","Tarif étudiant : oui ou non ?","Pâques : annoncer tes jours fermés","Demander un avis sans gêne"]
-def feed7(mk,nom,G,CT,rows):
+def feed7(mk,nom,G,CT,rows,ret=False):
     Y=C+'2027/'; MO=['avr','mai','juin','juil','aout','sept','oct','nov','dec']
     if mk=='mars': MO=MO[::-1]
     pool=[Y+f'{m}-{t}.jpg' for m in MO for t in ('ongles','maq','coif')]
@@ -118,6 +118,7 @@ def feed7(mk,nom,G,CT,rows):
         else: P.append(duo(next(it),next(it),f'Le match de {nom}'))
     col='CRCNRCRNCR'; seq=[]
     for r in range(rows): seq+=[P[2*r],glv2(col[r],*G[r]),P[2*r+1]]
+    if ret: return seq
     return grid(f'{nom.capitalize()} 2027 : maquette prévisionnelle','Même rythme que janvier. Tendances, matchs et photos seront refaits avec les vraies tendances du mois.',list(reversed(seq)))
 def findec():
     D=R+'images/gloova-damier/'; cov=R+'images/gloova-reels-couvertures/'; J=R+'images/gloova-janvier-2027/'; T=R+'images/gloova-tendances/'
@@ -126,10 +127,30 @@ def findec():
     a=grid('Fin décembre, avec les réels dans la grille','Tel que ce sera début janvier si tu ne retires aucun réel de décembre.',jan+dec)
     b=grid('Fin décembre, réels retirés de la grille','Si tu retires les 4 réels de décembre : la jonction avec janvier.',jan+[d for d in dec if 'réel' not in d])
     return a,b
+def feedall():
+    import datetime,json,os
+    D=R+'images/gloova-damier/'; cov=R+'images/gloova-reels-couvertures/'; Y=C+'2027/'
+    def reel(k,lab): 
+        f=cov+(k or 'x')+'.jpg'
+        return tile(f,lab+' · réel') if k and os.path.exists(f) else f'<div style="width:356px;height:475px;border:3px dashed #c9bfb6;background:#f6f1ec;padding:34px 28px;color:{NOIR}"><div style="font:700 14px J;letter-spacing:.14em;text-transform:uppercase;color:{FRAMB}">{lab} · réel</div><div style="margin-top:14px;font:500 32px/1.08 J;letter-spacing:-.04em">Réel à créer</div></div>'
+    ev=[tile(D+'q-annule-1h-C.jpg','23/12'),reel('p5-h01-22h','24/12'),tile(D+'c-txt-noel-R.jpg','25/12'),reel('p5-r02-lapin','26/12'),tile(D+'c-janvier-N.jpg','27/12'),reel('p5-h02-lapin14h','28/12'),tile(R+'images/gloova-rappel-nouveau/rappel-1-C.jpg','29/12'),reel('p5-r04-soirees','30/12'),tile(D+'q-resolution-2027-R.jpg','31/12')]
+    O=R+'images/gloova-janvier-2027/'; plan=json.load(open(O+'planning.json')); rl={r['date'][8:10]:r['id'] for r in json.load(open(O+'reels.json'))['reels']}
+    for e in plan:
+        d=e['date'][8:10]; ev.append(tile(R+'images/'+e['image_urls'][0].split('/images/')[1],d+'/01'))
+        if d in rl: ev.append(reel(rl[d],d+'/01'))
+    rest=iter(['p5-r14-reduc','p5-blog-direnon','p5-r18-adresse','p5-r16-pose-ext','p5-blog-prix','p5-blog-journee'])
+    for mk,nom,G,CT,rows,mo,nd in [('fev','février',GF,CF,9,2,28),('mars','mars',GM,CM,10,3,31)]:
+        sq=feed7(mk,nom,G,CT,rows,True)
+        while len(sq)<nd: sq.append(ph(Y+('dec-maq.jpg' if mo==2 else 'janv-maq.jpg'),'Conseil','À écrire'))
+        for d in range(1,nd+1):
+            ev.append(sq[d-1])
+            if datetime.date(2027,mo,d).weekday() in (1,4,6): ev.append(reel(next(rest,None),f'{d:02d}/{mo:02d}'))
+    ev=list(reversed(ev)); n=len(ev); cut=(n//2)//3*3
+    return [grid('Le feed avec les réels gardés dans la grille : mars et février','Le plus récent en haut. Photos, tendances et matchs de février-mars provisoires.',ev[:cut]),grid('Suite : février, janvier, fin décembre','Avec les réels dans la grille, le post Gloova ne reste pas au milieu.',ev[cut:])]
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':800})
-        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4()),('fin-decembre-avec-reels',findec()[0]),('fin-decembre-sans-reels',findec()[1]),('fevrier-2027-maquette',feed7('fev','février',GF,CF,9)),('mars-2027-maquette',feed7('mars','mars',GM,CM,10)),('feed-propose-avec-video',feed5(True)),('feed-propose-sans-video',feed5(False)),('feed-gloova-fond-uni-avec-video',feed6(True)),('feed-gloova-fond-uni-sans-video',feed6(False))]:
+        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4()),('fin-decembre-avec-reels',findec()[0]),('fin-decembre-sans-reels',findec()[1]),('fevrier-2027-maquette',feed7('fev','février',GF,CF,9)),('mars-2027-maquette',feed7('mars','mars',GM,CM,10)),('feed-avec-reels-1-mars-fevrier',feedall()[0]),('feed-avec-reels-2-janvier-decembre',feedall()[1]),('feed-propose-avec-video',feed5(True)),('feed-propose-sans-video',feed5(False)),('feed-gloova-fond-uni-avec-video',feed6(True)),('feed-gloova-fond-uni-sans-video',feed6(False))]:
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
             await pg.screenshot(path=f'/mnt/user-data/outputs/{n}.jpg',type='jpeg',quality=85,full_page=True)
         await b.close()
