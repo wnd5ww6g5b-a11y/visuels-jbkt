@@ -5,7 +5,7 @@ A='/home/claude/visuels-jbkt/outil/assets'; B='/home/claude/visuels-jbkt/banque'
 O='/home/claude/visuels-jbkt/images/gloova-exemples-c'; os.makedirs(O,exist_ok=True)
 def b64(p,m=None):
     m=m or ('image/png' if p.endswith('png') else 'image/jpeg'); return f'data:{m};base64,'+base64.b64encode(open(p,'rb').read()).decode()
-FONT=''.join(f"@font-face{{font-family:J;font-weight:{w};src:url({b64(f'{A}/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-{w}-normal.woff2','font/woff2')})}}" for w in (500,600,700,800) if os.path.exists(f'{A}/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-{w}-normal.woff2'))
+FONT=''.join(f"@font-face{{font-family:J;font-weight:{w};src:url({b64(f'{A}/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-{w}-normal.woff2','font/woff2')})}}" for w in (300,400,500,600,700,800) if os.path.exists(f'{A}/fonts/plus-jakarta-sans/files/plus-jakarta-sans-latin-{w}-normal.woff2'))
 FOND,NOIR,GRIS2,ROSEP,ROSEV,FRAMB,TRAIT='#F6F2EE','#1D1F20','#5E5A57','#F3E2E0','#F4B6C2','#A3455B','#E2DDD8'
 FN=b64(f'{A}/logos/gloova-fleur-noire.png')
 def ecran(n): return b64(f'{B}/ecrans-app-F/1-iphone/{n}.png')

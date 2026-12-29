@@ -14,18 +14,18 @@ def slide(n,tot,k,nom,quoi,pos):
     return page(f"""<div style="position:absolute;inset:0;{ph(k,pos)}"></div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:560px;background:linear-gradient(180deg,rgba(29,31,32,0),rgba(29,31,32,.58) 70%)"></div>{LOGO}
 <div style="position:absolute;right:44px;top:50px;padding:12px 22px;border-radius:999px;background:rgba(29,31,32,.55);color:#fff;font:700 24px J">{n}/{tot}</div>
-<div style="position:absolute;left:72px;right:72px;bottom:84px;color:#fff;text-shadow:0 2px 22px rgba(29,31,32,.55)"><div style="display:flex;align-items:baseline;gap:22px"><span style="font:500 150px/0.9 J;letter-spacing:-.06em;color:{ROSEV}">{n-1:02d}</span><span style="font:500 {sz}px/1.0 J;letter-spacing:-.05em">{nom}</span></div>
-<p style="margin-top:20px;font:500 33px/1.35 J;color:rgba(255,255,255,.9)">{quoi}</p></div>
+<div style="position:absolute;left:72px;right:72px;bottom:84px;color:#fff;text-shadow:0 2px 22px rgba(29,31,32,.55)"><div style="display:flex;align-items:baseline;gap:22px"><span style="font:400 150px/0.9 J;letter-spacing:-.06em;color:{ROSEV}">{n-1:02d}</span><span style="font:400 {sz}px/1.0 J;letter-spacing:-.05em">{nom}</span></div>
+<p style="margin-top:20px;font:400 33px/1.35 J;color:rgba(255,255,255,.9)">{quoi}</p></div>
 """)
 def cover(k,sur,titre,pos):
     return page(f"""<div style="position:absolute;inset:0;{ph(k,pos)}"></div>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,31,32,0) 50%,rgba(29,31,32,.60) 90%)"></div>{LOGO}
 <div style="position:absolute;left:72px;right:72px;bottom:120px;color:#fff;text-shadow:0 2px 22px rgba(29,31,32,.55)"><div style="font:700 24px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV}">{sur} · {MOIS}</div>
-<div style="margin-top:18px;font:500 116px/0.98 J;letter-spacing:-.05em">{H(titre,True)}</div></div>
+<div style="margin-top:18px;font:400 116px/0.98 J;letter-spacing:-.05em">{H(titre,True)}</div></div>
 <div style="position:absolute;left:72px;bottom:56px;font:700 28px J;color:#fff">Glisse 👉</div>""")
 def fin(tot,q,bg='R'):
     return base(bg,f"""<div style="position:absolute;right:80px;top:78px;font:700 26px J;color:{FRAMB}">{tot}/{tot}</div>
-<div style="position:absolute;left:80px;right:80px;top:300px">{surx("À toi",False)}<div style="margin-top:22px;font:500 112px/1.0 J;letter-spacing:-.05em">{H(q,False)}</div>{para("Dis-le en commentaire. Et enregistre ce post pour tes prochains rendez-vous.",False,36)}</div>
+<div style="position:absolute;left:80px;right:80px;top:300px">{surx("À toi",False)}<div style="margin-top:22px;font:400 112px/1.0 J;letter-spacing:-.05em">{H(q,False)}</div>{para("Dis-le en commentaire. Et enregistre ce post pour tes prochains rendez-vous.",False,36)}</div>
 <div style="position:absolute;left:80px;bottom:90px;font:700 30px J">gloova.fr · lien en bio</div>""")
 S={
  'ongles':dict(cov=('ongles-couverture',"Tendances ongles","Les 5 demandes de [janvier].",'center'),fin="Laquelle on te [demande déjà] ?",items=[
