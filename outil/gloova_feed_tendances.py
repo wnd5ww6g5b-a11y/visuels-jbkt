@@ -53,10 +53,28 @@ def feed3(reels=True):
        tile(D+'q-acompte-R.jpg'),mid[3],ph(Y+'fev-maq.jpg','Tendances · février','Les maquillages du mois'),
        ph(Y+'fev-coif.jpg','Tendances · février','Les coiffures du mois'),mid[4],tile(D+'t-reservent-seules-N.jpg')]
     return grid('Feed factice '+('avec les réels' if reels else 'sans les réels'),'Tes visuels actuels (beige, rose, noir) mélangés aux tendances et aux images beauté.',t)
+def feed4():
+    P=C+'janv27-'; Y=C+'2027/'; cov=R+'images/gloova-reels-couvertures/'; D=R+'images/gloova-damier/'
+    RE=['p5-h03-5minutes','p5-blog-dos','p5-h04-petit-prix','p5-r07-23h','p5-r08-oublient','p5-r05-calcul','p5-r06-checklist','p5-r09-confirmer','p5-r03-retard','p5-r10-annulation']
+    TX=['q-retard-C','q-acompte-R','q-dimanche-N','q-reservation-C','t-installation-R','t-page-4-lignes-N','t-prestation-C','t-messages-heure-R','t-reservent-seules-N','t-jour-charge-C']
+    PHO=[(P+'ongles-couverture.jpg','Tendances · janvier','Les 5 ongles du mois','center'),(P+'maq-couverture.jpg','Tendances · janvier','Les 4 maquillages du mois','center top'),(P+'coif-couverture.jpg','Tendances · janvier','Les 4 coiffures du mois','center top'),
+      (Y+'oct-ongles.jpg','Conseil','Augmenter tes prix sans perdre tes clients','center'),(Y+'sept-maq.jpg','Conseil','Dire non à un petit prix, avec le sourire','center top'),(Y+'mai-coif.jpg','Conseil','Les jours creux de février : 3 idées','center'),
+      (Y+'fev-ongles.jpg','Conseil','Préparer la Saint-Valentin dès maintenant','center'),(Y+'juin-maq.jpg','Conseil','Ta bio Instagram en 4 lignes','center top'),(Y+'nov-coif.jpg','Conseil','Que répondre à un message à 23 h ?','center top'),(Y+'nov-ongles.jpg','Conseil','Rendez-vous manqués : ta règle, noir sur blanc','center')]
+    seq=[]
+    for i in range(10):
+        a=('t',TX[i]); b=('r',RE[i]); c=('p',PHO[i])
+        seq+= [a,b,c] if i%2==0 else [c,b,a]
+    t=[]
+    for n,(k,v) in reversed(list(enumerate(seq,1))):
+        d=f'{n:02d}/01'
+        if k=='t': t.append(tile(D+v+'.jpg',d))
+        elif k=='r': t.append(tile(cov+v+'.jpg',d+' · réel'))
+        else: t.append(ph(v[0],d+' · '+v[1],v[2],v[3]))
+    return grid('Nouveau feed de janvier : proposition','Réels au milieu (1 jour sur 3 au lieu de 1 sur 2). Sur les côtés : images beauté et posts texte en alternance.',t)
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':800})
-        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False))]:
+        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4())]:
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
             await pg.screenshot(path=f'/mnt/user-data/outputs/{n}.jpg',type='jpeg',quality=85,full_page=True)
         await b.close()
