@@ -31,3 +31,11 @@ Premier mois : janvier 2027. Rien n'est publié sans le « ok » de Karim.
 
 ## Idées voisines validées
 - « Le match du mois » en story : deux tendances face à face, sticker Sondage posé à la main par Karim.
+
+## DA « campagne » (retenue par Karim le 29/12/2026) — à utiliser pour tous les mois
+- Photos : Higgsfield `soul_v2`, gratuites (`use_free_gens: true`), `aspect_ratio 3:4`, `use_case: portrait_fashion`.
+- Formule qui marche : « Beauty editorial photograph shot on medium format film, [sujet], plain warm beige / soft dusty rose / charcoal black seamless studio backdrop, soft diffused daylight from the left, real skin with visible texture, subtle film grain, calm minimalist composition, plain photo with no text, no interface, no overlay, no watermark ».
+- Pièges : les mots « campaign », « full-bleed », « border », « frame » donnent des pages de magazine avec du texte ; « upright vertical » retourne l'image. Le bord de pellicule se retire en rognant 10 % de chaque côté.
+- Toujours vérifier : visage non caché par les cheveux, pas de texte, image dans le bon sens.
+- Couvertures des 12 mois : `outil/gloova_tendances_2027.py` → `images/gloova-tendances-2027/<mois>-<ongles|maq|coif>-couverture.jpg` (photos dans `banque/photos-ia/tendances-campagne/2027/`).
+- Pages intérieures du mois : `outil/gloova_tendances.py` (photos `banque/photos-ia/tendances-campagne/<mois>27-*.jpg`), tendances vraies et sourcées uniquement.

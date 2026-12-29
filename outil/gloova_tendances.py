@@ -1,10 +1,10 @@
-"""Carrousels Gloova « Tendances du mois » (janvier 2027) : ongles, maquillage, coiffure. 1080x1350, photo plein cadre + grand numéro (mise en page retenue par Karim le 29/12).
+"""Carrousels Gloova « Tendances du mois » (janvier 2027) : ongles, maquillage, coiffure. 1080x1350, photo plein cadre style campagne + grand numéro (mise en page retenue par Karim le 29/12).
 Photos IA dans banque/photos-ia/tendances. Tendances relevées dans la presse beauté et chez les marques (déc. 2026). À valider par Karim avant publication."""
 import asyncio, os
 src=open('/home/claude/visuels-jbkt/outil/gloova_50.py').read()
 exec(src.split('# ---------- contenus ----------')[0])
 O='/home/claude/visuels-jbkt/images/gloova-tendances'; os.makedirs(O,exist_ok=True)
-PH='/home/claude/visuels-jbkt/banque/photos-ia/tendances-soul/janv27-'
+PH='/home/claude/visuels-jbkt/banque/photos-ia/tendances-campagne/janv27-'
 MOIS="Janvier 2027"; IA="Images créées par IA"
 def ph(k,pos='center'): return f'background:url({b64(PH+k+".jpg")}) {pos}/cover'
 def page(html): return f'<html><head><style>{FONT}*{{margin:0;box-sizing:border-box}}body{{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:J}}</style></head><body>{html}</body></html>'
