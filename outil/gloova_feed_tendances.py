@@ -1,0 +1,52 @@
+"""Apercus du feed Gloova : (1) programmation reelle de janvier avec les 3 carrousels Tendances, (2) feed factice « plus proche de ce que font les grandes plateformes ». Maquettes seulement."""
+import asyncio, os, json
+src=open('/home/claude/visuels-jbkt/outil/gloova_50.py').read()
+exec(src.split('# ---------- contenus ----------')[0])
+R='/home/claude/visuels-jbkt/'; T=R+'images/gloova-tendances/'; C=R+'banque/photos-ia/tendances-campagne/'
+def loc(u): return R+u.split('/main/')[1]
+rows=[r for r in json.load(open('/tmp/feed.json')) if r['st'] in('scheduled','published') and '2026-12-24'<=(r['s'] or '')<'2027-01-21']
+SW={'q-retard':(T+'ongles-janvier-1.jpg','Tendances ongles'),'q-acompte':(T+'maquillage-janvier-1.jpg','Tendances maquillage'),'q-dimanche':(T+'coiffure-janvier-1.jpg','Tendances coiffure')}
+def tile(img,lab='',new=False,pos='center'):
+    b=f'<div style="position:absolute;left:10px;bottom:10px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.94);font:700 17px J;color:{NOIR}">{lab}</div>' if lab else ''
+    n=f'<div style="position:absolute;right:10px;top:10px;padding:6px 12px;border-radius:999px;background:{FRAMB};font:800 16px J;color:#fff">NOUVEAU</div>' if new else ''
+    return f'<div style="position:relative;width:356px;height:475px;background:url({b64(img)}) {pos}/cover">{b}{n}</div>'
+def grid(titre,sous,tiles):
+    return f'<html><head><style>{FONT}*{{margin:0;box-sizing:border-box}}body{{width:1080px;font-family:J;background:#fff}}</style></head><body><div style="padding:34px 30px 22px"><div style="font:800 40px J;letter-spacing:-.03em;color:{NOIR}">{titre}</div><div style="margin-top:6px;font:500 22px J;color:#666">{sous}</div></div><div style="display:grid;grid-template-columns:repeat(3,356px);gap:6px">{"".join(tiles)}</div></body></html>'
+def feed1():
+    t=[]
+    for r in sorted(rows,key=lambda r:r['s'],reverse=True):
+        d=r['s'][8:10]+'/'+r['s'][5:7]
+        if r['id'] in SW: t.append(tile(SW[r['id']][0],d+' · '+SW[r['id']][1],True))
+        else: t.append(tile(loc(r['img']),d+(' · réel' if r['f']=='Reel' else '')))
+    return grid('Ton feed de janvier, avec les tendances','Le plus récent en haut. Les 3 carrousels remplacent 3 posts texte (04, 06 et 08/01).',t)
+def txt(bg,fg,sur,t):
+    return f'<div style="position:relative;width:356px;height:475px;background:{bg};color:{fg};padding:34px 28px"><div style="font:700 14px J;letter-spacing:.14em;text-transform:uppercase;opacity:.7">{sur}</div><div style="margin-top:14px;font:500 40px/1.05 J;letter-spacing:-.04em">{t}</div></div>'
+def ph(img,sur,t,pos='center top'):
+    return f'<div style="position:relative;width:356px;height:475px;background:url({b64(img)}) {pos}/cover"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,31,32,0) 45%,rgba(29,31,32,.78))"></div><div style="position:absolute;left:22px;right:22px;bottom:22px;color:#fff"><div style="font:700 13px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV}">{sur}</div><div style="margin-top:8px;font:500 32px/1.05 J;letter-spacing:-.04em">{t}</div></div></div>'
+def duo(a,b,t):
+    return f'<div style="position:relative;width:356px;height:475px;display:flex"><div style="flex:1;background:url({b64(a)}) center/cover"></div><div style="flex:1;background:url({b64(b)}) center/cover"></div><div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:10px 16px;border-radius:999px;background:#fff;font:800 20px J;color:{NOIR}">ou</div><div style="position:absolute;left:0;right:0;bottom:0;padding:16px 20px;background:rgba(29,31,32,.72);color:#fff;font:500 24px/1.1 J">{t}</div></div>'
+def vide(t,s):
+    return f'<div style="width:356px;height:475px;border:3px dashed #c9bfb6;background:#f6f1ec;padding:34px 28px;color:{NOIR}"><div style="font:700 14px J;letter-spacing:.14em;text-transform:uppercase;color:{FRAMB}">À tourner / à trouver</div><div style="margin-top:14px;font:500 32px/1.08 J;letter-spacing:-.04em">{t}</div><div style="margin-top:14px;font:500 19px/1.35 J;color:#666">{s}</div></div>'
+def feed2():
+    P=C+'janv27-'; Y=C+'2027/'; cov=R+'images/gloova-reels-couvertures/'
+    t=[ph(P+'ongles-couverture.jpg','Tendances · janvier','Les 5 ongles du mois','center'),
+       vide('Une vraie pro dans son salon','Portrait d\'une cliente Gloova, en collab avec son compte.'),
+       ph(P+'maq-couverture.jpg','Tendances · janvier','Les 4 maquillages du mois'),
+       duo(P+'ongles-cerise-noire.jpg',P+'ongles-brun-chocolat.jpg','Le match : cerise noire ou brun chocolat ?'),
+       tile(cov+'p5-r04-soirees.jpg','Réel'),
+       ph(P+'coif-couverture.jpg','Tendances · janvier','Les 4 coiffures du mois'),
+       ph(Y+'fev-ongles.jpg','Idée du jour','La manucure de Saint-Valentin','center'),
+       txt('#1D1F20','#fff','Question','Ton pire message reçu à 23 h ?'),
+       vide('Concours avec un partenaire','Une marque ou une créatrice suivie par les pros. Lot à décider avec Julien.'),
+       ph(Y+'mai-coif.jpg','Inspiration','Le chignon tressé, vu de dos','center'),
+       tile(R+'images/gloova-rappel-nouveau/rappel-1-C.jpg','Nouveauté Gloova'),
+       vide('Karim ou Julien face caméra','30 secondes : « pourquoi on a créé Gloova ».')]
+    return grid('Feed factice : une direction possible','Plus d\'images beauté et d\'humains, Gloova en fil rouge. Les cases en pointillés demandent de vraies personnes.',t)
+async def main():
+    async with async_playwright() as p:
+        b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':800})
+        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2())]:
+            await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
+            await pg.screenshot(path=f'/mnt/user-data/outputs/{n}.jpg',type='jpeg',quality=85,full_page=True)
+        await b.close()
+asyncio.run(main())
