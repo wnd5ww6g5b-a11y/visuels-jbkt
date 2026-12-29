@@ -42,10 +42,21 @@ def feed2():
        tile(R+'images/gloova-rappel-nouveau/rappel-1-C.jpg','Nouveauté Gloova'),
        vide('Karim ou Julien face caméra','30 secondes : « pourquoi on a créé Gloova ».')]
     return grid('Feed factice : une direction possible','Plus d\'images beauté et d\'humains, Gloova en fil rouge. Les cases en pointillés demandent de vraies personnes.',t)
+def feed3(reels=True):
+    P=C+'janv27-'; Y=C+'2027/'; cov=R+'images/gloova-reels-couvertures/'; D=R+'images/gloova-damier/'
+    mid=[tile(cov+'p5-r04-soirees.jpg','Réel'),tile(cov+'p5-blog-dos.jpg','Réel'),tile(cov+'p5-r08-oublient.jpg','Réel'),tile(cov+'p5-r05-calcul.jpg','Réel'),tile(cov+'p5-blog-seule.jpg','Réel')] if reels else [
+        duo(P+'maq-levres-baies.jpg',P+'maq-smoky-fondu.jpg','Le match : lèvres baies ou smoky ?'),ph(Y+'mai-coif.jpg','Inspiration','Le chignon tressé, vu de dos','center'),duo(P+'coif-butterfly.jpg',P+'coif-bordeaux.jpg','Le match : butterfly cut ou bordeaux ?'),ph(Y+'oct-ongles.jpg','Inspiration','Le brun, sur ongles amande','center'),ph(Y+'sept-maq.jpg','Inspiration','Le carré net, bouche mate')]
+    t=[ph(P+'ongles-couverture.jpg','Tendances · janvier','Les 5 ongles du mois','center'),mid[0],ph(P+'maq-couverture.jpg','Tendances · janvier','Les 4 maquillages du mois'),
+       tile(D+'q-retard-C.jpg'),duo(P+'ongles-cerise-noire.jpg',P+'ongles-brun-chocolat.jpg','Le match : cerise noire ou brun chocolat ?'),tile(D+'t-installation-R.jpg'),
+       ph(P+'coif-couverture.jpg','Tendances · janvier','Les 4 coiffures du mois'),mid[1],tile(D+'t-page-4-lignes-N.jpg'),
+       tile(R+'images/gloova-rappel-nouveau/rappel-1-C.jpg'),mid[2],ph(Y+'fev-ongles.jpg','Tendances · février','Les ongles du mois','center'),
+       tile(D+'q-acompte-R.jpg'),mid[3],ph(Y+'fev-maq.jpg','Tendances · février','Les maquillages du mois'),
+       ph(Y+'fev-coif.jpg','Tendances · février','Les coiffures du mois'),mid[4],tile(D+'t-reservent-seules-N.jpg')]
+    return grid('Feed factice '+('avec les réels' if reels else 'sans les réels'),'Tes visuels actuels (beige, rose, noir) mélangés aux tendances et aux images beauté.',t)
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':800})
-        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2())]:
+        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False))]:
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
             await pg.screenshot(path=f'/mnt/user-data/outputs/{n}.jpg',type='jpeg',quality=85,full_page=True)
         await b.close()
