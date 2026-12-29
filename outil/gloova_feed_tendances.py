@@ -87,10 +87,25 @@ def feed5(video=True):
         t=[T[0],G[0],T[1], G[1],M[0],Co[0], T[2],G[2],M[1], Co[1],G[3],Co[2], M[2],G[4],Co[3], G[5],ph(Y+'fev-ongles.jpg','Tendances · février','Les ongles du mois','center'),ph(Y+'fev-maq.jpg','Tendances · février','Les maquillages du mois')]
         ti,so='Feed proposé, sans vidéo','Tendances, conseils, matchs et posts Gloova, tout sur photo.'
     return grid(ti,so,t)
+def glv2(k,titre,l1,l2,sous=''):
+    bg={'C':'#F6F2EC','R':'#F4DFDF','N':NOIR}[k]; dk=k=='N'; fg='#fff' if dk else NOIR
+    card='#2B2E30' if dk else '#fff'; c1='#fff' if dk else NOIR; c2='rgba(255,255,255,.65)' if dk else '#666'
+    logo=f'<div style="width:38px;height:38px;border-radius:11px;background:{"#fff" if dk else "#F4DFDF"};display:flex;align-items:center;justify-content:center;flex:none"><img src="{FN}" style="height:24px"></div>'
+    return f'<div style="position:relative;width:356px;height:475px;background:{bg};color:{fg}"><div style="position:absolute;left:18px;right:18px;top:18px;padding:12px 14px;border-radius:18px;background:{card};box-shadow:0 6px 18px rgba(29,31,32,.10);display:flex;gap:11px;align-items:center">{logo}<div><div style="font:800 15px/1.2 J;color:{c1}">{l1}</div><div style="font:500 14px/1.25 J;color:{c2}">{l2}</div></div></div><div style="position:absolute;left:24px;right:24px;top:150px"><div style="font:700 13px J;letter-spacing:.14em;text-transform:uppercase;color:{ROSEV if dk else FRAMB}">Avec Gloova</div><div style="margin-top:12px;font:500 43px/1.04 J;letter-spacing:-.045em">{H(titre,dk)}</div><div style="margin-top:14px;font:500 17px/1.35 J;opacity:.7">{sous}</div></div><div style="position:absolute;left:24px;bottom:22px;font:700 14px J;opacity:.8">gloova.fr · lien en bio</div></div>'
+G2=lambda:[glv2('C','Tes clients réservent seuls. [Même à 23 h.]','Nouveau rendez-vous · 23:04','Pose complète, demain à 10:00','Ta page de réservation, à ton nom.'),glv2('N','Le rappel [part tout seul.]','Rappel envoyé','C\'est demain, mardi à 14:00','Tu n\'as plus à y penser.'),glv2('R','L\'acompte, [avant] le rendez-vous.','Acompte reçu','Soin visage éclat, samedi à 11:00','Dès la formule Pro+.'),glv2('C','[Gratuit] pour commencer.','Ta page de réservation est en ligne','Tes clients réservent depuis ton lien','Sans commission Gloova.')]
+def feed6(video=True):
+    P=C+'janv27-'; Y=C+'2027/'; cov=R+'images/gloova-reels-couvertures/'; G=G2()
+    T=[ph(P+'ongles-couverture.jpg','Tendances · janvier','Les 5 ongles du mois','center'),ph(P+'maq-couverture.jpg','Tendances · janvier','Les 4 maquillages du mois'),ph(P+'coif-couverture.jpg','Tendances · janvier','Les 4 coiffures du mois')]
+    Co=[ph(Y+'oct-ongles.jpg','Conseil','Augmenter tes prix sans perdre tes clients','center'),ph(Y+'sept-maq.jpg','Conseil','Dire non à un petit prix, avec le sourire'),ph(Y+'mai-coif.jpg','Conseil','Les jours creux de février : 3 idées','center')]
+    M=[duo(P+'ongles-cerise-noire.jpg',P+'ongles-brun-chocolat.jpg','Le match : cerise noire ou brun chocolat ?'),duo(P+'maq-levres-baies.jpg',P+'maq-smoky-fondu.jpg','Le match : lèvres baies ou smoky ?'),duo(P+'coif-butterfly.jpg',P+'coif-bordeaux.jpg','Le match : butterfly cut ou bordeaux ?')]
+    Re=[tile(cov+k+'.jpg','Réel') for k in ['p5-r04-soirees','p5-blog-dos','p5-r08-oublient','p5-r05-calcul']]
+    if video: t=[T[0],Re[0],G[0], G[1],Re[1],T[1], M[0],Re[2],G[2], G[3],Re[3],T[2]]
+    else: t=[T[0],G[0],T[1], G[1],M[0],Co[0], T[2],G[2],M[1], Co[1],G[3],Co[2]]
+    return grid('Feed '+('avec' if video else 'sans')+' vidéo, posts Gloova en fond uni','Photos pour les tendances, conseils et matchs. Fond uni + notification pour ce que vend Gloova.',t)
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':800})
-        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4()),('feed-propose-avec-video',feed5(True)),('feed-propose-sans-video',feed5(False))]:
+        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4()),('feed-propose-avec-video',feed5(True)),('feed-propose-sans-video',feed5(False)),('feed-gloova-fond-uni-avec-video',feed6(True)),('feed-gloova-fond-uni-sans-video',feed6(False))]:
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
             await pg.screenshot(path=f'/mnt/user-data/outputs/{n}.jpg',type='jpeg',quality=85,full_page=True)
         await b.close()
