@@ -118,6 +118,7 @@ def feed7(mk,nom,G,CT,rows,ret=False):
         else: P.append(duo(next(it),next(it),f'Le match de {nom}'))
     col='CRCNRCRNCR'; seq=[]
     for r in range(rows): seq+=[P[2*r],glv2(col[r],*G[r]),P[2*r+1]]
+    if ret=='parts': return P,[glv2(col[r],*G[r]) for r in range(10)]
     if ret: return seq
     return grid(f'{nom.capitalize()} 2027 : maquette prévisionnelle','Même rythme que janvier. Tendances, matchs et photos seront refaits avec les vraies tendances du mois.',list(reversed(seq)))
 def findec():
@@ -147,10 +148,23 @@ def feedall():
             if datetime.date(2027,mo,d).weekday() in (1,4,6): ev.append(reel(next(rest,None),f'{d:02d}/{mo:02d}'))
     ev=list(reversed(ev)); n=len(ev); cut=(n//2)//3*3
     return [grid('Le feed avec les réels gardés dans la grille : mars et février','Le plus récent en haut. Photos, tendances et matchs de février-mars provisoires.',ev[:cut]),grid('Suite : février, janvier, fin décembre','Avec les réels dans la grille, le post Gloova ne reste pas au milieu.',ev[cut:])]
+def feedfinal():
+    import json
+    D=R+'images/gloova-damier/'; cov=R+'images/gloova-reels-couvertures/'; Y=C+'2027/'
+    ev=[tile(cov+'p5-r12-dimanches.jpg','22/12 · réel'),tile(D+'q-annule-1h-C.jpg','23/12'),tile(cov+'p5-h01-22h.jpg','24/12 · réel'),tile(D+'c-txt-noel-R.jpg','25/12'),tile(cov+'p5-r02-lapin.jpg','26/12 · réel'),tile(D+'c-janvier-N.jpg','27/12'),tile(cov+'p5-h02-lapin14h.jpg','28/12 · réel'),tile(R+'images/gloova-rappel-nouveau/rappel-1-C.jpg','29/12'),tile(D+'q-resolution-2027-R.jpg','31/12')]
+    plan=json.load(open(R+'images/gloova-janvier-2027/planning.json'))
+    for e in plan: ev.append(tile(R+'images/'+e['image_urls'][0].split('/images/')[1],e['date'][8:10]+'/01'))
+    i=31
+    for mk,nom,G,CT,nd in [('fev','février',GF,CF,28),('mars','mars',GM,CM,31)]:
+        P,GT=feed7(mk,nom,G,CT,10,'parts'); P=P+[ph(Y+'janv-maq.jpg','Conseil','À écrire')]*3; pi=iter(P); gi=iter(GT+GT)
+        for d in range(nd):
+            ev.append(next(gi) if i%3==1 else next(pi)); i+=1
+    ev=list(reversed(ev)); cut=(len(ev)//2)//3*3
+    return [grid('Le feed de mars et février, sans réel dans la grille','Le plus récent en haut. Février et mars : maquette (tendances, matchs et photos provisoires).',ev[:cut]),grid('Suite : février, janvier, fin décembre','Janvier est programmé. Les réels de décembre déjà publiés restent tant que tu ne les retires pas.',ev[cut:])]
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); pg=await b.new_page(viewport={'width':1080,'height':800})
-        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4()),('fin-decembre-avec-reels',findec()[0]),('fin-decembre-sans-reels',findec()[1]),('fevrier-2027-maquette',feed7('fev','février',GF,CF,9)),('mars-2027-maquette',feed7('mars','mars',GM,CM,10)),('feed-avec-reels-1-mars-fevrier',feedall()[0]),('feed-avec-reels-2-janvier-decembre',feedall()[1]),('feed-propose-avec-video',feed5(True)),('feed-propose-sans-video',feed5(False)),('feed-gloova-fond-uni-avec-video',feed6(True)),('feed-gloova-fond-uni-sans-video',feed6(False))]:
+        for n,h in [('feed-janvier-avec-tendances',feed1()),('feed-factice-direction',feed2()),('feed-factice-avec-reels',feed3(True)),('feed-factice-sans-reels',feed3(False)),('feed-janvier-nouvelle-proposition',feed4()),('fin-decembre-avec-reels',findec()[0]),('fin-decembre-sans-reels',findec()[1]),('fevrier-2027-maquette',feed7('fev','février',GF,CF,9)),('mars-2027-maquette',feed7('mars','mars',GM,CM,10)),('feed-sans-reel-1-mars-fevrier',feedfinal()[0]),('feed-sans-reel-2-janvier-decembre',feedfinal()[1]),('feed-propose-avec-video',feed5(True)),('feed-propose-sans-video',feed5(False)),('feed-gloova-fond-uni-avec-video',feed6(True)),('feed-gloova-fond-uni-sans-video',feed6(False))]:
             await pg.set_content(h); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(300)
             await pg.screenshot(path=f'/mnt/user-data/outputs/{n}.jpg',type='jpeg',quality=85,full_page=True)
         await b.close()
