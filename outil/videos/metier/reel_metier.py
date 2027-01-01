@@ -81,15 +81,17 @@ def html(sub=True):
     secs=''.join(f'<section data-s="{s}" data-e="{e}" data-dk="{1 if bg==NOIR else 0}" style="position:absolute;inset:0;background:{bg};overflow:hidden">{b}</section>' for s,e,bg,b in SC)
     return f'''<html><head><style>{FONT}*{{margin:0;box-sizing:border-box}}body{{width:1080px;height:1920px;position:relative;overflow:hidden;background:{NOIR};font-family:J}}#st{{position:absolute;left:60px;right:60px;top:1410px;text-align:center;font:600 50px/1.25 J;letter-spacing:-.01em;z-index:9}}</style></head><body>{secs}<div id="st"></div>
 <script>const ST={json.dumps(ST if sub else [])};const c=(x)=>Math.max(0,Math.min(1,x));const eo=p=>1-Math.pow(1-p,3);const back=p=>{{const k=1.70158;return 1+(k+1)*Math.pow(p-1,3)+k*Math.pow(p-1,2)}};
-function seek(t){{let dk=0;document.querySelectorAll('section').forEach(s=>{{const a=+s.dataset.s,b=+s.dataset.e;const on=t>=a&&t<b;s.style.display=on?'block':'none';if(on){{dk=+s.dataset.dk;s.style.opacity=eo(c((t-a)/0.25));s.style.transform='scale('+(1+0.025*(t-a)/(b-a))+')'}}}});
+function seek(t,tau){{let dk=0;document.querySelectorAll('section').forEach(s=>{{const a=+s.dataset.s,b=+s.dataset.e;const on=t>=a&&t<b;s.style.display=on?'block':'none';if(on){{dk=+s.dataset.dk;s.style.opacity=eo(c((t-a)/0.25));s.style.transform='scale('+(1+0.025*(t-a)/(b-a))+')'}}}});
 document.querySelectorAll('[data-in]').forEach(e=>{{const p=c((t-(+e.dataset.in))/0.5),q=eo(p),fx=e.dataset.fx;e.style.opacity=c(p*2.5);
 if(fx=='up')e.style.transform='translateY('+(1-q)*60+'px)';if(fx=='drop')e.style.transform='translateY('+(q-1)*120+'px)';if(fx=='pop')e.style.transform='scale('+(p<=0?0.6:0.6+0.4*back(p))+')';}});
 document.querySelectorAll('[data-count]').forEach(e=>{{const [a,b,s,d]=e.dataset.count.split(',').map(Number);e.textContent=Math.round(a+(b-a)*eo(c((t-s)/d)))}});
-const st=document.getElementById('st');const cur=ST.find(x=>t>=x[0]&&t<x[1]);if(!cur){{st.innerHTML='';return}}
-const w=cur[2].split(' ');const n=Math.min(w.length,Math.floor((t-cur[0])/Math.min(0.28,(cur[1]-cur[0])*0.7/w.length))+1);
+const st=document.getElementById('st');const L=window.STA||ST,T=window.STA?tau:t;const cur=L.find(x=>T>=x[0]&&T<x[1]+(window.STA?0.12:0));if(!cur){{st.innerHTML='';return}}
+const w=cur[2].split(' ');const n=Math.min(w.length,Math.floor((T-cur[0])/(window.STA?(cur[1]-cur[0])/w.length:Math.min(0.28,(cur[1]-cur[0])*0.7/w.length)))+1);
 st.style.color=dk?'#fff':'{NOIR}';st.innerHTML=w.map((x,i)=>'<span style="opacity:'+(i<n?1:0)+';'+(i==n-1?'color:'+(dk?'{ROSEV}':'{FRAMB}'):'')+'">'+x+'</span>').join(' ');}}</script></body></html>'''
 def warp(align):
-    a=json.load(open(align)); pts=[(0,0)]+[(a['st'][i],ST[i][0]) for i in range(len(ST))]+[(a['en'][-1],ST[-1][1]),(a['en'][-1]+0.9,DUR)]
+    a=json.load(open(align))
+    if 'va' in a: pts=[(a['st'][i],a['va'][i]) for i in range(len(a['va']))]+[(a['en'][-1],a['vend']),(a['en'][-1]+1.0,DUR)]
+    else: pts=[(0,0)]+[(a['st'][i],ST[i][0]) for i in range(len(ST))]+[(a['en'][-1],ST[-1][1]),(a['en'][-1]+0.9,DUR)]
     def f(tau):
         for (x0,y0),(x1,y1) in zip(pts,pts[1:]):
             if tau<=x1: return y0+(y1-y0)*(tau-x0)/max(1e-6,x1-x0)
@@ -104,13 +106,15 @@ async def run(out,musique='elan',images=None,sub=True,voix=None,align=None):
                 await pg.evaluate(f'seek({t})'); await pg.screenshot(path=f'/tmp/rm/i{t}.jpg',type='jpeg',quality=85)
             await b.close(); return
         f=(lambda x:x); D=DUR
-        if voix: f,D=warp(align)
+        if voix:
+            f,D=warp(align); a_=json.load(open(align))
+            if 'S' in a_: await pg.evaluate('x=>{window.STA=x}',[[a_['st'][i],a_['en'][i],a_['S'][i]] for i in range(len(a_['S']))])
         au=['-stream_loop','-1','-i',f'{R}outil/videos/music/{musique}.m4a']
-        if voix: au+=['-i',voix,'-filter_complex',f'[1:a]volume=0.16,afade=t=in:d=0.5,afade=t=out:st={D-1.5}:d=1.5[m];[2:a]volume=1.0[v];[m][v]amix=inputs=2:duration=first:normalize=0[a]','-map','0:v','-map','[a]']
+        if voix: au+=['-i',voix,'-filter_complex',f'[1:a]volume=0.22,afade=t=in:d=0.5,afade=t=out:st={D-1.5}:d=1.5[m];[2:a]volume=1.0[v];[m][v]amix=inputs=2:duration=first:normalize=0[a]','-map','0:v','-map','[a]']
         else: au+=['-af',f'afade=t=in:d=0.5,afade=t=out:st={DUR-1.5}:d=1.5,volume=0.8']
         ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-']+au+['-t',str(D),'-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k',out+'.tmp.mp4'],stdin=subprocess.PIPE)
         for i in range(int(D*30)):
-            await pg.evaluate(f'seek({f(i/30)})'); 
+            await pg.evaluate(f'seek({f(i/30)},{i/30})'); 
             try: ff.stdin.write(await pg.screenshot(type='jpeg',quality=92))
             except BrokenPipeError: break
         try: ff.stdin.close()
