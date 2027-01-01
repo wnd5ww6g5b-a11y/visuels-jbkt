@@ -175,11 +175,15 @@ Si un document Instagram publié a un champ `commentaire_epingle` : juste après
 `commentaire_poste` = true dans le document. L'API ne peut pas épingler : la liste « à épingler » est rappelée à Karim dans le message de fin.
 
 ## Rythme Gloova (règle du 16/12/2026)
-1 publication dans le feed ou l'onglet Reels par jour au maximum (les stories ne comptent pas). Horaires alternés 12 h 30 / 19 h.
-Ne jamais publier deux posts Gloova le même jour, même si plusieurs documents sont en retard : publier le plus ancien et laisser les autres.
+**Règle du 02/01/2027 (plan de janvier validé par Karim : 1 post de grille par jour à 12 h 30 + reels hors grille à 19 h).**
+Par jour, au maximum : 1 post de GRILLE (image, carrousel, ou reel avec `share_to_feed` absent ou true) ET 1 reel HORS GRILLE (`share_to_feed` = false). Les stories ne comptent pas.
+Un reel hors grille ne bloque donc jamais le post de grille du jour, et l'inverse non plus.
+Ne jamais publier deux posts de grille Gloova le même jour, ni deux reels hors grille le même jour : publier le plus ancien et laisser les autres.
+Rattrapage unique du 02/01/2027 (l'ancienne règle avait décalé la grille d'un jour) : ce jour-là seulement, publier `jv-tendances-ongles` dès le premier passage, même si plus de 24 h sont passées, puis `jv-g0` à partir de 12 h 30. À partir du 03/01, retour à la règle normale.
 
 ## Ordre de la grille Gloova (règle du 17/12/2026)
 Les posts de la grille Gloova ont un champ `feed_seq` (ordre de publication dans le feed). Avant de publier un post qui a un `feed_seq` :
 vérifier que tous les posts Gloova Instagram avec un `feed_seq` plus petit sont `published`. Sinon, NE PAS le publier (le motif du feed casserait)
 et dire à Karim dans le message de fin quel post bloque (souvent : un post nouveauté encore « à valider »).
 Les reels avec `share_to_feed` false et les stories ne sont pas concernés.
+Les documents en `reserve`, `draft` ou `to_validate` ne comptent pas dans cette vérification : seuls les posts `scheduled` ou `validated` avec un `feed_seq` plus petit peuvent bloquer.
