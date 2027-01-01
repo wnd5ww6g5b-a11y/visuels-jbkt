@@ -90,8 +90,14 @@ const w=cur[2].split(' ');const n=Math.min(w.length,Math.floor((T-cur[0])/(windo
 st.style.color=dk?'#fff':'{NOIR}';st.innerHTML=w.map((x,i)=>'<span style="opacity:'+(i<n?1:0)+';'+(i==n-1?'color:'+(dk?'{ROSEV}':'{FRAMB}'):'')+'">'+x+'</span>').join(' ');}}</script></body></html>'''
 def warp(align):
     a=json.load(open(align))
-    if 'va' in a: pts=[(a['st'][i],a['va'][i]) for i in range(len(a['va']))]+[(a['en'][-1],a['vend']),(a['en'][-1]+1.0,DUR)]
+    if 'anchors' in a: pts=[tuple(x) for x in a['anchors']]+[(a['anchors'][-1][0]+1.0,DUR)]
+    elif 'va' in a: pts=[(a['st'][i],a['va'][i]) for i in range(len(a['va']))]+[(a['en'][-1],a['vend']),(a['en'][-1]+1.0,DUR)]
     else: pts=[(0,0)]+[(a['st'][i],ST[i][0]) for i in range(len(ST))]+[(a['en'][-1],ST[-1][1]),(a['en'][-1]+0.9,DUR)]
+    q=[]
+    for (x0,y0),(x1,y1) in zip(pts,pts[1:]):
+        q.append((x0,y0))
+        if x1-x0>0.3 and (y1-y0)/(x1-x0)<0.7 and y1-y0>0.02: q.append((x0+(y1-y0-0.01),y1-0.01))
+    pts=q+[pts[-1]]
     def f(tau):
         for (x0,y0),(x1,y1) in zip(pts,pts[1:]):
             if tau<=x1: return y0+(y1-y0)*(tau-x0)/max(1e-6,x1-x0)
