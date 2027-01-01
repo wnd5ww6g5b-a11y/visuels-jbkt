@@ -22,7 +22,7 @@ S2=page(f'''{logo()}{num(2)}<div style="position:absolute;left:72px;right:72px;t
 <div style="position:absolute;left:206px;top:470px">{tel(CAP+"page-salon-soin-choisi-2027-01-02.png",640,900,330)}</div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:76px;background:#F6F2EC;text-align:center;font:500 24px/76px J;color:#5E5A57">Page de réservation Gloova · salon d'exemple</div>''','C')
 S3=page(f'''{logo()}{num(3)}<div style="position:absolute;left:72px;right:72px;top:170px;font:400 66px/1.08 J;letter-spacing:-.035em">Il voit tout de suite votre {hl("prochaine place libre,",ROSEV)} et il la prend en un geste.</div>
-<div style="position:absolute;left:206px;top:520px">{tel(CAP+"page-salon-date-heure-2027-01-02.png",640,850)}</div>
+<div style="position:absolute;left:206px;top:520px">{tel(CAP+"prochain-creneau-libre-nouvelle-version.png",640,850)}</div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:76px;background:#F4DFDF;text-align:center;font:500 24px/76px J;color:#5E5A57">Page de réservation Gloova · salon d'exemple</div>''','R')
 S4=page(f'''{num(4)}<div style="position:absolute;left:72px;right:72px;top:330px;font:400 112px/1.05 J;letter-spacing:-.045em">Moins de recherche pour lui, <span style="color:{ROSEV}">plus de rendez-vous pour vous.</span></div>
 <div style="position:absolute;left:72px;bottom:150px;display:flex;align-items:center;gap:18px"><img src="{FN}" style="height:84px;filter:invert(1)"><span style="font:700 80px J;letter-spacing:-.03em">Gloova</span></div>
