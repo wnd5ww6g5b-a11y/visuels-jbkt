@@ -116,7 +116,8 @@ async def run(out,musique='elan',images=None,sub=True,voix=None,align=None):
             f,D=warp(align); a_=json.load(open(align))
             if 'S' in a_: await pg.evaluate('x=>{window.STA=x}',[[a_['st'][i],a_['en'][i],a_['S'][i]] for i in range(len(a_['S']))])
         au=['-stream_loop','-1','-i',f'{R}outil/videos/music/{musique}.m4a']
-        if voix: au+=['-i',voix,'-filter_complex',f'[1:a]volume=0.22,afade=t=in:d=0.5,afade=t=out:st={D-1.5}:d=1.5[m];[2:a]volume=1.0[v];[m][v]amix=inputs=2:duration=first:normalize=0[a]','-map','0:v','-map','[a]']
+        if voix and musique=='aucune': au=['-i',voix,'-map','0:v','-map','1:a']
+        elif voix: au+=['-i',voix,'-filter_complex',f'[1:a]volume=0.22,afade=t=in:d=0.5,afade=t=out:st={D-1.5}:d=1.5[m];[2:a]volume=1.0[v];[m][v]amix=inputs=2:duration=first:normalize=0[a]','-map','0:v','-map','[a]']
         else: au+=['-af',f'afade=t=in:d=0.5,afade=t=out:st={DUR-1.5}:d=1.5,volume=0.8']
         ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-']+au+['-t',str(D),'-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k',out+'.tmp.mp4'],stdin=subprocess.PIPE)
         for i in range(int(D*30)):
