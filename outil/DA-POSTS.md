@@ -50,3 +50,12 @@ Même DA, mais posts pensés pour Facebook (outil/RESEAUX.md) : image unique, te
 ## Contrôle avant de programmer
 
 Regarder chaque image (titre lisible, rien de coupé, pas de mot seul sur une ligne : utiliser `&nbsp;`), vérifier l'adresse raw (200), puis créer le document `contents` comme d'habitude.
+
+## Damier Gloova : règles de la grille (validées par Karim, 29/12/2026 et 02/01/2027)
+
+- Alternance stricte : une photo, une image écrite, un post de grille par jour. Les reels sont hors grille (`share_to_feed` false).
+- Janvier 2027 : photo les jours impairs, image écrite les jours pairs. Janvier a 31 jours, donc en février les images écrites tombent les jours impairs. Toujours repartir du dernier post programmé pour continuer l'alternance.
+- Images écrites en rose ou en noir : seulement un jour sur six, toujours sur des jours qui tombent dans la même colonne (janvier : 2, 8, 14, 20, 26 ; février : 1, 7, 13, 19, 25), en alternant beige, rose, noir. Toutes les autres images écrites sont beiges. Ainsi les couleurs bougent d'un seul bloc quand la grille se décale, jamais éparpillées.
+- Écriture fine (graisse 400). Textes : « tu », « clients », « pros » (jamais « clientes »).
+- Chaque 1er du mois, une tâche programmée envoie à Karim la maquette du feed du mois suivant pour qu'il corrige ce qui ne va pas (images, ordre, couleurs) avant toute programmation.
+- Remarques de Karim à reprendre : match de février prévu le 22/02, il n'aime pas la personne à gauche (à remplacer).
