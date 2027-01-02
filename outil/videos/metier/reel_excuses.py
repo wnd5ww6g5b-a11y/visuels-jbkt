@@ -23,4 +23,4 @@ if __name__=='__main__':
     if '--images' in sys.argv: asyncio.run(rm.run('x','malice',[float(x) for x in sys.argv[sys.argv.index('--images')+1].split(',')]))
     elif '--voix' in sys.argv:
         v=sys.argv[sys.argv.index('--voix')+1]; asyncio.run(rm.run(sys.argv[1],'aucune',None,True,v,v.replace('.wav','.json')))
-    else: asyncio.run(rm.run(sys.argv[1],'malice'))
+    else: asyncio.run(rm.run(sys.argv[1],'mixkit-327'))
