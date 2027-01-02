@@ -65,6 +65,10 @@ def reverb(x, sec=2.2, mix=0.25):
     return x * (1 - mix) + w * mix * 1.2
 
 TRACKS = {
+    # humour, sautillant (02/01/2027)
+    'malice': dict(bpm=116, chords=[[65,69,72,76],[62,65,69,72],[67,70,74,77],[60,64,67,70]], bass=[41,38,43,36], arp=True, drums='full'),
+    # chaud, posé mais qui avance (02/01/2027)
+    'soleil': dict(bpm=98, chords=[[63,67,70,74],[68,72,75,79],[60,63,67,70],[65,69,72,75]], bass=[39,44,36,41], arp=True, drums='soft'),
     # nom: bpm, accords (notes midi), basses, ambiance
     'clair': dict(bpm=100, chords=[[65, 69, 72, 76], [57, 64, 67, 72], [62, 65, 69, 72], [58, 62, 65, 69]],
                   bass=[41, 45, 38, 46], drums='full', arp=True),
