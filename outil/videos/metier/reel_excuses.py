@@ -20,5 +20,5 @@ rm.SC=[
 rm.ST=[]; rm.DUR=21.0
 if __name__=='__main__':
     os.makedirs('/tmp/rm',exist_ok=True)
-    if '--images' in sys.argv: asyncio.run(rm.run('x','elan',[float(x) for x in sys.argv[sys.argv.index('--images')+1].split(',')]))
-    else: asyncio.run(rm.run(sys.argv[1],'elan'))
+    if '--images' in sys.argv: asyncio.run(rm.run('x','malice',[float(x) for x in sys.argv[sys.argv.index('--images')+1].split(',')]))
+    else: asyncio.run(rm.run(sys.argv[1],'malice'))
