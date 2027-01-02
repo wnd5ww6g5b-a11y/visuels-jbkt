@@ -173,3 +173,9 @@ L'ancienne DA (crème, noir, petites cartes) n'est plus utilisée pour les nouve
 - Pas de logo en ouverture d'un reel ; accroche = le problème de la pro en 2 secondes.
 - Toujours interdit : nom ou prix d'un concurrent (seule formule : « plus de 50 € par mois »), témoignage inventé, « essai gratuit » (dire « Gratuit pour commencer »).
 - Série « reels-marc-1612 » : 10 reels (videos/gloova/reels-marc, outil/reels_marc.py), docs `contents/rm-*` en `to_validate`.
+
+## Les 5 niveaux (Karim, 02/01/2027)
+
+Chaque nouveau contenu Gloova pour Instagram ou Facebook porte un `niveau` (1 à 5) et un `objectif`.
+Rien de ce qui est déjà prévu n'est modifié (tendances, matchs, conseils, posts Gloova, reels).
+Consignes et posts en réserve : `outil/marques/gloova-niveaux.md`.
