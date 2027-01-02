@@ -11,6 +11,10 @@ questions, conseils, posts Gloova, reels : tout reste, aux mêmes dates, avec la
 Les niveaux s'ajoutent, ils ne remplacent rien. Aucun post déjà `scheduled` n'est déplacé, réécrit ou supprimé
 à cause de ce fichier.
 
+**Le feed reste celui de la maquette « Le feed Gloova fin janvier » validée par Karim** (rappel du 02/01/2027) :
+damier, c'est-à-dire une image écrite puis une photo, en alternance ; reels hors grille, dans l'onglet Réels seulement ;
+tendances de janvier, focus tendance, matchs et conseils aux dates prévues.
+
 Les règles existantes gardent la priorité : `outil/marques/gloova.md`, `outil/PUBLIER.md`, `outil/DA-POSTS.md`,
 `outil/RESEAUX.md`, `outil/TENDANCES.md`.
 
@@ -64,7 +68,9 @@ Validés par Karim le 02/01/2027. Statut `reserve`, sans date ni image. Le texte
 | `jv-g4` (déjà en réserve) | 5 | Gratuit pour commencer. |
 
 Pour en placer un :
-1. Prendre une case libre du damier (image écrite). Ne déplacer aucun post déjà prévu.
+1. Prendre une case libre du damier. Ce sont des images écrites : elles ne vont que dans une case « image écrite »,
+   jamais à la place d'une photo. Ne déplacer aucun post déjà prévu.
+   Janvier 2027 est complet (un post par jour du 01 au 31) : pas avant février.
 2. Dessiner le visuel avec le rendu habituel de l'outil (DA du moment, écriture fine), en s'aidant du modèle du lien ci-dessus.
 3. Regarder l'image, puis donner `scheduled_at`, `feed_seq`, `image_url` et passer le document en `scheduled`,
    comme pour les autres posts (`outil/PUBLIER.md`).
